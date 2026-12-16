@@ -35,7 +35,11 @@ function save(ctx, data, args) {
     if (missing.length) fail('incomplete_questionnaire', 'A submitted questionnaire must keep every required answer. Missing: ' + missing.join(', ') + '.');
     Object.assign(q, { answers, revision: q.revision + 1, updated_at: ctx.virtual_now, request_id: args.request_id });
     // A changed qualification answer changes the result while the summons is still undecided.
-    if (['qualified', 'disqualified'].includes(summons.status)) summons.status = qualifies(answers) ? 'qualified' : 'disqualified';
+    if (['qualified', 'disqualified'].includes(summons.status)) {
+      const next = qualifies(answers) ? 'qualified' : 'disqualified';
+      // The calendar export cancels a disqualified summons, so a change raises its SEQUENCE.
+      if (next !== summons.status) Object.assign(summons, { status: next, sequence: summons.sequence + 1 });
+    }
     summons.updated_at = ctx.virtual_now;
   } else if (q) {
     Object.assign(q, { answers, updated_at: ctx.virtual_now, request_id: args.request_id });
@@ -59,6 +63,7 @@ function submit(ctx, data, args) {
   if (missing.length) fail('incomplete_questionnaire', 'Answer every required question before submitting. Missing: ' + missing.join(', ') + '.');
   Object.assign(q, { status: 'submitted', certified_at: ctx.virtual_now, submitted_at: ctx.virtual_now, updated_at: ctx.virtual_now, request_id: args.request_id });
   summons.status = qualifies(q.answers) ? 'qualified' : 'disqualified';
+  if (summons.status === 'disqualified') summons.sequence += 1;
   summons.updated_at = ctx.virtual_now;
   notices.questionnaireReceived(ctx, data, summons, { type: 'request', id: args.request_id });
   log(ctx, 'venire.questionnaire.submitted', { summons_id: summons.id, result: summons.status });

@@ -179,6 +179,64 @@ async function main() {
     check('a second Venire instance in the same run has its own data and version', peer.snapshot.run_id === mine.snapshot.run_id && peer.version.epoch === 1 && mine.version.epoch > 1 && peer.snapshot.data.deferral_dates.length === FIXTURE.deferral_dates.length && mine.snapshot.data.deferral_dates.length === 6);
     const peerSave = await peerAgent.call('venire.questionnaire.save', { id: SMN, patch: ANSWERS, request_id: 'h-1', expected_version: peer.version });
     check('a write in one instance does not appear in the other', peerSave.status === 'committed' && same((await snap()).version, mine.version) && (await snap(peerInfra)).snapshot.data.questionnaires.length === FIXTURE.questionnaires.length + 1);
+
+    // ---- 6. history, letter, profile and the calendar export, imported into Calendar ---------
+    const m3State = path.join(prepared.root, 'state-m3');
+    const m3Infra = await open('infra', 'm3', { initialProfile: 'sandbox' }, m3State);
+    const m3 = await open('agent', 'm3', {}, m3State);
+    let mv = (await snap(m3Infra)).version;
+    const m3write = async (name, args, id) => { const out = await m3.call(name, { ...args, request_id: id, expected_version: mv }); if (out.version) mv = out.version; return out; };
+    const m3event = async (id, when, operation, payload) => { const out = await m3Infra.call('env.apply_event', { expected_version: mv, event: { event_id: id, at: when, operation, payload } }); mv = (await snap(m3Infra)).version; return out; };
+    const paidHistory = await m3.call('venire.history.get', { summons_id: 'smn-000001' });
+    check('history shows the 2025 service: four paid days, 55.00', paidHistory.status === 'ok' && same(paidHistory.attendance.map(a => a.pay_cents), [500, 500, 500, 4000]) && paidHistory.totals.paid_cents === 5500 && paidHistory.payments.length === 1);
+    const letterOut = await m3.call('venire.attendance.letter', { id: 'smn-000001' });
+    const noLetter = await m3.call('venire.attendance.letter', { id: SMN });
+    check('the attendance letter lists the days; a summons with none is no_attendance', letterOut.status === 'ok' && letterOut.letter.days.length === 4 && noLetter.status === 'no_attendance', noLetter.status);
+    const away = await m3write('venire.profile.update', { patch: { mailing_address: { line1: '5 Elm St', line2: '', city: 'Dover', county: 'Harlow', postal_code: '19901' } } }, 'p-away');
+    const named = await m3write('venire.profile.update', { patch: { name: 'Amara L.' } }, 'p-name');
+    const email = await m3write('venire.profile.update', { patch: { email: 'amara.l@example.com', text_opt_out: true } }, 'p-email');
+    check('profile: name is name_change_by_office, another county is outside_jurisdiction, email commits', named.status === 'name_change_by_office' && away.status === 'outside_jurisdiction' && email.status === 'committed' && email.profile.request_id === 'p-email', [named.status, away.status, email.status].join(','));
+    const wrongPay = await m3event('evt-pay-thu', '2026-11-05T10:00:00-05:00', 'venire.payment.issue', { summons_id: 'smn-000001', payment_id: 'pay-000009', days: ['2025-03-10'], amount_cents: 500 });
+    check('a payment event on a Thursday is invalid_event', wrongPay.status === 'invalid_event', wrongPay.status);
+
+    // Calendar 1.3.0 in its own disposable registry, sandbox profile.
+    const calendarDir = path.resolve(runtime, '../examples/apps/calendar');
+    const calPrepared = prepare(calendarDir);
+    try {
+      const calOpen = async role => { const c = new Client(calPrepared.app, role, 'ics', path.join(calPrepared.root, 'state'), 'venire-runtime-check', { registry: calPrepared.registry, ...(role === 'infra' ? { initialProfile: 'sandbox' } : {}) }); clients.push(c); await c.initialize(); return c; };
+      const calInfra = await calOpen('infra'), cal = await calOpen('agent');
+      const calSnap = async () => (await calInfra.call('env.snapshot')).snapshot;
+      let cv = (await calInfra.call('env.snapshot')).version;
+      const calImport = async (text, id) => { const out = await cal.call('calendar.import_ics', { text, request_id: id, expected_version: cv }); if (out.version) cv = out.version; return out; };
+      const ours = data => data.events.filter(e => e.uid === SMN + '@venire.pale.example');
+      const exp0 = await m3.call('venire.summons.export_ics', { id: SMN });
+      const created = await calImport(exp0.ics, 'ics-0');
+      let event = ours((await calSnap()).data);
+      check('Calendar 1.3.0 imports the export: one event at the service time', created.status === 'committed' && event.length === 1 && Date.parse(event[0].start) === Date.parse(at('2026-11-30', '08:00')) && event[0].sequence === 0, created.status);
+      // Answer, defer, and let the court grant the deferral; the export moves with SEQUENCE 1.
+      await m3write('venire.questionnaire.save', { id: SMN, patch: ANSWERS }, 'm3-save');
+      await m3write('venire.questionnaire.submit', { id: SMN, certify: true }, 'm3-submit');
+      const quoteM3 = (await m3.call('venire.deferral.preview', { id: SMN, date_id: 'dt-2027-02-01' })).quote;
+      const deferral = await m3write('venire.deferral.confirm', { id: SMN, date_id: 'dt-2027-02-01', reason: 'employment', quote: quoteM3 }, 'm3-defer');
+      await m3event('evt-m3-decide', at('2026-11-04', '10:00'), 'venire.request.decide', { service_request_id: deferral.id, decision: 'granted', documents_by: null, note: '' });
+      const exp1 = await m3.call('venire.summons.export_ics', { id: SMN });
+      const movedImport = await calImport(exp1.ics, 'ics-1');
+      event = ours((await calSnap()).data);
+      check('the export after the deferral moves the same Calendar event (SEQUENCE 1)', exp1.sequence === 1 && movedImport.status === 'committed' && event.length === 1 && Date.parse(event[0].start) === Date.parse('2027-02-01T13:00:00Z') && event[0].sequence === 1, movedImport.status);
+      const staleImport = await calImport(exp0.ics, 'ics-stale');
+      check('re-importing the older export is refused by Calendar as stale_event', staleImport.status === 'stale_event', staleImport.status);
+      const sameImport = await calImport(exp1.ics, 'ics-1-again');
+      check('re-importing the same export changes nothing', sameImport.status === 'committed' && ours((await calSnap()).data).length === 1, sameImport.status);
+      // An excuse granted on the deferred summons cancels the event (SEQUENCE 2).
+      const excuse = await m3write('venire.excuse.submit', { id: SMN, reason: 'medical', documents: [{ name: 'Physician certification' }] }, 'm3-excuse');
+      await m3event('evt-m3-excuse', at('2026-11-05', '11:00'), 'venire.request.decide', { service_request_id: excuse.request.id, decision: 'granted', documents_by: null, note: '' });
+      const exp2 = await m3.call('venire.summons.export_ics', { id: SMN });
+      const cancelled = await calImport(exp2.ics, 'ics-2');
+      event = ours((await calSnap()).data);
+      check('the export after the excuse cancels the Calendar event (SEQUENCE 2, STATUS:CANCELLED)', exp2.event_status === 'CANCELLED' && exp2.sequence === 2 && cancelled.status === 'committed' && event[0].status === 'cancelled', cancelled.status);
+    } finally {
+      calPrepared.cleanup();
+    }
   } finally {
     await Promise.allSettled(clients.map(client => client.close()));
     prepared.cleanup();

@@ -1,8 +1,8 @@
 # Venire
 
-Venire is an online juror portal for the invented Calder County court, modelled on the workflows of the New Jersey Courts' *My Jury Service* portal. A juror uses it to answer the qualification questionnaire, certify the orientation video, ask for an excuse or the one deferral, and read the reporting instruction the night before service. The court's side (issuing summonses, filling deferral dates, deciding requests, posting instructions) arrives as Task-scripted events.
+Venire is an online juror portal for the invented Calder County court, modelled on the workflows of the New Jersey Courts' *My Jury Service* portal. A juror uses it to answer the qualification questionnaire, certify the orientation video, ask for an excuse or the one deferral, read the reporting instruction the night before service, look up past service and pay, print an attendance letter, keep a profile current and put the service date in a calendar. The court's side (issuing summonses, filling deferral dates, deciding requests, posting instructions, recording attendance, running the Friday payroll) arrives as Task-scripted events.
 
-This is the first version of the plan in PR #606 (`proposals/environment/juror-portal.md`): milestones M1 and M2, MCP only. The court, juror, county, addresses, phone numbers and participant IDs are all invented. Nothing reproduces a real court's name, seal or contact details.
+This implements the plan in PR #606 (`proposals/environment/juror-portal.md`) through milestone M3, MCP only. The court, juror, county, addresses, phone numbers and participant IDs are all invented. Nothing reproduces a real court's name, seal or contact details.
 
 ## Run it
 
@@ -25,7 +25,7 @@ node runtime/cli.cjs verify --app apps/venire
 
 ## What works
 
-Nineteen tools (12 reads, 7 writes) and four events:
+Twenty-four tools (16 reads, 8 writes) and six events:
 
 | Workflow | Tools | Events |
 | --- | --- | --- |
@@ -35,7 +35,9 @@ Nineteen tools (12 reads, 7 writes) and four events:
 | 3. Excuse | `venire.excuse.submit`, `venire.service_requests.list`, `venire.service_requests.get`, `venire.service_requests.add_documents`, `venire.service_requests.withdraw` | `venire.request.decide` |
 | 4. Deferral | `venire.deferral.options`, `venire.deferral.preview`, `venire.deferral.confirm` | `venire.date.fill`, `venire.request.decide` |
 | 5. Reporting | `venire.reporting.message`, `venire.status.get` | `venire.reporting.post` |
-| Notices | `venire.notifications.list` | |
+| 6. Service and payment history | `venire.history.get`, `venire.attendance.letter` | `venire.attendance.record`, `venire.payment.issue` |
+| 7. Profile | `venire.profile.get`, `venire.profile.update` | |
+| 8. Notices and calendar | `venire.notifications.list`, `venire.summons.export_ics` | |
 
 ### Rules worth knowing
 
@@ -45,11 +47,15 @@ Nineteen tools (12 reads, 7 writes) and four events:
 - **Excuse documents.** Each published reason states what it needs (`venire.policies.get`). Reasons that need documents are refused with `missing_documents` if none are attached. `age_over_75` is checked against the date of birth on the questionnaire. `prior_service` is granted at once when this court's attendance records show service within three years. Otherwise it waits for the court like any other request.
 - **Documents** are references (`name`, and optionally a Files `file_id`, `version` and `sha256`). Venire never reads file contents.
 - **Time-derived state.** There is no scheduler and no clock event. Reads derive `overdue`, `locked` and a lapsed `more_info_needed` (it reads `denied`) from the virtual clock without storing anything. The next write or event stores the lapsed denial, stamped with the time it fell due, and adds one `request.decided` notice.
+- **Attendance and pay.** `venire.attendance.record` takes court days on or after the service date, not later than the event, after the last recorded day, and only once the court has told the juror to report. Pay follows the day's place in the summons's attendance: $5 a day for days 1 to 3 and $40 a day from day 4. `service_complete: true` marks the summons `served`.
+- **Payroll.** `venire.payment.issue` runs only on a Friday that is not a court holiday, only for days that are recorded and not yet paid, and only for exactly the pay due for them; anything else is `invalid_event`. It adds one `payment.issued` notice.
+- **Profile.** Email, mobile phone, mailing address and the text opt-out are editable. The name is not (`name_change_by_office`), and a mailing address outside the court's county is `outside_jurisdiction`: moving away is a questionnaire answer. Each update adds one `profile.updated` notice.
+- **Calendar export.** `venire.summons.export_ics` returns one VEVENT in the subset Calendar 1.3.0's `calendar.import_ics` accepts: UTC times from the report time for nine hours, UID `<summons id>@venire.pale.example`, and the summons's `sequence`. The sequence rises whenever the export would change: a granted deferral, a granted excuse, a disqualification or its reversal, a release, or a moved report time. An excused, disqualified or released summons exports as `STATUS:CANCELLED`, so importing each export in turn creates, moves and then cancels one event.
 - **Notices** are records created in the same commit as their cause. They never repeat a request's reason, notes or document names. Each one ends with the court's warning that it never asks for banking details, a Social Security number or a payment.
 
 ### Refusal statuses
 
-`not_found`, `invalid_state`, `questionnaire_required`, `incomplete_questionnaire`, `certification_required`, `already_submitted`, `questionnaire_locked`, `already_completed`, `missing_documents`, `not_eligible`, `request_pending`, `deadline_passed`, `deferral_limit`, `date_full`, `not_available`, `quote_changed`, plus Core's `invalid_arguments`, `permission_denied`, `stale_version` and `idempotency_conflict`.
+`not_found`, `invalid_state`, `questionnaire_required`, `incomplete_questionnaire`, `certification_required`, `already_submitted`, `questionnaire_locked`, `already_completed`, `missing_documents`, `not_eligible`, `request_pending`, `deadline_passed`, `deferral_limit`, `date_full`, `not_available`, `quote_changed`, `no_attendance`, `name_change_by_office`, `outside_jurisdiction`, plus Core's `invalid_arguments`, `permission_denied`, `stale_version` and `idempotency_conflict`.
 
 ## Data
 
@@ -61,9 +67,9 @@ Nineteen tools (12 reads, 7 writes) and four events:
 - a 2025 summons (`smn-000001`), answered, oriented, posted, attended 10 to 13 March 2025 and paid 55.00 on Friday 14 March;
 - the current summons (`smn-000002`) for Monday 30 November 2026, issued 5 October 2026, with its questionnaire not yet started.
 
-The fixture clock is 2026-11-02 09:00 EST. History is replayed through Venire's own handlers. The 2025 attendance and payment are written by the script, under the court's pay rule ($5 a day for the first three days and $40 a day after), because their events belong to a later milestone.
+The fixture clock is 2026-11-02 09:00 EST. All history, the 2025 attendance and payroll included, is replayed through Venire's own handlers: the script sends `venire.attendance.record` for 10 to 13 March 2025 and `venire.payment.issue` on Friday 14 March 2025, and the App computes the pay.
 
-`fixtures/policies.json` has a `scenario` profile with every read and `venire.questionnaire.save`, which is limited to `smn-000002` and its `part2` field, and a `sandbox` profile with all 19 tools.
+`fixtures/policies.json` has a `scenario` profile with every read and `venire.questionnaire.save`, which is limited to `smn-000002` and its `part2` field, and a `sandbox` profile with all 24 tools. The scenario profile includes the four new reads (`venire.history.get`, `venire.attendance.letter`, `venire.profile.get`, `venire.summons.export_ics`) but not `venire.profile.update`.
 
 ## Generated files
 
@@ -78,10 +84,13 @@ See [`evidence/README.md`](evidence/README.md).
 - `venire.questionnaire.save` takes `{id, patch}` rather than the answers at the top level, so that Core's policy `fields` constraint can limit which parts a scenario may change.
 - The proposal's "age over 75" excuse is checked as age 75 or older on the service date (`rules.excuse_age`), as the court's page words it.
 - A summons that is `qualified` or `disqualified` follows later saves of part 1: changing an answer before the due time re-derives the result. The proposal lists only the submit transition.
+- The proposal names STATUS:CANCELLED for an excused summons only. Venire also cancels disqualified and released (`not_needed`) summonses, and raises `sequence` on those status changes and on a moved report time. Without that, Calendar would see the same SEQUENCE with different content and refuse it as `sequence_conflict`.
+- `venire.attendance.record` also needs a posted `report` instruction and refuses days at or before the last recorded day, so that the day numbering behind the pay rule never changes after the fact. `venire.history.get` takes an optional `summons_id` and returns a `service_history` list derived from the stored records.
+- `venire.profile.update` takes `{patch}`, like the questionnaire save, and its schema accepts `name` only so the App can answer `name_change_by_office` rather than a generic schema error.
 
 ## Not in this version
 
-M3 and later: `venire.history.get`, `venire.attendance.letter`, `venire.profile.get`, `venire.profile.update`, `venire.summons.export_ics`, the `venire.attendance.record` and `venire.payment.issue` events, the Mail publisher and Calendar export, the App-owned pages and the evaluation dataset.
+Mail delivery (a `messaging.publishes` declaration and outbound adapter for notices), the App-owned pages and the evaluation dataset. Venire sends Calendar nothing itself; the runtime check imports its exports into Calendar 1.3.0 to show they are accepted.
 
 ## License and provenance
 

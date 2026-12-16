@@ -1,7 +1,8 @@
 'use strict';
-// A short walk through the first version with the App-only harness: answer the
-// questionnaire, certify the orientation, quote and confirm a deferral, then let the court
-// grant it and post the reporting instruction. It starts with the court issuing a second
+// A short walk through Venire with the App-only harness: answer the questionnaire, certify
+// the orientation, quote and confirm a deferral, let the court grant it and post the
+// reporting instruction, record four days of attendance and the Friday payment, then read
+// the history, the attendance letter and the calendar export, and update the profile. It starts with the court issuing a second
 // summons (examples/scenario.json, the event the public verifier applies). Prints each step's status.
 const { fixture } = require('../tests/harness.cjs');
 const walk = require('./walk.json');
@@ -19,4 +20,6 @@ for (const step of walk.steps) {
 }
 const status = h.call('venire.status.get', { id: 'smn-000002' });
 console.log('\nReport ' + status.instruction.report_at + ' to ' + status.instruction.room + '.');
+const paid = h.call('venire.history.get', { summons_id: 'smn-000002' }).totals.paid_cents;
+console.log('Paid ' + (paid / 100).toFixed(2) + ' for the service; calendar SEQUENCE ' + h.call('venire.summons.export_ics', { id: 'smn-000002' }).sequence + '.');
 console.log(h.call('venire.notifications.list').notifications.length + ' notices in the account.');

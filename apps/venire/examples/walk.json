@@ -77,6 +77,62 @@
         "message": "Bring your parking ticket to be validated."
       },
       "at": "2027-01-29T15:00:00-05:00"
+    },
+    {
+      "event": "venire.attendance.record",
+      "at": "2027-02-04T17:00:00-05:00",
+      "payload": {
+        "summons_id": "smn-000002",
+        "days": [
+          "2027-02-01",
+          "2027-02-02",
+          "2027-02-03",
+          "2027-02-04"
+        ],
+        "service_complete": true
+      }
+    },
+    {
+      "event": "venire.payment.issue",
+      "at": "2027-02-05T10:00:00-05:00",
+      "payload": {
+        "summons_id": "smn-000002",
+        "payment_id": "pay-000002",
+        "days": [
+          "2027-02-01",
+          "2027-02-02",
+          "2027-02-03",
+          "2027-02-04"
+        ],
+        "amount_cents": 5500
+      }
+    },
+    {
+      "tool": "venire.history.get",
+      "args": {
+        "summons_id": "smn-000002"
+      }
+    },
+    {
+      "tool": "venire.attendance.letter",
+      "args": {
+        "id": "smn-000002"
+      }
+    },
+    {
+      "tool": "venire.summons.export_ics",
+      "args": {
+        "id": "smn-000002"
+      }
+    },
+    {
+      "tool": "venire.profile.update",
+      "args": {
+        "patch": {
+          "email": "amara.l@example.com",
+          "text_opt_out": true
+        }
+      }
     }
   ]
 }

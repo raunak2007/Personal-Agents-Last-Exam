@@ -52,7 +52,7 @@ test('generated contracts, fixture, declarations and handlers agree', () => {
   }
   assert.equal(fs.readFileSync(path.join(root, 'fixtures/minimal.json'), 'utf8'), require('../scripts/build-fixture.cjs').build(), 'fixture is out of date');
   const tools = read('tools.json'), manifest = read('app.json'), contribution = read('contribution/contribution.json');
-  assert.deepEqual([tools.filter(t => t.read_only).length, tools.filter(t => !t.read_only).length], [12, 7]);
+  assert.deepEqual([tools.filter(t => t.read_only).length, tools.filter(t => !t.read_only).length], [16, 8]);
   assert.deepEqual(Object.keys(require('../src/operations.cjs').handlers).sort(), tools.map(t => t.name).sort());
   assert.deepEqual(Object.keys(require('../src/events.cjs').handlers).sort(), [...manifest.event_types].sort());
   assert.deepEqual(contribution.events.accepts.map(e => e.type).sort(), [...manifest.event_types].sort());
@@ -63,7 +63,7 @@ test('generated contracts, fixture, declarations and handlers agree', () => {
   assert.equal(plugin.records(seed).length, read('contribution/dataset.json').expected_counts.records);
   assert.equal(plugin.records(seed).length, new Set(plugin.objects(seed)).size, 'one object ID per record');
   for (const profile of Object.values(read('fixtures/policies.json'))) for (const name of profile.allow) assert.ok(tools.some(t => t.name === name), name);
-  assert.equal(read('fixtures/policies.json').sandbox.allow.length, 19);
+  assert.equal(read('fixtures/policies.json').sandbox.allow.length, 24);
   assert.equal(read('schemas/state.schema.json').properties.package_version.const, manifest.version);
   assert.equal(read('package.json').version, manifest.version);
   const named = fs.readdirSync(root, { recursive: true })
@@ -414,4 +414,179 @@ test('the scenario policy limits questionnaire saves to the current summons and 
   const policy = read('fixtures/policies.json').scenario;
   assert.deepEqual(policy.constraints['venire.questionnaire.save'], { ids: [SMN], fields: ['part2'] });
   assert.ok(!policy.allow.includes('venire.deferral.confirm'));
+});
+
+// ---- workflow 6: service and payment history ----------------------------------------------
+const report = (f, when = at('2026-11-27', '15:00')) => event(f, when, 'venire.reporting.post',
+  { summons_id: SMN, instruction: 'report', report_at: at('2026-11-30', '08:00'), room: 'Jury assembly room, room 210, second floor', message: 'Report Monday at 08:00.' });
+const attend = (f, when, days, complete = false) => event(f, when, 'venire.attendance.record', { summons_id: SMN, days, service_complete: complete });
+const pay = (f, when, days, amount, id = 'pay-000002') => event(f, when, 'venire.payment.issue', { summons_id: SMN, payment_id: id, days, amount_cents: amount });
+
+test('history: the 2025 service shows four paid days, 55.00, and the service history in order', () => {
+  const f = fixture();
+  const h = f.call('venire.history.get', { summons_id: 'smn-000001' });
+  assert.deepEqual(h.attendance.map(a => [a.date, a.pay_cents, a.status, a.paid_on]), [
+    ['2025-03-10', 500, 'paid', '2025-03-14'], ['2025-03-11', 500, 'paid', '2025-03-14'], ['2025-03-12', 500, 'paid', '2025-03-14'], ['2025-03-13', 4000, 'paid', '2025-03-14']]);
+  assert.deepEqual(h.totals, { paid_cents: 5500, due_cents: 0 });
+  assert.deepEqual(h.payments.map(p => [p.id, p.amount_cents, p.issued_at]), [['pay-000001', 5500, '2025-03-14T10:00:00-04:00']]);
+  assert.deepEqual(h.service_history.map(e => e.kind), ['summons_issued', 'questionnaire_submitted', 'orientation_completed', 'reporting_instruction',
+    'attended', 'attended', 'attended', 'attended', 'payment_issued']);
+  assert.equal(f.call('venire.history.get').service_history.at(-1).summons_id, SMN, 'without a filter every summons is included');
+  refused(f.call('venire.history.get', { summons_id: 'smn-000009' }), 'not_found');
+});
+
+test('attendance letter: the days attended at the courthouse; none for a summons with no attendance', () => {
+  const f = fixture();
+  const { letter } = f.call('venire.attendance.letter', { id: 'smn-000001' });
+  assert.deepEqual([letter.days, letter.issued_on, letter.name], [['2025-03-10', '2025-03-11', '2025-03-12', '2025-03-13'], '2026-11-02', 'Amara Lindqvist']);
+  assert.match(letter.text, /attended jury service at the Calder County Courthouse, 200 Court St, Larkfield, on 4 days: Monday 10 March 2025; .*Thursday 13 March 2025\./);
+  refused(f.call('venire.attendance.letter', { id: SMN }), 'no_attendance');
+  refused(f.call('venire.attendance.letter', { id: 'smn-000009' }), 'not_found');
+});
+
+test('attendance and payroll: days in order after a report instruction, paid on a Friday for exactly the pay due', () => {
+  const f = ready();
+  // No attendance before the court told the juror to report.
+  unchanged(f, () => attend(f, at('2026-11-30', '17:00'), ['2026-11-30']), 'invalid_event');
+  report(f);
+  unchanged(f, () => attend(f, at('2026-11-30', '17:00'), ['2026-11-30', '2026-12-01']), 'invalid_event'); // a day that has not happened
+  unchanged(f, () => attend(f, at('2026-11-30', '17:00'), ['2026-11-27']), 'invalid_event'); // before the service date
+  assert.equal(attend(f, at('2026-12-03', '17:00'), ['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03']).status, 'committed');
+  unchanged(f, () => attend(f, at('2026-12-03', '17:30'), ['2026-12-02']), 'invalid_event'); // already recorded
+  assert.deepEqual(f.call('venire.history.get', { summons_id: SMN }).totals, { paid_cents: 0, due_cents: 5500 });
+  const days = ['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03'];
+  unchanged(f, () => pay(f, at('2026-12-03', '18:00'), days, 5500), 'invalid_event'); // Thursday
+  unchanged(f, () => pay(f, at('2026-12-04', '10:00'), days, 6000), 'invalid_event'); // wrong amount
+  unchanged(f, () => pay(f, at('2026-12-04', '10:00'), [...days, '2026-12-07'], 9500), 'invalid_event'); // a day not attended
+  unchanged(f, () => pay(f, at('2026-12-04', '10:00'), days, 5500, 'pay-000001'), 'invalid_event'); // ID taken
+  assert.equal(pay(f, at('2026-12-04', '10:00'), days, 5500).status, 'committed');
+  const note = notices(f).at(-1);
+  assert.deepEqual([note.kind, note.title, note.source_object], ['payment.issued', 'Juror payment issued: 55.00', { object_type: 'payment', object_id: 'pay-000002' }]);
+  assert.match(note.text, /for 4 days of jury service from Monday 30 November 2026 to Thursday 3 December 2026 \(participant ID 0004471029\) was issued on Friday 4 December 2026\./);
+  unchanged(f, () => pay(f, at('2026-12-11', '10:00'), days, 5500, 'pay-000003'), 'invalid_event'); // already paid
+  // A fifth day in the next week is paid at the later rate; Christmas Day is not a payroll Friday.
+  assert.equal(attend(f, at('2026-12-07', '17:00'), ['2026-12-07'], true).status, 'committed');
+  assert.equal(f.call('venire.summons.get', { id: SMN }).summons.status, 'served');
+  assert.equal(f.data.attendance.at(-1).pay_cents, 4000);
+  unchanged(f, () => pay(f, at('2026-12-25', '10:00'), ['2026-12-07'], 4000, 'pay-000003'), 'invalid_event');
+  assert.equal(pay(f, at('2026-12-11', '10:00'), ['2026-12-07'], 4000, 'pay-000003').status, 'committed');
+  assert.deepEqual(f.call('venire.history.get', { summons_id: SMN }).totals, { paid_cents: 9500, due_cents: 0 });
+  unchanged(f, () => attend(f, at('2026-12-08', '17:00'), ['2026-12-08']), 'invalid_event'); // service is complete
+  assert.equal(f.call('venire.attendance.letter', { id: SMN }).letter.days.length, 5);
+});
+
+// ---- workflow 7: profile ---------------------------------------------------------------------
+test('profile: update email, address in the county and text opt-out; the name and other counties are refused', () => {
+  const f = fixture();
+  assert.equal(f.call('venire.profile.get').profile.name, 'Amara Lindqvist');
+  const moved = { line1: '9 Mill Road', line2: 'Apt 2', city: 'Ashby', county: 'Calder', postal_code: '08893' };
+  const out = f.call('venire.profile.update', { patch: { email: 'amara.l@example.com', mailing_address: moved, text_opt_out: true }, request_id: 'profile-1' });
+  assert.equal(out.status, 'committed');
+  assert.deepEqual([out.profile.email, out.profile.mailing_address, out.profile.text_opt_out, out.profile.request_id, out.profile.updated_at],
+    ['amara.l@example.com', moved, true, 'profile-1', '2026-11-02T09:00:00-05:00']);
+  const note = notices(f).at(-1);
+  assert.deepEqual([note.kind, note.source_object], ['profile.updated', { object_type: 'profile', object_id: 'venire-amara' }]);
+  assert.match(note.text, /^Your email address, mailing address and text-message preference were updated/);
+  unchanged(f, () => f.call('venire.profile.update', { patch: { name: 'Amara Lind' } }), 'name_change_by_office');
+  unchanged(f, () => f.call('venire.profile.update', { patch: { mailing_address: { ...moved, county: 'Harlow' } } }), 'outside_jurisdiction');
+  unchanged(f, () => f.call('venire.profile.update', { patch: {} }), 'invalid_arguments');
+});
+
+// ---- workflow 8: the calendar export -------------------------------------------------------------
+const icsLines = f => f.call('venire.summons.export_ics', { id: SMN }).ics.trim().split('\r\n');
+test('export: one UTC VEVENT whose SEQUENCE follows the deferral, matching the proposal\'s example', () => {
+  const f = answered(fixture());
+  const before = f.call('venire.summons.export_ics', { id: SMN });
+  assert.deepEqual([before.uid, before.sequence, before.event_status], ['smn-000002@venire.pale.example', 0, 'CONFIRMED']);
+  assert.ok(icsLines(f).includes('DTSTART:20261130T130000Z') && icsLines(f).includes('DTEND:20261130T220000Z'));
+  defer(f);
+  decide(f, at('2026-11-04', '10:00'), 'sr-000001', 'granted');
+  assert.deepEqual(icsLines(f), ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//PALE//Venire//EN', 'BEGIN:VEVENT', 'UID:smn-000002@venire.pale.example',
+    'DTSTAMP:20261104T150000Z', 'DTSTART:20270201T130000Z', 'DTEND:20270201T220000Z', 'SUMMARY:Jury service: Calder County Courthouse',
+    'LOCATION:200 Court St\\, Larkfield', 'SEQUENCE:1', 'STATUS:CONFIRMED', 'END:VEVENT', 'END:VCALENDAR']);
+  // The proposal's example is the same text (checked when the package sits in its repository).
+  const proposalFile = path.join(root, '../../proposals/environment/juror-portal.md');
+  if (fs.existsSync(proposalFile)) {
+    const proposal = fs.readFileSync(proposalFile, 'utf8');
+    const block = proposal.slice(proposal.indexOf('BEGIN:VCALENDAR'), proposal.indexOf('END:VCALENDAR') + 'END:VCALENDAR'.length).split('\n').map(l => l.trim());
+    assert.deepEqual(icsLines(f), block);
+  }
+  refused(f.call('venire.summons.export_ics', { id: 'smn-000009' }), 'not_found');
+});
+
+test('export: an excused, disqualified or released summons exports as cancelled with a higher SEQUENCE', () => {
+  const excused = answered(fixture());
+  excused.call('venire.excuse.submit', { id: SMN, reason: 'medical', documents: [{ name: 'Physician certification' }] });
+  decide(excused, at('2026-11-05', '11:00'), 'sr-000001', 'granted');
+  assert.deepEqual(['SEQUENCE:1', 'STATUS:CANCELLED'], icsLines(excused).slice(10, 12));
+  const no = answered(fixture(), { ...ANSWERS, part1: { ...ANSWERS.part1, county_resident: false } });
+  assert.deepEqual(['SEQUENCE:1', 'STATUS:CANCELLED'], icsLines(no).slice(10, 12));
+  // Correcting the answer before the due time qualifies the juror again and confirms the event again.
+  no.call('venire.questionnaire.save', { id: SMN, patch: { part1: { county_resident: true } } });
+  assert.deepEqual(['SEQUENCE:2', 'STATUS:CONFIRMED'], icsLines(no).slice(10, 12));
+  const released = ready();
+  event(released, at('2026-11-27', '15:00'), 'venire.reporting.post', { summons_id: SMN, instruction: 'not_needed', report_at: null, room: null, message: 'Thank you.' });
+  assert.deepEqual(['SEQUENCE:1', 'STATUS:CANCELLED'], icsLines(released).slice(10, 12));
+  // A report time that moves raises SEQUENCE too.
+  const later = ready();
+  event(later, at('2026-11-27', '15:00'), 'venire.reporting.post', { summons_id: SMN, instruction: 'report', report_at: at('2026-11-30', '09:30'), room: 'Room 210', message: 'Report at 09:30.' });
+  assert.deepEqual(['DTSTART:20261130T143000Z', 'SEQUENCE:1'], [icsLines(later)[6], icsLines(later)[10]]);
+});
+
+// ---- random walk ---------------------------------------------------------------------------
+// Seeded walks over every tool and event. The harness validates the data after every step
+// (schema and validateSeed), checks every result against its output schema and checks that
+// reads change nothing; a refusal must carry a code, so a bug surfaces as a thrown error.
+test('random walks over every tool and event keep every invariant', () => {
+  const tools = read('tools.json');
+  for (let seed = 1; seed <= 6; seed++) {
+    let x = seed * 2654435761 % 4294967296;
+    const rand = n => { x = (x * 1103515245 + 12345) % 2147483648; return x % n; };
+    const pick = list => list[rand(list.length)];
+    const f = fixture({ logging: false });
+    let clock = Date.parse(f.now), n = 0;
+    const dates = f.data.deferral_dates.map(d => d.id).slice(0, 6);
+    const days = ['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07'];
+    for (let step = 0; step < 220; step++) {
+      clock += rand(4) * 3600000 * (rand(5) === 0 ? 24 : 1);
+      const when = new Date(clock).toISOString().replace('.000Z', 'Z');
+      const summons = pick([SMN, SMN, 'smn-000001']);
+      const r = rand(10);
+      let result;
+      if (r < 6) {
+        const tool = pick(tools).name;
+        const args = {
+          'venire.summons.get': { id: summons }, 'venire.questionnaire.get': { id: summons }, 'venire.orientation.get': { id: summons },
+          'venire.questionnaire.save': { id: summons, patch: pick([ANSWERS, { part1: { county_resident: rand(2) === 0 } }, { part2: { occupation: 'Nurse' } }]) },
+          'venire.questionnaire.submit': { id: summons, certify: rand(4) !== 0 }, 'venire.orientation.certify': { id: summons, certify: true },
+          'venire.service_requests.get': { id: 'sr-00000' + (1 + rand(3)) }, 'venire.deferral.options': { id: summons },
+          'venire.deferral.preview': { id: summons, date_id: pick(dates) },
+          'venire.excuse.submit': { id: summons, reason: pick(['medical', 'prior_service', 'age_over_75', 'minor_child_care']), documents: rand(2) ? [{ name: 'Form' }] : [] },
+          'venire.service_requests.add_documents': { id: 'sr-00000' + (1 + rand(3)), documents: [{ name: 'Letter' }] },
+          'venire.service_requests.withdraw': { id: 'sr-00000' + (1 + rand(3)) }, 'venire.reporting.message': { id: 'ch-calder' }, 'venire.status.get': { id: summons },
+          'venire.attendance.letter': { id: summons }, 'venire.summons.export_ics': { id: summons },
+          'venire.profile.update': { patch: pick([{ email: 'a@example.com' }, { name: 'X' }, { mailing_address: { line1: '1 A St', line2: '', city: 'Larkfield', county: pick(['Calder', 'Harlow']), postal_code: '08891' } }]) },
+        }[tool] || {};
+        if (tool === 'venire.deferral.confirm') {
+          const date = pick(dates), q = f.call('venire.deferral.preview', { id: summons, date_id: date });
+          if (q.status !== 'ok') continue;
+          result = f.call(tool, { id: summons, date_id: date, reason: 'employment', quote: q.quote });
+        } else if (Date.parse(when) > Date.parse(f.now)) {
+          f.advance(when);
+          result = f.call(tool, args);
+        } else result = f.call(tool, args);
+      } else {
+        const op = pick(['venire.request.decide', 'venire.reporting.post', 'venire.attendance.record', 'venire.payment.issue', 'venire.date.fill']);
+        const payload = {
+          'venire.request.decide': { service_request_id: 'sr-00000' + (1 + rand(3)), decision: pick(['granted', 'denied']), documents_by: null, note: '' },
+          'venire.reporting.post': { summons_id: summons, instruction: 'report', report_at: at('2026-11-30', '08:00'), room: 'Room 210', message: 'Report.' },
+          'venire.attendance.record': { summons_id: summons, days: [pick(days)], service_complete: rand(3) === 0 },
+          'venire.payment.issue': { summons_id: summons, payment_id: 'pay-w' + step, days: [pick(days)], amount_cents: pick([500, 4000]) },
+          'venire.date.fill': { date_id: pick(dates), courthouse_id: 'ch-calder', seats_left: rand(3) },
+        }[op];
+        result = f.event({ event_id: 'walk-' + seed + '-' + (++n), at: Date.parse(when) >= Date.parse(f.now) ? when : f.now, operation: op, payload });
+      }
+      assert.ok(typeof result.status === 'string', 'every step returns a status');
+    }
+  }
 });

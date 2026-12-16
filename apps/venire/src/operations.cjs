@@ -9,6 +9,8 @@ const handlers = {
   ...require('./questionnaire.cjs').tools,
   ...require('./requests.cjs').tools,
   ...require('./notices.cjs').tools,
+  ...require('./history.cjs').tools,
+  ...require('./profile.cjs').tools,
 };
 // Tools without expected_version are reads. The catalog in tools.json says the same thing;
 // tests/business.test.cjs checks the two agree.

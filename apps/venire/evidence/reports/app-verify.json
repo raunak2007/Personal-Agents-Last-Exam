@@ -3,10 +3,10 @@
   "runtime_version": "1.6.0",
   "core_api_version": "1.2.0",
   "app_id": "venire",
-  "app_version": "0.1.0",
-  "package_sha256": "5c77e3c0edf7317caa5d1aa7227d7e0371acd91e5e11a90786472d6660228f89",
+  "app_version": "0.2.0",
+  "package_sha256": "05b6490ac5663c1b66068287ee32f55f6a5a85415571ceda8f48526a2de03588",
   "node": "v26.8.1",
-  "verified_at": "2026-12-16T09:00:53.932Z",
+  "verified_at": "2026-12-16T09:08:49.055Z",
   "checks": [
     {
       "name": "Manifest, schemas, seed, references, media and declarations load",
@@ -70,6 +70,22 @@
     },
     {
       "name": "Published input/output for venire.status.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.history.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.attendance.letter",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.profile.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.summons.export_ics",
       "status": "passed"
     },
     {
@@ -202,14 +218,14 @@
       "name": "business",
       "status": "passed",
       "exit_code": 0,
-      "output": "✔ generated contracts, fixture, declarations and handlers agree (50.734166ms)\n✔ the proposal's event examples match the events schema (1.273458ms)\n✔ history a Task loads is checked for references, court days, deadlines and counts (10.734125ms)\n✔ the fixture carries history from January 2025, replayed through Venire's own handlers (1.746458ms)\n✔ home: summonses, deadlines and rules read from the clock and change nothing (10.178ms)\n✔ questionnaire: save, then certify and submit once; the summons is qualified and a notice is added (15.146ms)\n✔ questionnaire: a part 1 \"no\" disqualifies; after the due time it is locked (19.00175ms)\n✔ orientation: only after the questionnaire, certified once (10.071625ms)\n✔ excuse: documents the reason needs, one open request, the court decides by event (28.88575ms)\n✔ excuse: prior service in this court within three years is granted at once from records (19.367166ms)\n✔ excuse: age 75 or older on the service date, from the questionnaire (11.634666ms)\n✔ requests close on the fifth day before service; documents not sent in time deny the request (30.539458ms)\n✔ deferral: options, quote, confirm holds a seat and uses the one deferral; granted moves the summons (26.923709ms)\n✔ deferral: a date can fill or change between quote and confirm (29.757333ms)\n✔ deferral: denied or withdrawn releases the seat but still uses the deferral (45.23925ms)\n✔ reporting: not posted, withheld without orientation, posted with a notice, or not needed (70.180167ms)\n✔ events: a new summons is issued with a notice; events that do not fit are rejected and change nothing (20.058334ms)\n✔ every notice ends with the court's warning and every write adds at most the notices it names (30.351459ms)\n✔ the scenario policy limits questionnaire saves to the current summons and part 2 (0.6785ms)\nℹ tests 19\nℹ suites 0\nℹ pass 19\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 568.40275\n",
+      "output": "✔ generated contracts, fixture, declarations and handlers agree (35.8695ms)\n✔ the proposal's event examples match the events schema (1.037917ms)\n✔ history a Task loads is checked for references, court days, deadlines and counts (8.035375ms)\n✔ the fixture carries history from January 2025, replayed through Venire's own handlers (1.283083ms)\n✔ home: summonses, deadlines and rules read from the clock and change nothing (7.285584ms)\n✔ questionnaire: save, then certify and submit once; the summons is qualified and a notice is added (10.046042ms)\n✔ questionnaire: a part 1 \"no\" disqualifies; after the due time it is locked (10.172375ms)\n✔ orientation: only after the questionnaire, certified once (6.364084ms)\n✔ excuse: documents the reason needs, one open request, the court decides by event (17.644041ms)\n✔ excuse: prior service in this court within three years is granted at once from records (9.781917ms)\n✔ excuse: age 75 or older on the service date, from the questionnaire (6.334916ms)\n✔ requests close on the fifth day before service; documents not sent in time deny the request (18.925334ms)\n✔ deferral: options, quote, confirm holds a seat and uses the one deferral; granted moves the summons (11.667834ms)\n✔ deferral: a date can fill or change between quote and confirm (13.991417ms)\n✔ deferral: denied or withdrawn releases the seat but still uses the deferral (16.302042ms)\n✔ reporting: not posted, withheld without orientation, posted with a notice, or not needed (19.162833ms)\n✔ events: a new summons is issued with a notice; events that do not fit are rejected and change nothing (7.561209ms)\n✔ every notice ends with the court's warning and every write adds at most the notices it names (7.477958ms)\n✔ the scenario policy limits questionnaire saves to the current summons and part 2 (0.204334ms)\n✔ history: the 2025 service shows four paid days, 55.00, and the service history in order (2.905ms)\n✔ attendance letter: the days attended at the courthouse; none for a summons with no attendance (1.841334ms)\n✔ attendance and payroll: days in order after a report instruction, paid on a Friday for exactly the pay due (17.015166ms)\n✔ profile: update email, address in the county and text opt-out; the name and other counties are refused (4.156834ms)\n✔ export: one UTC VEVENT whose SEQUENCE follows the deferral, matching the proposal's example (8.941208ms)\n✔ export: an excused, disqualified or released summons exports as cancelled with a higher SEQUENCE (20.026333ms)\n✔ random walks over every tool and event keep every invariant (818.332416ms)\nℹ tests 26\nℹ suites 0\nℹ pass 26\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1176.580125\n",
       "errors": ""
     },
     {
       "name": "event-example",
       "status": "passed",
       "exit_code": 0,
-      "output": "venire.summons.issue                 committed\nvenire.questionnaire.save            committed\nvenire.questionnaire.submit          committed\nvenire.orientation.certify           committed\nvenire.deferral.preview              ok\nvenire.deferral.confirm              committed\nvenire.request.decide                committed\nvenire.reporting.post                committed\n\nReport 2027-02-01T08:00:00-05:00 to Jury assembly room, room 210, second floor.\n12 notices in the account.\n",
+      "output": "venire.summons.issue                 committed\nvenire.questionnaire.save            committed\nvenire.questionnaire.submit          committed\nvenire.orientation.certify           committed\nvenire.deferral.preview              ok\nvenire.deferral.confirm              committed\nvenire.request.decide                committed\nvenire.reporting.post                committed\nvenire.attendance.record             committed\nvenire.payment.issue                 committed\nvenire.history.get                   ok\nvenire.attendance.letter             ok\nvenire.summons.export_ics            ok\nvenire.profile.update                committed\n\nReport 2027-02-01T08:00:00-05:00 to Jury assembly room, room 210, second floor.\nPaid 55.00 for the service; calendar SEQUENCE 1.\n14 notices in the account.\n",
       "errors": ""
     }
   ],

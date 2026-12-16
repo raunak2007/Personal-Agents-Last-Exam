@@ -107,6 +107,31 @@
           "caller": "agent"
         },
         {
+          "name": "venire.history.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.attendance.letter",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.profile.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.profile.update",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.summons.export_ics",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
           "name": "venire.notifications.list",
           "effect": "read",
           "caller": "agent"
@@ -189,6 +214,16 @@
       },
       {
         "type": "venire.reporting.post",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "venire.attendance.record",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "venire.payment.issue",
         "schema_ref": "schemas/events.schema.json",
         "status": "implemented"
       }

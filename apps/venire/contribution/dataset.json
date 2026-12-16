@@ -1,7 +1,7 @@
 {
   "schema_version": "pale.dataset.v1",
   "dataset_id": "venire-minimal",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Invented court catalog and one juror account for the fictional Calder County, with history from January 2025 to the fixture clock on 2 November 2026: one courthouse, 42 court holidays, 23 deferral dates with seats, a 2025 summons that was answered, attended for four days and paid, and the current summons for 30 November 2026 with its questionnaire not started, and 6 notices. No real court, people, addresses or participant IDs.",
   "record_source_ids": [
     "scripted"
@@ -10,7 +10,7 @@
     {
       "source_id": "scripted",
       "kind": "synthetic",
-      "description": "Records written by the deterministic script scripts/build-fixture.cjs. The court catalog, rules, holidays and deferral dates are hand-authored; summonses, the questionnaire, orientation, the reporting instruction and notices come from replaying a scripted history through Venire's own handlers. The 2025 attendance and payment are written by the script under the court's pay rule. Court rules (deadlines, one deferral, excuse reasons, pay rates) follow the public My Jury Service help pages; no record is copied from them.",
+      "description": "Records written by the deterministic script scripts/build-fixture.cjs. The court catalog, rules, holidays and deferral dates are hand-authored; summonses, the questionnaire, orientation, the reporting instruction, the 2025 attendance and payment, and notices come from replaying a scripted history through Venire's own handlers. Court rules (deadlines, one deferral, excuse reasons, pay rates) follow the public My Jury Service help pages; no record is copied from them.",
       "uri": null,
       "license": "MIT",
       "usage": "permitted",
@@ -18,7 +18,7 @@
       "generation": {
         "method": "deterministic template script with scripted replay through the App handlers",
         "tool": "apps/venire/scripts/build-fixture.cjs",
-        "tool_version": "0.1.0",
+        "tool_version": "0.2.0",
         "seed": null,
         "parameters": {
           "courthouses": 1,

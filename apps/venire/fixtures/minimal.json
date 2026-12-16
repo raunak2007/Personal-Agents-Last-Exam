@@ -627,10 +627,10 @@
         "object_id": "pay-000001"
       },
       "title": "Juror payment issued: 55.00",
-      "text": "A payment of 55.00 for 4 days of jury service (10 to 13 March 2025, participant ID 0003915577) was issued on Friday 14 March 2025. The court never asks for banking information, your Social Security number or payment by phone or email.",
+      "text": "A payment of 55.00 for 4 days of jury service from Monday 10 March 2025 to Thursday 13 March 2025 (participant ID 0003915577) was issued on Friday 14 March 2025. The court never asks for banking information, your Social Security number or payment by phone or email.",
       "cause": {
-        "type": "seed",
-        "id": "pay-000001"
+        "type": "event",
+        "id": "seed-evt-7"
       }
     },
     {
@@ -645,7 +645,7 @@
       "text": "You have been summoned for jury service on Monday 30 November 2026 at 08:00 (UTC-05:00) at the Calder County Courthouse, 200 Court St, Larkfield (participant ID 0004471029). Complete your juror qualification questionnaire by 23:59 on Thursday 26 November 2026, then watch the orientation video and certify it. The court never asks for banking information, your Social Security number or payment by phone or email.",
       "cause": {
         "type": "event",
-        "id": "seed-evt-6"
+        "id": "seed-evt-8"
       }
     }
   ]

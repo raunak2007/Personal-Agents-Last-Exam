@@ -102,4 +102,4 @@ const summonsSummary = (ctx, data, s) => ({ id: s.id, participant_id: s.particip
 const notificationView = n => ({ id: n.id, kind: n.kind, created_at: n.created_at, source_object: n.source_object, title: n.title, text: n.text });
 
 module.exports = { courthouseOf, courthouseView, questionnaireOf, submitted, openRequest, summonsStatus, questionnaireStatus, missingAnswers, questionnaireView,
-  orientationView, requestView, instructionView, summonsView, summonsSummary, notificationView, reasonLabel };
+  orientationView, requestView, instructionView, summonsView, summonsSummary, notificationView, reasonLabel, latestInstruction };

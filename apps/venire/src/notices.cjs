@@ -86,6 +86,22 @@ function reportingPosted(ctx, data, summons, instruction, cause) {
   return notify(ctx, data, 'reporting.posted', 'summons', summons.id, title, text, cause);
 }
 
+const money = cents => (cents / 100).toFixed(2);
+function paymentIssued(ctx, data, payment, cause) {
+  const summons = data.summonses.find(s => s.id === payment.summons_id);
+  const days = [...payment.days].sort(), first = local(days[0] + 'T12:00:00Z', 'UTC').longDate, last = local(days.at(-1) + 'T12:00:00Z', 'UTC').longDate;
+  const span = days.length === 1 ? 'on ' + first : 'from ' + first + ' to ' + last;
+  return notify(ctx, data, 'payment.issued', 'payment', payment.id, 'Juror payment issued: ' + money(payment.amount_cents),
+    'A payment of ' + money(payment.amount_cents) + ' for ' + days.length + ' day' + (days.length === 1 ? '' : 's') + ' of jury service ' + span + ' (' + pid(summons) +
+    ') was issued on ' + local(payment.issued_at, data.timezone).longDate + '.', cause);
+}
+
+function profileUpdated(ctx, data, labels, cause) {
+  const what = labels.length === 1 ? labels[0] : labels.slice(0, -1).join(', ') + ' and ' + labels.at(-1);
+  return notify(ctx, data, 'profile.updated', 'profile', data.account_id, 'Your juror profile was updated',
+    'Your ' + what + ' ' + (labels.length === 1 ? 'was' : 'were') + ' updated in your juror profile. If you did not make this change, contact the jury management office.', cause);
+}
+
 const list = (ctx, data) => ({ notifications: data.notifications.map(notificationView) });
 
-module.exports = { notify, summonsIssued, questionnaireReceived, orientationCompleted, requestReceived, requestDecided, reportingPosted, tools: { 'venire.notifications.list': list } };
+module.exports = { notify, summonsIssued, questionnaireReceived, orientationCompleted, requestReceived, requestDecided, reportingPosted, paymentIssued, profileUpdated, tools: { 'venire.notifications.list': list } };

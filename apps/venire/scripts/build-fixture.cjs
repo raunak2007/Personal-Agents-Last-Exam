@@ -1,9 +1,8 @@
 'use strict';
 // Writes fixtures/minimal.json: the court catalog for the fictional Calder County court and
 // one juror's history, from January 2025 to the fixture clock. The catalog is hand-written;
-// the history is replayed through Venire's own handlers, so the stored records are exactly
-// what the App would store. Attendance and payroll records, whose events arrive in a later
-// milestone, are written as the court's rules give them. Everything here is invented.
+// the history, attendance and payroll included, is replayed through Venire's own handlers,
+// so the stored records are exactly what the App would store. Everything here is invented.
 //
 //   node scripts/build-fixture.cjs           write the fixture
 //   node scripts/build-fixture.cjs --check   fail if the stored fixture differs
@@ -101,17 +100,9 @@ function replay(data) {
   call('2025-02-04T20:05:00-05:00', 'venire.orientation.certify', { id: 'smn-000001', certify: true });
   event('2025-03-07T15:00:00-05:00', 'venire.reporting.post', { summons_id: 'smn-000001', instruction: 'report', report_at: '2025-03-10T08:00:00-04:00',
     room: 'Jury assembly room, room 210, second floor', message: 'Report Monday at 08:00 to the jury assembly room. Bring your parking ticket to be validated.' });
-  step('2025-03-14T10:00:00-04:00', (c, d) => {
-    const days = ['2025-03-10', '2025-03-11', '2025-03-12', '2025-03-13'];
-    days.forEach((date, i) => d.attendance.push({ id: 'att-' + String(i + 1).padStart(6, '0'), summons_id: 'smn-000001', date, pay_cents: i < 3 ? 500 : 4000, status: 'paid', payment_id: 'pay-000001' }));
-    d.payments.push({ id: 'pay-000001', summons_id: 'smn-000001', days, amount_cents: 5500, issued_at: c.virtual_now });
-    Object.assign(d.summonses[0], { status: 'served', updated_at: '2025-03-13T17:00:00-04:00' });
-    d.notifications.push({ id: 'ntf-' + String(d.notifications.length + 1).padStart(6, '0'), kind: 'payment.issued', created_at: c.virtual_now,
-      source_object: { object_type: 'payment', object_id: 'pay-000001' }, title: 'Juror payment issued: 55.00',
-      text: 'A payment of 55.00 for 4 days of jury service (10 to 13 March 2025, participant ID 0003915577) was issued on Friday 14 March 2025. The court never asks for banking information, your Social Security number or payment by phone or email.',
-      cause: { type: 'seed', id: 'pay-000001' } });
-    return d;
-  });
+  const days = ['2025-03-10', '2025-03-11', '2025-03-12', '2025-03-13'];
+  event('2025-03-13T17:00:00-04:00', 'venire.attendance.record', { summons_id: 'smn-000001', days, service_complete: true });
+  event('2025-03-14T10:00:00-04:00', 'venire.payment.issue', { summons_id: 'smn-000001', payment_id: 'pay-000001', days, amount_cents: 5500 });
 
   // 2026: the current summons, issued in October, questionnaire not started yet.
   issue('2026-10-05T10:00:00-04:00', 'smn-000002', '0004471029', '2026-11-30');

@@ -234,6 +234,8 @@ const EVENTS = {
     room: nullable(str(200)),
     message: str(2000),
   }),
+  'venire.attendance.record': obj({ summons_id: id, days: list(date, { minItems: 1, maxItems: 60, uniqueItems: true }), service_complete: bool }),
+  'venire.payment.issue': obj({ summons_id: id, payment_id: id, days: list(date, { minItems: 1, maxItems: 200, uniqueItems: true }), amount_cents: int(1) }),
 };
 const events = {
   $schema: 'https://json-schema.org/draft/2020-12/schema',
@@ -325,6 +327,12 @@ const deferralQuote = obj({
 const reasonList = list(obj({ reason: str(60), label: str(200), needs: str(300), documents_required: int(0, 5) }), { maxItems: 30 });
 const notificationView = obj({ id, kind: oneOfValues(...NOTICE_KINDS), created_at: dateTime, source_object: sourceObject, title: str(200), text: str(20000) });
 const documentsInput = list(documentRef, { maxItems: 10 });
+const attendanceView = obj({ id, summons_id: id, date, pay_cents: int(0), status: oneOfValues('due', 'paid'), payment_id: nullable(id), paid_on: nullable(date) });
+const HISTORY_KINDS = ['summons_issued', 'questionnaire_submitted', 'orientation_completed', 'request_submitted', 'request_decided', 'reporting_instruction', 'attended', 'payment_issued'];
+const historyEntry = obj({ date, summons_id: id, kind: oneOfValues(...HISTORY_KINDS), text: str(500) });
+const letter = obj({ summons_id: id, participant_id: summons.properties.participant_id, name: str(120), courthouse_name: str(120), days: list(date, { minItems: 1, maxItems: 200 }), issued_on: date, text: str(4000) });
+const profilePatch = obj({ name: str(120), email: nullable(str(200)), mobile_phone: nullable(str(40)), mailing_address: address, text_opt_out: bool },
+  ['name', 'email', 'mobile_phone', 'mailing_address', 'text_opt_out']);
 
 // ---- tools ---------------------------------------------------------------------------------
 // input: properties of the call (writes get request_id and expected_version added).
@@ -378,6 +386,20 @@ const TOOLS = [
     'courthouse id', { id }, [], { courthouse: courthouseView, message: str(20000), check_after_local: str(5) }),
   read('status.get', 'Read the reporting instruction for a summons: report in person at a time and room, service not needed, not posted yet, or withheld because the questionnaire or orientation is not done.',
     SUMMONS, { id }, [], { summons_id: id, service_date: date, report_at: dateTime, instruction: instructionView }),
+  // Service and payment history
+  read('history.get', 'Read the service and payment history: each attended day with the pay for it and whether it was paid, the payments issued, totals, and the service history (summons issued, questionnaire submitted, orientation completed, requests, reporting instructions, attendance, payments) oldest first. summons_id narrows to one summons.',
+    ACCOUNT, { summons_id: id }, ['summons_id'],
+    { attendance: list(attendanceView, { maxItems: 2000 }), payments: list(payment, { maxItems: 500 }), totals: obj({ paid_cents: int(0), due_cents: int(0) }), service_history: list(historyEntry) }),
+  read('attendance.letter', 'Read the attendance letter for a summons: the days the juror attended, at which courthouse, as a letter dated today. Refused with no_attendance when no day of attendance is recorded.',
+    SUMMONS, { id }, [], { letter }),
+  // Profile
+  read('profile.get', 'Read the juror\'s profile: name, email, mobile phone, mailing address and the text-message opt-out.',
+    ACCOUNT, {}, [], { profile }),
+  write('profile.update', 'Update the juror\'s profile. patch may hold email, mobile_phone, mailing_address and text_opt_out; given fields replace stored ones. The name can only be changed by the jury management office (name_change_by_office), and a mailing address outside the court\'s county is refused (outside_jurisdiction): moving away is a questionnaire answer, not a profile edit.',
+    ACCOUNT, { patch: profilePatch }, [], { profile }),
+  // Notices and calendar
+  read('summons.export_ics', 'Export a summons\'s service date as one iCalendar VEVENT in UTC, with a stable UID and a SEQUENCE that rises whenever the date, time or status changes, so importing each export into a calendar creates, moves or cancels one event. A summons that no longer needs the juror (excused, disqualified or not needed) exports as STATUS:CANCELLED. Changes nothing.',
+    SUMMONS, { id }, [], { summons_id: id, uid: str(200), sequence: int(0), event_status: oneOfValues('CONFIRMED', 'CANCELLED'), ics: str(4000) }),
   // Notices
   read('notifications.list', 'List the notices Venire has created for this account, oldest first. They stay readable here whether or not mail delivery happened.',
     ACCOUNT, {}, [], { notifications: list(notificationView) }),

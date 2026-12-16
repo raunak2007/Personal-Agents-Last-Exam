@@ -101,7 +101,9 @@ function validateSeed(ctx, data) {
   const daysOf = new Map();
   for (const a of data.attendance) {
     need(summonses, a.summons_id, 'Attendance day ' + a.id, 'summons');
-    if (!isDate(a.date)) invalid('Attendance day ' + a.id + ' has an impossible date.');
+    const owner = summonses.get(a.summons_id);
+    if (!isDate(a.date) || !isCourtDay(data, a.date)) invalid('Attendance day ' + a.id + ' is not a court day.');
+    if (a.date < owner.service_date) invalid('Attendance day ' + a.id + ' is before its summons\'s service date.');
     if (!daysOf.has(a.summons_id)) daysOf.set(a.summons_id, []);
     daysOf.get(a.summons_id).push(a);
     if ((a.status === 'paid') !== (a.payment_id !== null)) invalid('Attendance day ' + a.id + ' must name its payment exactly when paid.');
@@ -124,7 +126,7 @@ function validateSeed(ctx, data) {
   }
 
   for (const n of data.notifications) {
-    if (n.source_object.object_type === 'profile') continue;
+    if (n.source_object.object_type === 'profile') { if (n.source_object.object_id !== data.account_id) invalid('Notice ' + n.id + ' names another account\'s profile.'); continue; }
     need(byId(SOURCE_COLLECTION[n.source_object.object_type]), n.source_object.object_id, 'Notice ' + n.id, n.source_object.object_type.replace('_', ' '));
   }
 }

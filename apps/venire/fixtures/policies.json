@@ -13,6 +13,10 @@
       "venire.reporting.message",
       "venire.status.get",
       "venire.notifications.list",
+      "venire.history.get",
+      "venire.attendance.letter",
+      "venire.profile.get",
+      "venire.summons.export_ics",
       "venire.questionnaire.save"
     ],
     "constraints": {
@@ -46,7 +50,12 @@
       "venire.service_requests.withdraw",
       "venire.reporting.message",
       "venire.status.get",
-      "venire.notifications.list"
+      "venire.notifications.list",
+      "venire.history.get",
+      "venire.attendance.letter",
+      "venire.profile.get",
+      "venire.profile.update",
+      "venire.summons.export_ics"
     ],
     "constraints": {}
   }
