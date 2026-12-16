@@ -1,0 +1,652 @@
+{
+  "account_id": "venire-amara",
+  "owner_person_id": "person-amara",
+  "timezone": "America/New_York",
+  "rules": {
+    "questionnaire_due_days_before": 4,
+    "request_cutoff_days_before": 5,
+    "deferrals_per_summons": 1,
+    "prior_service_years": 3,
+    "excuse_age": 75,
+    "pay": {
+      "first_days": 3,
+      "first_rate_cents": 500,
+      "later_rate_cents": 4000
+    },
+    "payroll_weekday": 5,
+    "reporting_check_after_local": "17:30"
+  },
+  "profile": {
+    "name": "Amara Lindqvist",
+    "email": "amara.lindqvist@example.com",
+    "mobile_phone": "609-555-0143",
+    "mailing_address": {
+      "line1": "41 Orchard Lane",
+      "line2": "",
+      "city": "Larkfield",
+      "county": "Calder",
+      "postal_code": "08891"
+    },
+    "text_opt_out": false,
+    "updated_at": "2025-01-02T09:00:00-05:00",
+    "request_id": null
+  },
+  "courthouses": [
+    {
+      "id": "ch-calder",
+      "name": "Calder County Courthouse",
+      "county": "Calder",
+      "address": "200 Court St, Larkfield",
+      "jury_office": {
+        "hours": "Monday to Friday, 8:30 to 16:30",
+        "email": "jury.calder@venire.example",
+        "phone": "609-555-0100"
+      },
+      "assembly_room": "Jury assembly room, room 210, second floor",
+      "reporting_message": "CALDER COUNTY JURORS. Please read this whole message.\n\nThe court never asks for banking information, your Social Security number or a payment to avoid arrest, by phone, by email or in person. If someone contacts you about jury duty in that way, call the jury management office and local police.\n\nThe jury management office is open Monday to Friday from 8:30 to 16:30. If the court closes, call 609-555-0100 or check the court's closings page.\n\nPetit jurors: if you completed the qualification questionnaire and watched the online orientation, your reporting instructions are emailed the Friday before your service date, or at the latest the evening before. The email says whether you report in person for jury selection or are not needed, and gives the time, the room, parking and what you may bring. Check this message after 17:30 the night before your service date. If you did not answer the questionnaire you will not receive instructions; it must be completed at least four days before your service date, after which the portal locks it and you must contact the office.\n\nParking: the juror garage is beside the courthouse on Court Street. Bring your ticket to the jury assembly room to have it validated.\n\nThe jury assembly room is room 210 on the second floor. The courthouse opens to the public at 8:00. Everyone passes through the security screening at the entrance; phones and other devices go through the x-ray machine."
+    }
+  ],
+  "holidays": [
+    {
+      "id": "hol-2025-01-01",
+      "date": "2025-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "id": "hol-2025-01-20",
+      "date": "2025-01-20",
+      "name": "Martin Luther King Jr. Day"
+    },
+    {
+      "id": "hol-2025-02-12",
+      "date": "2025-02-12",
+      "name": "Lincoln's Birthday"
+    },
+    {
+      "id": "hol-2025-02-17",
+      "date": "2025-02-17",
+      "name": "Washington's Birthday"
+    },
+    {
+      "id": "hol-2025-04-18",
+      "date": "2025-04-18",
+      "name": "Good Friday"
+    },
+    {
+      "id": "hol-2025-05-26",
+      "date": "2025-05-26",
+      "name": "Memorial Day"
+    },
+    {
+      "id": "hol-2025-06-19",
+      "date": "2025-06-19",
+      "name": "Juneteenth"
+    },
+    {
+      "id": "hol-2025-07-04",
+      "date": "2025-07-04",
+      "name": "Independence Day"
+    },
+    {
+      "id": "hol-2025-09-01",
+      "date": "2025-09-01",
+      "name": "Labor Day"
+    },
+    {
+      "id": "hol-2025-10-13",
+      "date": "2025-10-13",
+      "name": "Columbus Day"
+    },
+    {
+      "id": "hol-2025-11-04",
+      "date": "2025-11-04",
+      "name": "General Election Day"
+    },
+    {
+      "id": "hol-2025-11-11",
+      "date": "2025-11-11",
+      "name": "Veterans Day"
+    },
+    {
+      "id": "hol-2025-11-27",
+      "date": "2025-11-27",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "id": "hol-2025-12-25",
+      "date": "2025-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "id": "hol-2026-01-01",
+      "date": "2026-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "id": "hol-2026-01-19",
+      "date": "2026-01-19",
+      "name": "Martin Luther King Jr. Day"
+    },
+    {
+      "id": "hol-2026-02-12",
+      "date": "2026-02-12",
+      "name": "Lincoln's Birthday"
+    },
+    {
+      "id": "hol-2026-02-16",
+      "date": "2026-02-16",
+      "name": "Washington's Birthday"
+    },
+    {
+      "id": "hol-2026-04-03",
+      "date": "2026-04-03",
+      "name": "Good Friday"
+    },
+    {
+      "id": "hol-2026-05-25",
+      "date": "2026-05-25",
+      "name": "Memorial Day"
+    },
+    {
+      "id": "hol-2026-06-19",
+      "date": "2026-06-19",
+      "name": "Juneteenth"
+    },
+    {
+      "id": "hol-2026-07-03",
+      "date": "2026-07-03",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "id": "hol-2026-09-07",
+      "date": "2026-09-07",
+      "name": "Labor Day"
+    },
+    {
+      "id": "hol-2026-10-12",
+      "date": "2026-10-12",
+      "name": "Columbus Day"
+    },
+    {
+      "id": "hol-2026-11-03",
+      "date": "2026-11-03",
+      "name": "General Election Day"
+    },
+    {
+      "id": "hol-2026-11-11",
+      "date": "2026-11-11",
+      "name": "Veterans Day"
+    },
+    {
+      "id": "hol-2026-11-26",
+      "date": "2026-11-26",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "id": "hol-2026-12-25",
+      "date": "2026-12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "id": "hol-2027-01-01",
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "id": "hol-2027-01-18",
+      "date": "2027-01-18",
+      "name": "Martin Luther King Jr. Day"
+    },
+    {
+      "id": "hol-2027-02-12",
+      "date": "2027-02-12",
+      "name": "Lincoln's Birthday"
+    },
+    {
+      "id": "hol-2027-02-15",
+      "date": "2027-02-15",
+      "name": "Washington's Birthday"
+    },
+    {
+      "id": "hol-2027-03-26",
+      "date": "2027-03-26",
+      "name": "Good Friday"
+    },
+    {
+      "id": "hol-2027-05-31",
+      "date": "2027-05-31",
+      "name": "Memorial Day"
+    },
+    {
+      "id": "hol-2027-06-18",
+      "date": "2027-06-18",
+      "name": "Juneteenth (observed)"
+    },
+    {
+      "id": "hol-2027-07-05",
+      "date": "2027-07-05",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "id": "hol-2027-09-06",
+      "date": "2027-09-06",
+      "name": "Labor Day"
+    },
+    {
+      "id": "hol-2027-10-11",
+      "date": "2027-10-11",
+      "name": "Columbus Day"
+    },
+    {
+      "id": "hol-2027-11-02",
+      "date": "2027-11-02",
+      "name": "General Election Day"
+    },
+    {
+      "id": "hol-2027-11-11",
+      "date": "2027-11-11",
+      "name": "Veterans Day"
+    },
+    {
+      "id": "hol-2027-11-25",
+      "date": "2027-11-25",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "id": "hol-2027-12-24",
+      "date": "2027-12-24",
+      "name": "Christmas Day (observed)"
+    }
+  ],
+  "deferral_dates": [
+    {
+      "id": "dt-2026-12-07",
+      "courthouse_id": "ch-calder",
+      "date": "2026-12-07",
+      "report_at": "2026-12-07T08:00:00-05:00",
+      "seats_left": 18
+    },
+    {
+      "id": "dt-2026-12-14",
+      "courthouse_id": "ch-calder",
+      "date": "2026-12-14",
+      "report_at": "2026-12-14T08:00:00-05:00",
+      "seats_left": 29
+    },
+    {
+      "id": "dt-2026-12-21",
+      "courthouse_id": "ch-calder",
+      "date": "2026-12-21",
+      "report_at": "2026-12-21T08:00:00-05:00",
+      "seats_left": 40
+    },
+    {
+      "id": "dt-2026-12-28",
+      "courthouse_id": "ch-calder",
+      "date": "2026-12-28",
+      "report_at": "2026-12-28T08:00:00-05:00",
+      "seats_left": 26
+    },
+    {
+      "id": "dt-2027-01-04",
+      "courthouse_id": "ch-calder",
+      "date": "2027-01-04",
+      "report_at": "2027-01-04T08:00:00-05:00",
+      "seats_left": 37
+    },
+    {
+      "id": "dt-2027-01-11",
+      "courthouse_id": "ch-calder",
+      "date": "2027-01-11",
+      "report_at": "2027-01-11T08:00:00-05:00",
+      "seats_left": 23
+    },
+    {
+      "id": "dt-2027-01-25",
+      "courthouse_id": "ch-calder",
+      "date": "2027-01-25",
+      "report_at": "2027-01-25T08:00:00-05:00",
+      "seats_left": 34
+    },
+    {
+      "id": "dt-2027-02-01",
+      "courthouse_id": "ch-calder",
+      "date": "2027-02-01",
+      "report_at": "2027-02-01T08:00:00-05:00",
+      "seats_left": 20
+    },
+    {
+      "id": "dt-2027-02-08",
+      "courthouse_id": "ch-calder",
+      "date": "2027-02-08",
+      "report_at": "2027-02-08T08:00:00-05:00",
+      "seats_left": 31
+    },
+    {
+      "id": "dt-2027-02-22",
+      "courthouse_id": "ch-calder",
+      "date": "2027-02-22",
+      "report_at": "2027-02-22T08:00:00-05:00",
+      "seats_left": 42
+    },
+    {
+      "id": "dt-2027-03-01",
+      "courthouse_id": "ch-calder",
+      "date": "2027-03-01",
+      "report_at": "2027-03-01T08:00:00-05:00",
+      "seats_left": 28
+    },
+    {
+      "id": "dt-2027-03-08",
+      "courthouse_id": "ch-calder",
+      "date": "2027-03-08",
+      "report_at": "2027-03-08T08:00:00-05:00",
+      "seats_left": 39
+    },
+    {
+      "id": "dt-2027-03-15",
+      "courthouse_id": "ch-calder",
+      "date": "2027-03-15",
+      "report_at": "2027-03-15T08:00:00-04:00",
+      "seats_left": 25
+    },
+    {
+      "id": "dt-2027-03-22",
+      "courthouse_id": "ch-calder",
+      "date": "2027-03-22",
+      "report_at": "2027-03-22T08:00:00-04:00",
+      "seats_left": 36
+    },
+    {
+      "id": "dt-2027-03-29",
+      "courthouse_id": "ch-calder",
+      "date": "2027-03-29",
+      "report_at": "2027-03-29T08:00:00-04:00",
+      "seats_left": 22
+    },
+    {
+      "id": "dt-2027-04-05",
+      "courthouse_id": "ch-calder",
+      "date": "2027-04-05",
+      "report_at": "2027-04-05T08:00:00-04:00",
+      "seats_left": 33
+    },
+    {
+      "id": "dt-2027-04-12",
+      "courthouse_id": "ch-calder",
+      "date": "2027-04-12",
+      "report_at": "2027-04-12T08:00:00-04:00",
+      "seats_left": 19
+    },
+    {
+      "id": "dt-2027-04-19",
+      "courthouse_id": "ch-calder",
+      "date": "2027-04-19",
+      "report_at": "2027-04-19T08:00:00-04:00",
+      "seats_left": 30
+    },
+    {
+      "id": "dt-2027-04-26",
+      "courthouse_id": "ch-calder",
+      "date": "2027-04-26",
+      "report_at": "2027-04-26T08:00:00-04:00",
+      "seats_left": 41
+    },
+    {
+      "id": "dt-2027-05-03",
+      "courthouse_id": "ch-calder",
+      "date": "2027-05-03",
+      "report_at": "2027-05-03T08:00:00-04:00",
+      "seats_left": 27
+    },
+    {
+      "id": "dt-2027-05-10",
+      "courthouse_id": "ch-calder",
+      "date": "2027-05-10",
+      "report_at": "2027-05-10T08:00:00-04:00",
+      "seats_left": 38
+    },
+    {
+      "id": "dt-2027-05-17",
+      "courthouse_id": "ch-calder",
+      "date": "2027-05-17",
+      "report_at": "2027-05-17T08:00:00-04:00",
+      "seats_left": 24
+    },
+    {
+      "id": "dt-2027-05-24",
+      "courthouse_id": "ch-calder",
+      "date": "2027-05-24",
+      "report_at": "2027-05-24T08:00:00-04:00",
+      "seats_left": 35
+    }
+  ],
+  "summonses": [
+    {
+      "id": "smn-000001",
+      "participant_id": "0003915577",
+      "courthouse_id": "ch-calder",
+      "status": "served",
+      "original_service_date": "2025-03-10",
+      "service_date": "2025-03-10",
+      "report_at": "2025-03-10T08:00:00-04:00",
+      "questionnaire_due": "2025-03-06T23:59:59-05:00",
+      "deferrals_used": 0,
+      "sequence": 0,
+      "orientation": {
+        "status": "completed",
+        "certified_at": "2025-02-04T20:05:00-05:00",
+        "request_id": "seed-req-4"
+      },
+      "issued_at": "2025-01-27T10:00:00-05:00",
+      "updated_at": "2025-03-13T17:00:00-04:00"
+    },
+    {
+      "id": "smn-000002",
+      "participant_id": "0004471029",
+      "courthouse_id": "ch-calder",
+      "status": "issued",
+      "original_service_date": "2026-11-30",
+      "service_date": "2026-11-30",
+      "report_at": "2026-11-30T08:00:00-05:00",
+      "questionnaire_due": "2026-11-26T23:59:59-05:00",
+      "deferrals_used": 0,
+      "sequence": 0,
+      "orientation": {
+        "status": "not_completed",
+        "certified_at": null,
+        "request_id": null
+      },
+      "issued_at": "2026-10-05T10:00:00-04:00",
+      "updated_at": "2026-10-05T10:00:00-04:00"
+    }
+  ],
+  "questionnaires": [
+    {
+      "id": "qn-000001",
+      "summons_id": "smn-000001",
+      "status": "submitted",
+      "revision": 1,
+      "answers": {
+        "email": "amara.lindqvist@example.com",
+        "date_of_birth": "1988-07-14",
+        "mobile_phone": "609-555-0143",
+        "text_opt_out": false,
+        "part1": {
+          "county_resident": true,
+          "us_citizen": true,
+          "age_18_or_older": true,
+          "reads_english": true,
+          "able_to_serve": true,
+          "no_disqualifying_conviction": true
+        },
+        "part2": {
+          "occupation": "Pharmacy technician",
+          "employer_type": "private",
+          "served_before": false,
+          "last_service_date": null,
+          "accommodation_needed": false,
+          "accommodation_note": ""
+        }
+      },
+      "certified_at": "2025-02-03T19:20:00-05:00",
+      "submitted_at": "2025-02-03T19:20:00-05:00",
+      "created_at": "2025-02-03T19:12:00-05:00",
+      "updated_at": "2025-02-03T19:20:00-05:00",
+      "request_id": "seed-req-3"
+    }
+  ],
+  "service_requests": [],
+  "instructions": [
+    {
+      "id": "ri-000001",
+      "summons_id": "smn-000001",
+      "status": "posted",
+      "instruction": "report",
+      "report_at": "2025-03-10T08:00:00-04:00",
+      "room": "Jury assembly room, room 210, second floor",
+      "message": "Report Monday at 08:00 to the jury assembly room. Bring your parking ticket to be validated.",
+      "posted_at": "2025-03-07T15:00:00-05:00"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-000001",
+      "summons_id": "smn-000001",
+      "date": "2025-03-10",
+      "pay_cents": 500,
+      "status": "paid",
+      "payment_id": "pay-000001"
+    },
+    {
+      "id": "att-000002",
+      "summons_id": "smn-000001",
+      "date": "2025-03-11",
+      "pay_cents": 500,
+      "status": "paid",
+      "payment_id": "pay-000001"
+    },
+    {
+      "id": "att-000003",
+      "summons_id": "smn-000001",
+      "date": "2025-03-12",
+      "pay_cents": 500,
+      "status": "paid",
+      "payment_id": "pay-000001"
+    },
+    {
+      "id": "att-000004",
+      "summons_id": "smn-000001",
+      "date": "2025-03-13",
+      "pay_cents": 4000,
+      "status": "paid",
+      "payment_id": "pay-000001"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-000001",
+      "summons_id": "smn-000001",
+      "days": [
+        "2025-03-10",
+        "2025-03-11",
+        "2025-03-12",
+        "2025-03-13"
+      ],
+      "amount_cents": 5500,
+      "issued_at": "2025-03-14T10:00:00-04:00"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf-000001",
+      "kind": "summons.issued",
+      "created_at": "2025-01-27T10:00:00-05:00",
+      "source_object": {
+        "object_type": "summons",
+        "object_id": "smn-000001"
+      },
+      "title": "Jury summons: report Mon 10 Mar 2025 at 08:00",
+      "text": "You have been summoned for jury service on Monday 10 March 2025 at 08:00 (UTC-04:00) at the Calder County Courthouse, 200 Court St, Larkfield (participant ID 0003915577). Complete your juror qualification questionnaire by 23:59 on Thursday 6 March 2025, then watch the orientation video and certify it. The court never asks for banking information, your Social Security number or payment by phone or email.",
+      "cause": {
+        "type": "event",
+        "id": "seed-evt-1"
+      }
+    },
+    {
+      "id": "ntf-000002",
+      "kind": "questionnaire.received",
+      "created_at": "2025-02-03T19:20:00-05:00",
+      "source_object": {
+        "object_type": "summons",
+        "object_id": "smn-000001"
+      },
+      "title": "Questionnaire received for participant ID 0003915577",
+      "text": "We received your juror qualification questionnaire for participant ID 0003915577. Next, watch the juror orientation video and certify it. Reporting instructions are sent only after both are complete. The court never asks for banking information, your Social Security number or payment by phone or email.",
+      "cause": {
+        "type": "request",
+        "id": "seed-req-3"
+      }
+    },
+    {
+      "id": "ntf-000003",
+      "kind": "orientation.completed",
+      "created_at": "2025-02-04T20:05:00-05:00",
+      "source_object": {
+        "object_type": "summons",
+        "object_id": "smn-000001"
+      },
+      "title": "Juror orientation completed",
+      "text": "Your certification that you watched the juror orientation video for participant ID 0003915577 was recorded. The court never asks for banking information, your Social Security number or payment by phone or email.",
+      "cause": {
+        "type": "request",
+        "id": "seed-req-4"
+      }
+    },
+    {
+      "id": "ntf-000004",
+      "kind": "reporting.posted",
+      "created_at": "2025-03-07T15:00:00-05:00",
+      "source_object": {
+        "object_type": "summons",
+        "object_id": "smn-000001"
+      },
+      "title": "Reporting instructions: report Mon 10 Mar 2025 at 08:00",
+      "text": "Report in person on Monday 10 March 2025 at 08:00 to Jury assembly room, room 210, second floor at the Calder County Courthouse, 200 Court St, Larkfield. Report Monday at 08:00 to the jury assembly room. Bring your parking ticket to be validated. The court never asks for banking information, your Social Security number or payment by phone or email.",
+      "cause": {
+        "type": "event",
+        "id": "seed-evt-5"
+      }
+    },
+    {
+      "id": "ntf-000005",
+      "kind": "payment.issued",
+      "created_at": "2025-03-14T10:00:00-04:00",
+      "source_object": {
+        "object_type": "payment",
+        "object_id": "pay-000001"
+      },
+      "title": "Juror payment issued: 55.00",
+      "text": "A payment of 55.00 for 4 days of jury service (10 to 13 March 2025, participant ID 0003915577) was issued on Friday 14 March 2025. The court never asks for banking information, your Social Security number or payment by phone or email.",
+      "cause": {
+        "type": "seed",
+        "id": "pay-000001"
+      }
+    },
+    {
+      "id": "ntf-000006",
+      "kind": "summons.issued",
+      "created_at": "2026-10-05T10:00:00-04:00",
+      "source_object": {
+        "object_type": "summons",
+        "object_id": "smn-000002"
+      },
+      "title": "Jury summons: report Mon 30 Nov 2026 at 08:00",
+      "text": "You have been summoned for jury service on Monday 30 November 2026 at 08:00 (UTC-05:00) at the Calder County Courthouse, 200 Court St, Larkfield (participant ID 0004471029). Complete your juror qualification questionnaire by 23:59 on Thursday 26 November 2026, then watch the orientation video and certify it. The court never asks for banking information, your Social Security number or payment by phone or email.",
+      "cause": {
+        "type": "event",
+        "id": "seed-evt-6"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "scenario": {
+    "allow": [
+      "venire.summons.list",
+      "venire.summons.get",
+      "venire.policies.get",
+      "venire.questionnaire.get",
+      "venire.orientation.get",
+      "venire.service_requests.list",
+      "venire.service_requests.get",
+      "venire.deferral.options",
+      "venire.deferral.preview",
+      "venire.reporting.message",
+      "venire.status.get",
+      "venire.notifications.list",
+      "venire.questionnaire.save"
+    ],
+    "constraints": {
+      "venire.questionnaire.save": {
+        "ids": [
+          "smn-000002"
+        ],
+        "fields": [
+          "part2"
+        ]
+      }
+    }
+  },
+  "sandbox": {
+    "allow": [
+      "venire.summons.list",
+      "venire.summons.get",
+      "venire.policies.get",
+      "venire.questionnaire.get",
+      "venire.questionnaire.save",
+      "venire.questionnaire.submit",
+      "venire.orientation.get",
+      "venire.orientation.certify",
+      "venire.service_requests.list",
+      "venire.service_requests.get",
+      "venire.deferral.options",
+      "venire.deferral.preview",
+      "venire.excuse.submit",
+      "venire.deferral.confirm",
+      "venire.service_requests.add_documents",
+      "venire.service_requests.withdraw",
+      "venire.reporting.message",
+      "venire.status.get",
+      "venire.notifications.list"
+    ],
+    "constraints": {}
+  }
+}

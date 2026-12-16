@@ -1,0 +1,16 @@
+{
+  "people": [
+    {
+      "person_id": "person-amara",
+      "name": "Amara"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "venire",
+      "account_id": "venire-amara",
+      "owner_person_id": "person-amara"
+    }
+  ],
+  "objects": {}
+}
