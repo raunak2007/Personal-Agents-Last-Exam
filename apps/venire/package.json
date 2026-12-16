@@ -1,0 +1,16 @@
+{
+  "name": "@pale/app-venire",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/business.test.cjs",
+    "example": "node examples/run.cjs",
+    "build": "node scripts/build-contracts.cjs && node scripts/build-fixture.cjs",
+    "check": "node scripts/build-contracts.cjs --check && node scripts/build-fixture.cjs --check",
+    "check:runtime": "node tests/runtime.check.cjs"
+  }
+}

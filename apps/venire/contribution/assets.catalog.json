@@ -1,0 +1,8 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "venire-assets",
+  "app_id": "venire",
+  "dataset_ref": "dataset.json",
+  "assets": [],
+  "extensions": []
+}

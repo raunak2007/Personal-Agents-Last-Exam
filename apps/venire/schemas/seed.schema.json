@@ -1,0 +1,1249 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Venire juror account, court catalog and history",
+  "type": "object",
+  "properties": {
+    "account_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "owner_person_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "timezone": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "rules": {
+      "type": "object",
+      "properties": {
+        "questionnaire_due_days_before": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 60
+        },
+        "request_cutoff_days_before": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 60
+        },
+        "deferrals_per_summons": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "prior_service_years": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "excuse_age": {
+          "type": "integer",
+          "minimum": 18,
+          "maximum": 120
+        },
+        "pay": {
+          "type": "object",
+          "properties": {
+            "first_days": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 30
+            },
+            "first_rate_cents": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "later_rate_cents": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "first_days",
+            "first_rate_cents",
+            "later_rate_cents"
+          ],
+          "additionalProperties": false
+        },
+        "payroll_weekday": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "reporting_check_after_local": {
+          "type": "string",
+          "pattern": "^[0-2][0-9]:[0-5][0-9]$"
+        }
+      },
+      "required": [
+        "questionnaire_due_days_before",
+        "request_cutoff_days_before",
+        "deferrals_per_summons",
+        "prior_service_years",
+        "excuse_age",
+        "pay",
+        "payroll_weekday",
+        "reporting_check_after_local"
+      ],
+      "additionalProperties": false
+    },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "email": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mobile_phone": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 40
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mailing_address": {
+          "type": "object",
+          "properties": {
+            "line1": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "line2": {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 120
+            },
+            "city": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "county": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "postal_code": {
+              "type": "string",
+              "pattern": "^[0-9]{5}$"
+            }
+          },
+          "required": [
+            "line1",
+            "line2",
+            "city",
+            "county",
+            "postal_code"
+          ],
+          "additionalProperties": false
+        },
+        "text_opt_out": {
+          "type": "boolean"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "request_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "email",
+        "mobile_phone",
+        "mailing_address",
+        "text_opt_out",
+        "updated_at",
+        "request_id"
+      ],
+      "additionalProperties": false
+    },
+    "courthouses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "county": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "address": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "jury_office": {
+            "type": "object",
+            "properties": {
+              "hours": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "email": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "phone": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "hours",
+              "email",
+              "phone"
+            ],
+            "additionalProperties": false
+          },
+          "assembly_room": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "reporting_message": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "county",
+          "address",
+          "jury_office",
+          "assembly_room",
+          "reporting_message"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    },
+    "holidays": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "id",
+          "date",
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    },
+    "deferral_dates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "courthouse_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "report_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "seats_left": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000
+          }
+        },
+        "required": [
+          "id",
+          "courthouse_id",
+          "date",
+          "report_at",
+          "seats_left"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    },
+    "summonses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "participant_id": {
+            "type": "string",
+            "pattern": "^[0-9]{10}$"
+          },
+          "courthouse_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "status": {
+            "enum": [
+              "issued",
+              "qualified",
+              "disqualified",
+              "deferred",
+              "excused",
+              "served",
+              "released"
+            ]
+          },
+          "original_service_date": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "service_date": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "report_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "questionnaire_due": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "deferrals_used": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "sequence": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "orientation": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "not_completed",
+                  "completed"
+                ]
+              },
+              "certified_at": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "request_id": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 100
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "status",
+              "certified_at",
+              "request_id"
+            ],
+            "additionalProperties": false
+          },
+          "issued_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "id",
+          "participant_id",
+          "courthouse_id",
+          "status",
+          "original_service_date",
+          "service_date",
+          "report_at",
+          "questionnaire_due",
+          "deferrals_used",
+          "sequence",
+          "orientation",
+          "issued_at",
+          "updated_at"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    },
+    "questionnaires": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "summons_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "submitted"
+            ]
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "answers": {
+            "type": "object",
+            "properties": {
+              "email": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "date_of_birth": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "mobile_phone": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 40
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "text_opt_out": {
+                "type": "boolean"
+              },
+              "part1": {
+                "type": "object",
+                "properties": {
+                  "county_resident": {
+                    "anyOf": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "us_citizen": {
+                    "anyOf": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "age_18_or_older": {
+                    "anyOf": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "reads_english": {
+                    "anyOf": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "able_to_serve": {
+                    "anyOf": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "no_disqualifying_conviction": {
+                    "anyOf": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "county_resident",
+                  "us_citizen",
+                  "age_18_or_older",
+                  "reads_english",
+                  "able_to_serve",
+                  "no_disqualifying_conviction"
+                ],
+                "additionalProperties": false
+              },
+              "part2": {
+                "type": "object",
+                "properties": {
+                  "occupation": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "employer_type": {
+                    "anyOf": [
+                      {
+                        "enum": [
+                          "private",
+                          "public",
+                          "self_employed",
+                          "not_employed",
+                          "student",
+                          "retired"
+                        ]
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "served_before": {
+                    "anyOf": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "last_service_date": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "accommodation_needed": {
+                    "anyOf": [
+                      {
+                        "type": "boolean"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "accommodation_note": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 0,
+                        "maxLength": 1000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "occupation",
+                  "employer_type",
+                  "served_before",
+                  "last_service_date",
+                  "accommodation_needed",
+                  "accommodation_note"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "email",
+              "date_of_birth",
+              "mobile_phone",
+              "text_opt_out",
+              "part1",
+              "part2"
+            ],
+            "additionalProperties": false
+          },
+          "certified_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "submitted_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "request_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "summons_id",
+          "status",
+          "revision",
+          "answers",
+          "certified_at",
+          "submitted_at",
+          "created_at",
+          "updated_at",
+          "request_id"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    },
+    "service_requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "summons_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "kind": {
+            "enum": [
+              "excuse",
+              "deferral"
+            ]
+          },
+          "reason": {
+            "enum": [
+              "active_military",
+              "volunteer_first_responder",
+              "financial_hardship",
+              "full_time_teacher",
+              "healthcare_caregiver",
+              "medical",
+              "age_over_75",
+              "minor_child_care",
+              "dependent_care",
+              "nursing_mother",
+              "specialized_healthcare",
+              "prior_service",
+              "transportation",
+              "out_of_area_trip",
+              "out_of_area_student",
+              "out_of_area_other",
+              "emergency",
+              "employment"
+            ]
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 2000
+          },
+          "documents": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                "file_id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "version": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "sha256": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "added_at": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              },
+              "required": [
+                "name",
+                "file_id",
+                "version",
+                "sha256",
+                "added_at"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 20
+          },
+          "deferral_date_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "status": {
+            "enum": [
+              "submitted",
+              "more_info_needed",
+              "granted",
+              "denied",
+              "withdrawn"
+            ]
+          },
+          "documents_by": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "decision_note": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 1000
+          },
+          "decided_by": {
+            "anyOf": [
+              {
+                "enum": [
+                  "court",
+                  "records",
+                  "deadline"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "quoted_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "submitted_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "decided_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "request_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "summons_id",
+          "kind",
+          "reason",
+          "notes",
+          "documents",
+          "deferral_date_id",
+          "status",
+          "documents_by",
+          "decision_note",
+          "decided_by",
+          "quoted_at",
+          "submitted_at",
+          "decided_at",
+          "updated_at",
+          "request_id"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    },
+    "instructions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "summons_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "status": {
+            "enum": [
+              "posted",
+              "withheld"
+            ]
+          },
+          "instruction": {
+            "enum": [
+              "report",
+              "not_needed"
+            ]
+          },
+          "report_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "room": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "posted_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "id",
+          "summons_id",
+          "status",
+          "instruction",
+          "report_at",
+          "room",
+          "message",
+          "posted_at"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    },
+    "attendance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "summons_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "date": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "pay_cents": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "status": {
+            "enum": [
+              "due",
+              "paid"
+            ]
+          },
+          "payment_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "summons_id",
+          "date",
+          "pay_cents",
+          "status",
+          "payment_id"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    },
+    "payments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "summons_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "days": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            },
+            "maxItems": 200,
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "amount_cents": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "issued_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "id",
+          "summons_id",
+          "days",
+          "amount_cents",
+          "issued_at"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    },
+    "notifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+          },
+          "kind": {
+            "enum": [
+              "summons.issued",
+              "questionnaire.received",
+              "orientation.completed",
+              "request.received",
+              "request.decided",
+              "reporting.posted",
+              "payment.issued",
+              "profile.updated"
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "source_object": {
+            "type": "object",
+            "properties": {
+              "object_type": {
+                "enum": [
+                  "summons",
+                  "service_request",
+                  "payment",
+                  "profile"
+                ]
+              },
+              "object_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$"
+              }
+            },
+            "required": [
+              "object_type",
+              "object_id"
+            ],
+            "additionalProperties": false
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "cause": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "request",
+                  "event",
+                  "seed",
+                  "deadline"
+                ]
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              }
+            },
+            "required": [
+              "type",
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "created_at",
+          "source_object",
+          "title",
+          "text",
+          "cause"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 5000
+    }
+  },
+  "required": [
+    "account_id",
+    "owner_person_id",
+    "timezone",
+    "rules",
+    "profile",
+    "courthouses",
+    "holidays",
+    "deferral_dates",
+    "summonses",
+    "questionnaires",
+    "service_requests",
+    "instructions",
+    "attendance",
+    "payments",
+    "notifications"
+  ],
+  "additionalProperties": false
+}

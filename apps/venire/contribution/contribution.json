@@ -1,0 +1,246 @@
+{
+  "schema_version": "pale.app-contribution.v1",
+  "contract_revision": "0.4.0",
+  "app_id": "venire",
+  "app_categories": [
+    "external"
+  ],
+  "runtime_manifest_ref": "app.json",
+  "interfaces": [
+    {
+      "interface_id": "agent-mcp",
+      "transport": "mcp.stdio",
+      "audience": [
+        "agent"
+      ],
+      "status": "implemented",
+      "entrypoint_ref": "service.cjs --role agent",
+      "operations": [
+        {
+          "name": "venire.summons.list",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.summons.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.policies.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.questionnaire.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.questionnaire.save",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.questionnaire.submit",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.orientation.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.orientation.certify",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.service_requests.list",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.service_requests.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.deferral.options",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.deferral.preview",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.excuse.submit",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.deferral.confirm",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.service_requests.add_documents",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.service_requests.withdraw",
+          "effect": "write",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.reporting.message",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.status.get",
+          "effect": "read",
+          "caller": "agent"
+        },
+        {
+          "name": "venire.notifications.list",
+          "effect": "read",
+          "caller": "agent"
+        }
+      ]
+    },
+    {
+      "interface_id": "infra-mcp",
+      "transport": "mcp.stdio",
+      "audience": [
+        "infra"
+      ],
+      "status": "implemented",
+      "entrypoint_ref": "service.cjs --role infra",
+      "operations": [
+        {
+          "name": "env.reset",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.load_seed",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.apply_event",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.snapshot",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.event_status",
+          "effect": "admin",
+          "caller": "infra"
+        },
+        {
+          "name": "env.validate_bundle",
+          "effect": "admin",
+          "caller": "infra"
+        }
+      ]
+    }
+  ],
+  "state": {
+    "owner": "app",
+    "isolation_keys": [
+      "run_id",
+      "app_id"
+    ],
+    "seed_schema_ref": "schemas/seed.schema.json",
+    "snapshot_includes_assets": true,
+    "reset_scope": "app_instance",
+    "version_checks": "implemented",
+    "idempotent_writes": "implemented",
+    "concurrency_control": "per-App file lock; source outbox is not implemented",
+    "commit_confirmation": "committed + epoch/revision; failures preserve business state",
+    "outbox_atomic_with_business_state": "unsupported"
+  },
+  "events": {
+    "accepts": [
+      {
+        "type": "venire.summons.issue",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "venire.date.fill",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "venire.request.decide",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      },
+      {
+        "type": "venire.reporting.post",
+        "schema_ref": "schemas/events.schema.json",
+        "status": "implemented"
+      }
+    ],
+    "emits": [],
+    "trigger_owner": "task_and_infra"
+  },
+  "shared_data": {
+    "identity_binding_ref": "fixtures/binding.json",
+    "account_model_ref": "schemas/seed.schema.json",
+    "cross_app_references": false,
+    "asset_catalog_refs": [
+      "assets.catalog.json"
+    ]
+  },
+  "gui_ref": null,
+  "notification_channels": [],
+  "subscriptions": {
+    "business_owner": "source_app",
+    "routing_owner": "infra",
+    "task_binding_required": true,
+    "preferences_seed_ref": null,
+    "status": "unsupported"
+  },
+  "dependencies": {
+    "core_api": "1.2.0",
+    "required_apps": [],
+    "services": []
+  },
+  "extensions": [],
+  "asset_runtime": {
+    "implemented_descriptor_versions": [
+      "pale.asset-descriptor.v1"
+    ],
+    "implemented_mime_types": [
+      "image/png",
+      "image/jpeg",
+      "audio/mpeg",
+      "audio/wav",
+      "video/mp4",
+      "application/json"
+    ],
+    "implemented_storage_adapters": [
+      "storage.file",
+      "storage.inline"
+    ],
+    "max_assets": 64,
+    "max_bundle_bytes": 1048576
+  },
+  "messaging": {
+    "publishes": [],
+    "receives": [],
+    "envelope": "cloudevents/1.0"
+  }
+}

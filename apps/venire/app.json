@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "app_id": "venire",
+  "version": "0.1.0",
+  "core_api_version": "1.2.0",
+  "maintainer": {
+    "contact": "Repository issue / PR tagged app:venire (@raunak2007)"
+  },
+  "license": "MIT",
+  "entrypoint": "plugin.cjs",
+  "service": "service.cjs",
+  "tools": "tools.json",
+  "schemas": {
+    "seed": "schemas/seed.schema.json",
+    "state": "schemas/state.schema.json",
+    "events": "schemas/events.schema.json"
+  },
+  "fixtures": {
+    "seed": "fixtures/minimal.json",
+    "binding": "fixtures/binding.json",
+    "policies": "fixtures/policies.json"
+  },
+  "dependencies": [],
+  "event_types": [
+    "venire.summons.issue",
+    "venire.date.fill",
+    "venire.request.decide",
+    "venire.reporting.post"
+  ],
+  "capabilities": {
+    "modes": [
+      "synthetic"
+    ],
+    "resources": false,
+    "ui": "none",
+    "real_delivery": false
+  },
+  "limitations": [
+    "First version: summons, questionnaire, orientation, excuse and deferral requests, reporting status and notices (19 of the 24 planned tools, 4 of the 6 planned events), MCP only.",
+    "Deferred to later milestones: service and payment history, the attendance letter, the juror profile and its update, the summons iCalendar export, and the attendance.record and payment.issue events. The fixture holds one attended summons and its payment as history, written by the fixture script.",
+    "Mail and Calendar integrations are deferred and not claimed: notices are Venire records only, with no Mail publisher declaration or outbound adapter, and no Calendar import run.",
+    "No App-owned pages, no media assets and no evaluation dataset in this version. The court, juror and county are invented; nothing reproduces a real court's name, seal or contact details."
+  ],
+  "dataset": "contribution/dataset.json",
+  "contribution": "contribution/contribution.json"
+}
