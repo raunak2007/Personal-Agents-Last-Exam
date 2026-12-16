@@ -45,7 +45,7 @@ h1, h2, h3 { line-height: 1.25; }
 .topnav { display: flex; gap: 28px; flex-wrap: wrap; }
 .topnav-link { color: var(--navy); text-decoration: none; font-weight: 700; text-transform: uppercase; font-size: 15px; padding: 6px 0; border-bottom: 3px solid transparent; }
 .topnav-link.active, .topnav-link:hover { border-bottom-color: var(--teal); }
-.banner { background: linear-gradient(90deg, var(--navy-2), var(--navy) 60%, #2c4a72); color: var(--white); padding: 22px 0 18px; }
+.banner { background: var(--navy) url(/banner.svg) center / cover no-repeat; color: var(--white); padding: 25px 0 21px; }
 .banner h1 { margin: 0 0 6px; font-size: 26px; font-weight: 600; }
 .crumbs { font-size: 14px; }
 .crumbs a { color: var(--white); }
@@ -64,16 +64,8 @@ h1, h2, h3 { line-height: 1.25; }
 .login-form input { font-size: 16px; padding: 9px 10px; border: 1px solid #b6bfc9; }
 .login-form button { justify-self: start; margin-top: 10px; }
 .form-error { color: var(--bad); min-height: 1em; margin: 6px 0 0; }
-.postcard { position: relative; display: grid; grid-template-columns: 1fr 1.3fr; gap: 16px; background: #edf2f4; border: 1px solid #c5ced6; box-shadow: 0 3px 8px rgba(0,0,0,.2); padding: 18px; margin: 12px 0 24px; max-width: 640px; }
-.postcard-left, .postcard-right { display: flex; flex-direction: column; gap: 8px; }
-.postcard-brand { font-family: Georgia, serif; color: var(--navy); font-size: 18px; }
-.postcard-lines { height: 40px; border-top: 1px solid #8895a3; border-bottom: 1px solid #8895a3; }
-.postcard-code { width: 46px; height: 46px; background: repeating-linear-gradient(90deg, #222 0 3px, transparent 3px 6px), repeating-linear-gradient(0deg, #222 0 3px, transparent 3px 6px); }
-.postcard-stamp { align-self: flex-end; border: 1px solid #333; font-size: 10px; padding: 6px; }
-.postcard-title { background: #111; color: var(--white); text-align: center; font-family: Georgia, serif; font-weight: 700; padding: 8px; }
-.postcard-address { font-family: Georgia, serif; font-weight: 700; font-size: 14px; }
-.postcard mark { background: transparent; outline: 2px solid var(--bad); }
-.postcard figcaption { grid-column: 1 / -1; font-size: 13px; color: var(--muted); }
+.postcard { margin: 12px 0 20px 28px; max-width: 800px; }
+.postcard img { display: block; width: 100%; height: auto; box-shadow: 0 3px 8px rgba(0,0,0,.2); }
 .notice-box { border: 1px solid var(--line); padding: 8px 24px 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
 .notice-title { text-align: center; text-decoration: underline; font-size: 16px; font-weight: 700; }
 .reason { border-bottom: 1px solid var(--line); padding-bottom: 6px; }

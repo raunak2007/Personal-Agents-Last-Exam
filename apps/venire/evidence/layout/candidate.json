@@ -3,9 +3,9 @@
   "facts_version": 9,
   "url": "http://127.0.0.1:4317/",
   "viewport": 1280,
-  "scroll_h": 1894,
+  "scroll_h": 2741,
   "top": {
-   "h": 138,
+   "h": 243,
    "bg": "rgb(255, 255, 255)"
   },
   "side": {
@@ -16,12 +16,12 @@
    "w": 808
   },
   "content": {
-   "x": 107,
-   "w": 971
+   "x": 122,
+   "w": 956
   },
   "cards": null,
   "rows": null,
-  "pictures": 0,
+  "pictures": 0.345,
   "type": {
    "body_px": 15,
    "heading_px": 26
@@ -36,9 +36,9 @@
   "facts_version": 9,
   "url": "http://127.0.0.1:4317/jurors/reporting",
   "viewport": 1280,
-  "scroll_h": 1088,
+  "scroll_h": 1094,
   "top": {
-   "h": 138,
+   "h": 243,
    "bg": "rgb(255, 255, 255)"
   },
   "side": {
@@ -49,8 +49,8 @@
    "w": 808
   },
   "content": {
-   "x": 104,
-   "w": 1037
+   "x": 122,
+   "w": 1019
   },
   "cards": null,
   "rows": {
@@ -58,7 +58,7 @@
    "h": 45,
    "cells": 1
   },
-  "pictures": 0,
+  "pictures": 0.127,
   "type": {
    "body_px": 15,
    "heading_px": 26
@@ -73,9 +73,9 @@
   "facts_version": 9,
   "url": "http://127.0.0.1:4317/jurors/excusal-requests",
   "viewport": 1280,
-  "scroll_h": 2427,
+  "scroll_h": 2433,
   "top": {
-   "h": 138,
+   "h": 243,
    "bg": "rgb(255, 255, 255)"
   },
   "side": {
@@ -95,7 +95,7 @@
    "h": 126,
    "cells": 3
   },
-  "pictures": 0,
+  "pictures": 0.058,
   "type": {
    "body_px": 15,
    "heading_px": 26

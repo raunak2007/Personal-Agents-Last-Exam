@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" font-family="Georgia, 'Times New Roman', serif">
+  <rect x="6" y="6" width="788" height="548" fill="#edf2f4" stroke="#c5ced6" stroke-width="2"/>
+  <rect x="34" y="28" width="732" height="88" fill="#111"/>
+  <g fill="#fff" font-size="21" font-weight="700" text-anchor="middle"><text x="400" y="60">You are summoned to serve as a Petit Juror on</text><text x="400" y="86">Monday, March 1, 2027.</text><text x="400" y="108" font-size="17">Your term of service is 5 business days or 1 trial.</text></g>
+  <g font-size="17" fill="#111">
+    <text x="34" y="156"><tspan font-weight="700">Step 1:</tspan> Complete the juror qualification questionnaire within 7 days</text>
+    <text x="96" y="178">in the Juror Portal.</text>
+    <text x="34" y="210"><tspan font-weight="700">Step 2:</tspan> If qualified, check your reporting message after 5:30 p.m.</text>
+    <text x="96" y="232">the night before your service date. Your Juror Order No. is 00142.</text>
+    <text x="34" y="264"><tspan font-weight="700">Step 3:</tspan> Follow the court's instructions for virtual or in-person</text>
+    <text x="96" y="286">reporting. Do not report in person until instructed.</text>
+  </g>
+  <text x="400" y="334" font-size="15" fill="#111" text-anchor="middle">Calder County Courts will provide accommodations consistent with</text>
+  <text x="400" y="354" font-size="15" fill="#111" text-anchor="middle">the Americans with Disabilities Act, with advance notice.</text>
+  <g fill="#111"><rect x="520" y="400" width="3" height="60"/><rect x="527" y="400" width="6" height="60"/><rect x="537" y="400" width="2" height="60"/><rect x="543" y="400" width="5" height="60"/><rect x="552" y="400" width="3" height="60"/><rect x="559" y="400" width="7" height="60"/><rect x="570" y="400" width="2" height="60"/><rect x="576" y="400" width="4" height="60"/><rect x="584" y="400" width="6" height="60"/><rect x="594" y="400" width="3" height="60"/><rect x="601" y="400" width="5" height="60"/><rect x="610" y="400" width="2" height="60"/><rect x="616" y="400" width="7" height="60"/><rect x="627" y="400" width="3" height="60"/><rect x="634" y="400" width="4" height="60"/><rect x="642" y="400" width="6" height="60"/><rect x="652" y="400" width="2" height="60"/><rect x="658" y="400" width="5" height="60"/><rect x="667" y="400" width="3" height="60"/><rect x="674" y="400" width="6" height="60"/><rect x="684" y="400" width="2" height="60"/><rect x="690" y="400" width="7" height="60"/><rect x="701" y="400" width="3" height="60"/><rect x="708" y="400" width="5" height="60"/><rect x="717" y="400" width="4" height="60"/><rect x="725" y="400" width="6" height="60"/><rect x="735" y="400" width="3" height="60"/><rect x="742" y="400" width="5" height="60"/></g>
+  <text x="640" y="490" font-size="17" font-weight="700" fill="#111" text-anchor="end">Participant ID:</text>
+  <text x="652" y="490" font-size="17" font-weight="700" fill="#111">0005550142</text>
+  <rect x="646" y="472" width="126" height="26" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+  <polyline points="470,466 700,466 700,472" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+  <text x="300" y="473" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#c0392b">Participant ID</text>
+  <text x="34" y="534" font-family="Arial, sans-serif" font-size="13" fill="#5b6876">Sample postcard, back. Your User ID is the Participant ID.</text>
+</svg>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Venire and My Jury Service</title><style>
+:root{--plane:#ebe9e4;--card:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--muted:#898781;--grid:#e1e0d9;--track:#e9e8e3;
+--series:#2a78d6;--good:#0a6b0a;--bad:#9c2020;--warn:#7a5200;
+--shadow:0 1px 2px rgba(20,19,15,.05),0 10px 26px -16px rgba(20,19,15,.18)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink);font:14.5px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",
+system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 24px 64px}
+.micro{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:650}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin:0 0 18px}
+.head h1{font-size:17px;margin:2px 0 0;font-weight:700}
+.head .meta{font-size:12.5px;color:var(--ink2);text-align:right}
+.card{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:20px 22px;margin:0 0 18px}
+.hero{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;margin:0 0 18px}
+.hero .card{margin:0}
+.big{font-size:60px;font-weight:750;letter-spacing:-.03em;line-height:1;margin:10px 0 10px}
+.big.good{color:var(--good)}.big.bad{color:var(--bad)}.big.warn{color:var(--warn)}
+.lede{font-size:16px;margin:0 0 6px;font-weight:600}
+.note{font-size:12.5px;color:var(--ink2);margin:6px 0 0}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.kpi .num{font-size:32px;font-weight:720;letter-spacing:-.02em;line-height:1.1;margin-top:4px}
+.kpi .sub{font-size:12.5px;color:var(--ink2)}
+.chip{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 10px;font-size:12.5px;
+font-weight:650;white-space:nowrap}
+.chip.good{color:var(--good);background:color-mix(in srgb,var(--good) 14%,var(--card))}
+.chip.bad{color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--card))}
+.chip.warn{color:var(--warn);background:color-mix(in srgb,var(--warn) 14%,var(--card));white-space:normal}
+.chip.plain{color:var(--ink2);background:var(--track)}
+h2{font-size:16px;margin:0 0 4px}
+.chart svg{display:block;width:100%;height:auto}
+.chart text{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;fill:var(--muted)}
+.chart text.name{fill:var(--ink);font-size:13px}
+.chart text.val{fill:var(--ink);font-size:13px;font-weight:650}
+.page-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.page-head h3{font-size:17px;margin:0 8px 0 0}
+.page-head .score{font-size:32px;font-weight:720;letter-spacing:-.02em;margin-left:auto;line-height:1}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 16px}
+.pane{border:1px solid var(--grid);border-radius:8px;overflow:hidden;background:#fff;min-width:0}
+.cap{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border-bottom:1px solid var(--grid);
+font-size:12.5px;color:var(--ink2)}
+.cap b{color:var(--ink);font-weight:650}
+.cap span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.scroll{height:560px;overflow-y:auto}
+.scroll img{display:block;width:100%}
+.noshot{height:200px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12.5px}
+table{width:100%;border-collapse:collapse}
+.facts th{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);text-align:left;
+font-weight:650;padding:8px 10px;border-bottom:1px solid var(--grid)}
+.facts td{padding:9px 10px;border-bottom:1px solid var(--grid);font-size:13px;color:var(--ink2)}
+.facts td:first-child{color:var(--ink);font-weight:600}
+.facts td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.facts tr.absent td{color:var(--muted);font-weight:400}
+.meter{display:flex;align-items:center;gap:10px}
+.meter .track{flex:1;height:8px;border-radius:4px;background:var(--track);position:relative;min-width:80px}
+.meter .track i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--series)}
+.meter span{width:36px;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+details{margin-top:12px}
+summary{cursor:pointer;color:var(--ink2);font-size:12.5px;font-weight:600}
+.style-list{font-size:13px;color:var(--ink2);margin:8px 0 0;padding-left:18px}
+.how{font-size:13px;color:var(--ink2);padding-left:18px;margin:8px 0 0}
+.how li{margin:0 0 6px}
+@media (max-width:760px){
+.wrap{padding:18px 12px 48px}.hero,.pair,.kpis{grid-template-columns:1fr}.big{font-size:44px}
+.head .meta{text-align:left}.scroll{height:420px}.meter .track{display:none}.facts td,.facts th{padding:8px 6px}}
+</style></head><body><div class="wrap">
+<div class="head"><div><div class="micro">Layout comparison · pale-env:gui-layout-compare</div>
+<h1>Venire and My Jury Service</h1></div>
+<div class="meta">3 page pair(s) · built 2026-12-16 23:47 UTC</div></div>
+<div class="hero"><section class="card"><div class="micro">Verdict</div><div class="big good">Pass</div>
+<p class="lede">The average score of the 3 pages is 0.79; the pass mark is 0.50.</p><p class="note">Each page scores 0 to 1: 0 is a blank page, 1 is as alike as two real pages of one type.</p></section>
+<section class="card"><div class="kpis"><div class="kpi"><div class="micro">Average score</div><div class="num">0.79</div><div class="sub">pass mark 0.50</div></div><div class="kpi"><div class="micro">Pages</div><div class="num">3/3</div><div class="sub">scored pairs</div></div><div class="kpi"><div class="micro">Pages at 0.50 or more</div><div class="num">3/3</div><div class="sub">for orientation</div></div><div class="kpi"><div class="micro">Pairs to check</div><div class="num">1</div><div class="sub">unscored or possible mismatches</div></div></div></section></div>
+<section class="card chart"><h2>Page scores</h2><p class="note">A complete run passes when the average reaches the pass mark.
+A page marked ! is more alike another reference page than its own: check that the pair shows the same page.</p>
+<svg viewBox="0 0 1180 176" role="img" aria-label="Each page's score"><line x1="170.0" x2="170.0" y1="26" y2="130" stroke="#e1e0d9"/><text x="170.0" y="20" text-anchor="middle">0.00</text><line x1="400.0" x2="400.0" y1="26" y2="130" stroke="#e1e0d9"/><text x="400.0" y="20" text-anchor="middle">0.25</text><line x1="630.0" x2="630.0" y1="26" y2="130" stroke="#e1e0d9"/><text x="630.0" y="20" text-anchor="middle">0.50</text><line x1="860.0" x2="860.0" y1="26" y2="130" stroke="#e1e0d9"/><text x="860.0" y="20" text-anchor="middle">0.75</text><line x1="1090.0" x2="1090.0" y1="26" y2="130" stroke="#e1e0d9"/><text x="1090.0" y="20" text-anchor="middle">1.00</text><g><title>reporting: score 0.91</title><text class="name" x="156" y="51.0" text-anchor="end">reporting</text><rect x="170" y="40.0" width="920.0" height="14" rx="4" fill="#e9e8e3"/><rect x="170" y="40.0" width="841.0" height="14" rx="4" fill="#2a78d6"/><text class="val" x="1104" y="51.0">0.91</text></g><g><title>excusal: score 0.81; more alike reporting</title><text class="name" x="156" y="85.0" text-anchor="end">excusal !</text><rect x="170" y="74.0" width="920.0" height="14" rx="4" fill="#e9e8e3"/><rect x="170" y="74.0" width="745.7" height="14" rx="4" fill="#2a78d6"/><text class="val" x="1104" y="85.0">0.81</text></g><g><title>landing: score 0.64</title><text class="name" x="156" y="119.0" text-anchor="end">landing</text><rect x="170" y="108.0" width="920.0" height="14" rx="4" fill="#e9e8e3"/><rect x="170" y="108.0" width="590.5" height="14" rx="4" fill="#2a78d6"/><text class="val" x="1104" y="119.0">0.64</text></g><line x1="630.0" x2="630.0" y1="26" y2="134" stroke="#0b0b0b" stroke-width="1.5" stroke-dasharray="4 3"/><text x="636.0" y="152" style="fill:#0b0b0b">pass mark 0.50 (for the average)</text></svg></section>
+<section class="card" id="excusal"><div class="page-head"><h3>excusal</h3><span class="chip warn">! more alike the reference page reporting (0.83): check the pairing</span><span class="score">0.81</span></div><div class="pair"><div class="pane"><div class="cap"><b>Reference</b><span title="file excusal.mhtml">file excusal.mhtml</span></div><div class="scroll"><img src="shots/ref-873d61edc5ae5d612f91a6733ae10ac5704a3e78e3f934b12a258e279a79107b.jpg" loading="lazy" alt="Reference page"></div></div><div class="pane"><div class="cap"><b>Candidate</b><span title="http://127.0.0.1:4317/jurors/excusal-requests">http://127.0.0.1:4317/jurors/excusal-requests</span></div><div class="scroll"><img src="shots/app-5a97c1167b36a291877ac23080973067e296289dcd91bf00426c620a3308f580.jpg" loading="lazy" alt="Candidate page"></div></div></div><table class="facts"><thead><tr><th>Structure</th><th>Reference</th><th>Candidate</th><th>Agreement</th></tr></thead><tbody><tr><td>top bar height</td><td class="num">246</td><td class="num">243</td><td><div class="meter"><div class="track"><i style="width:99%"></i></div><span>99%</span></div></td></tr><tr><td>columns</td><td class="num">2</td><td class="num">2</td><td><div class="meter"><div class="track"><i style="width:100%"></i></div><span>100%</span></div></td></tr><tr><td>widest column</td><td class="num">886</td><td class="num">808</td><td><div class="meter"><div class="track"><i style="width:91%"></i></div><span>91%</span></div></td></tr><tr><td>content starts at</td><td class="num">102</td><td class="num">122</td><td><div class="meter"><div class="track"><i style="width:84%"></i></div><span>84%</span></div></td></tr><tr><td>content width</td><td class="num">1045</td><td class="num">971</td><td><div class="meter"><div class="track"><i style="width:93%"></i></div><span>93%</span></div></td></tr><tr><td>list row width</td><td class="num">836</td><td class="num">808</td><td><div class="meter"><div class="track"><i style="width:97%"></i></div><span>97%</span></div></td></tr><tr><td>list row height</td><td class="num">24</td><td class="num">126</td><td><div class="meter"><div class="track"><i style="width:19%"></i></div><span>19%</span></div></td></tr><tr><td>cells per row</td><td class="num">1</td><td class="num">3</td><td><div class="meter"><div class="track"><i style="width:33%"></i></div><span>33%</span></div></td></tr><tr><td>picture share</td><td class="num">5%</td><td class="num">6%</td><td><div class="meter"><div class="track"><i style="width:92%"></i></div><span>92%</span></div></td></tr><tr class="absent"><td colspan="4">On neither page, so not compared: side rail width, cards across, card width, card height</td></tr></tbody></table><details><summary>Colours and type sizes (not scored)</summary><ul class="style-list"><li>top bar colour: reference #ffffff, candidate #ffffff</li><li>page colour: reference #ffffff, candidate #ffffff</li><li>text colour: reference #444444, candidate #1f2933</li><li>body text size: reference 14, candidate 15</li><li>heading size: reference 22, candidate 26</li></ul></details></section><section class="card" id="landing"><div class="page-head"><h3>landing</h3><span class="score">0.64</span></div><div class="pair"><div class="pane"><div class="cap"><b>Reference</b><span title="file landing.mhtml">file landing.mhtml</span></div><div class="scroll"><img src="shots/ref-383c520a6242d8ac072d2cc140974a370267ae037de4b9502aacefbbe93936cb.jpg" loading="lazy" alt="Reference page"></div></div><div class="pane"><div class="cap"><b>Candidate</b><span title="http://127.0.0.1:4317/">http://127.0.0.1:4317/</span></div><div class="scroll"><img src="shots/app-8012e0ec14936f4d57ef50928e86964fa734e70afffc635fdb5f2b351865084b.jpg" loading="lazy" alt="Candidate page"></div></div></div><table class="facts"><thead><tr><th>Structure</th><th>Reference</th><th>Candidate</th><th>Agreement</th></tr></thead><tbody><tr><td>top bar height</td><td class="num">246</td><td class="num">243</td><td><div class="meter"><div class="track"><i style="width:99%"></i></div><span>99%</span></div></td></tr><tr><td>columns</td><td class="num">2</td><td class="num">2</td><td><div class="meter"><div class="track"><i style="width:100%"></i></div><span>100%</span></div></td></tr><tr><td>widest column</td><td class="num">886</td><td class="num">808</td><td><div class="meter"><div class="track"><i style="width:91%"></i></div><span>91%</span></div></td></tr><tr><td>content starts at</td><td class="num">102</td><td class="num">122</td><td><div class="meter"><div class="track"><i style="width:84%"></i></div><span>84%</span></div></td></tr><tr><td>content width</td><td class="num">996</td><td class="num">956</td><td><div class="meter"><div class="track"><i style="width:96%"></i></div><span>96%</span></div></td></tr><tr><td>list row width</td><td class="num">804</td><td class="num">-</td><td><div class="meter"><div class="track"><i style="width:0%"></i></div><span>0%</span></div></td></tr><tr><td>list row height</td><td class="num">24</td><td class="num">-</td><td><div class="meter"><div class="track"><i style="width:0%"></i></div><span>0%</span></div></td></tr><tr><td>cells per row</td><td class="num">4</td><td class="num">-</td><td><div class="meter"><div class="track"><i style="width:0%"></i></div><span>0%</span></div></td></tr><tr><td>picture share</td><td class="num">38%</td><td class="num">34%</td><td><div class="meter"><div class="track"><i style="width:91%"></i></div><span>91%</span></div></td></tr><tr class="absent"><td colspan="4">On neither page, so not compared: side rail width, cards across, card width, card height</td></tr></tbody></table><details><summary>Colours and type sizes (not scored)</summary><ul class="style-list"><li>top bar colour: reference #ffffff, candidate #ffffff</li><li>page colour: reference #ffffff, candidate #ffffff</li><li>text colour: reference #444444, candidate #1f2933</li><li>body text size: reference 14, candidate 15</li><li>heading size: reference 22, candidate 26</li></ul></details></section><section class="card" id="reporting"><div class="page-head"><h3>reporting</h3><span class="score">0.91</span></div><div class="pair"><div class="pane"><div class="cap"><b>Reference</b><span title="file reporting.mhtml">file reporting.mhtml</span></div><div class="scroll"><img src="shots/ref-c0387cd734d712dcd16106029951047c90ec2173c4c0bdefef52c620dc234ef7.jpg" loading="lazy" alt="Reference page"></div></div><div class="pane"><div class="cap"><b>Candidate</b><span title="http://127.0.0.1:4317/jurors/reporting">http://127.0.0.1:4317/jurors/reporting</span></div><div class="scroll"><img src="shots/app-71a643dfd723dc7375f67a3a50e252bf7f385518f7f9ff7682e5200e68a87954.jpg" loading="lazy" alt="Candidate page"></div></div></div><table class="facts"><thead><tr><th>Structure</th><th>Reference</th><th>Candidate</th><th>Agreement</th></tr></thead><tbody><tr><td>top bar height</td><td class="num">246</td><td class="num">243</td><td><div class="meter"><div class="track"><i style="width:99%"></i></div><span>99%</span></div></td></tr><tr><td>columns</td><td class="num">2</td><td class="num">2</td><td><div class="meter"><div class="track"><i style="width:100%"></i></div><span>100%</span></div></td></tr><tr><td>widest column</td><td class="num">886</td><td class="num">808</td><td><div class="meter"><div class="track"><i style="width:91%"></i></div><span>91%</span></div></td></tr><tr><td>content starts at</td><td class="num">102</td><td class="num">122</td><td><div class="meter"><div class="track"><i style="width:84%"></i></div><span>84%</span></div></td></tr><tr><td>content width</td><td class="num">1053</td><td class="num">1019</td><td><div class="meter"><div class="track"><i style="width:97%"></i></div><span>97%</span></div></td></tr><tr><td>list row width</td><td class="num">802</td><td class="num">758</td><td><div class="meter"><div class="track"><i style="width:95%"></i></div><span>95%</span></div></td></tr><tr><td>list row height</td><td class="num">48</td><td class="num">45</td><td><div class="meter"><div class="track"><i style="width:94%"></i></div><span>94%</span></div></td></tr><tr><td>cells per row</td><td class="num">1</td><td class="num">1</td><td><div class="meter"><div class="track"><i style="width:100%"></i></div><span>100%</span></div></td></tr><tr><td>picture share</td><td class="num">5%</td><td class="num">13%</td><td><div class="meter"><div class="track"><i style="width:39%"></i></div><span>39%</span></div></td></tr><tr class="absent"><td colspan="4">On neither page, so not compared: side rail width, cards across, card width, card height</td></tr></tbody></table><details><summary>Colours and type sizes (not scored)</summary><ul class="style-list"><li>top bar colour: reference #ffffff, candidate #ffffff</li><li>page colour: reference #ffffff, candidate #ffffff</li><li>text colour: reference #444444, candidate #1f2933</li><li>body text size: reference 14, candidate 15</li><li>heading size: reference 22, candidate 26</li></ul></details></section>
+<section class="card"><details><summary>How the score works</summary><ul class="how">
+<li>Up to thirteen structure facts are compared: the top bar, a side rail, the columns, the content column, the card
+grid, the list rows and the share of pictures. Only the structures that at least one of the two pages has count.</li>
+<li>A structure on both pages agrees by 1 - |candidate - reference| / the larger of the two; one that only one page
+has agrees 0. The page's similarity is the mean.</li>
+<li>The score is the similarity divided by the ceiling, 0.97: how alike two real pages of one type with
+different content usually are. 0 is a blank page, and 1 is as alike as two real pages of one type.</li>
+<li>Colours and type sizes are listed but not scored: nearly every page agrees on them.</li>
+<li>Every requested pair must be scored before the run can pass. A complete run passes when its average page score
+reaches the pass mark, 0.50.</li></ul></details></section>
+</div><script>
+for (const pair of document.querySelectorAll('.pair')) {
+  const panes = [...pair.querySelectorAll('.scroll')];
+  let busy = false;
+  for (const p of panes) p.addEventListener('scroll', () => {
+    if (busy) return;
+    busy = true;
+    const f = p.scrollTop / Math.max(1, p.scrollHeight - p.clientHeight);
+    for (const q of panes) if (q !== p) q.scrollTop = f * (q.scrollHeight - q.clientHeight);
+    requestAnimationFrame(() => { busy = false; });
+  });
+}
+</script></body></html>

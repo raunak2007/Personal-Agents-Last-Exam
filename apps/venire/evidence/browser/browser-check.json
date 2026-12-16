@@ -1,0 +1,796 @@
+{
+  "app": "venire",
+  "checks": 121,
+  "passed": 121,
+  "failed": 0,
+  "results": [
+    {
+      "name": "the access link opens the landing page and drops the token from the address",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on landing",
+      "ok": true
+    },
+    {
+      "name": "the LOG IN button moves focus to the Participant ID field",
+      "ok": true
+    },
+    {
+      "name": "wrong details are refused on the page",
+      "ok": true
+    },
+    {
+      "name": "a short Participant ID is refused",
+      "ok": true
+    },
+    {
+      "name": "the summons details sign in to the portal home",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on portal home",
+      "ok": true
+    },
+    {
+      "name": "before the questionnaire only the Questionnaire, history and profile tiles show",
+      "ok": true
+    },
+    {
+      "name": "Contact us collapses",
+      "ok": true
+    },
+    {
+      "name": "Contact us expands again",
+      "ok": true
+    },
+    {
+      "name": "the Resources menu opens with its links",
+      "ok": true
+    },
+    {
+      "name": "a Resources link opens the excusal page",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on excusal requests",
+      "ok": true
+    },
+    {
+      "name": "Back returns to the portal home",
+      "ok": true
+    },
+    {
+      "name": "Forward returns to the excusal page",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on /jurors/reporting",
+      "ok": true
+    },
+    {
+      "name": "the public reporting page shows the county standing message",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on /jurors/rescheduling-requests",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on /jurors/contact",
+      "ok": true
+    },
+    {
+      "name": "the Questionnaire tile opens Required information",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on questionnaire required",
+      "ok": true
+    },
+    {
+      "name": "Next saves and moves to part 1",
+      "ok": true
+    },
+    {
+      "name": "the saved answers are in Venire",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on questionnaire part 1",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on questionnaire part 2",
+      "ok": true
+    },
+    {
+      "name": "part 2 moves to Review and submit",
+      "ok": true
+    },
+    {
+      "name": "a step tab opens that step with the saved answers",
+      "ok": true
+    },
+    {
+      "name": "Back on part 1 returns to Required information",
+      "ok": true
+    },
+    {
+      "name": "reload keeps the saved answers",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on questionnaire review",
+      "ok": true
+    },
+    {
+      "name": "Accept without the certification shows the court refusal",
+      "ok": true
+    },
+    {
+      "name": "Accept submits and returns home",
+      "ok": true
+    },
+    {
+      "name": "MCP reads the questionnaire as submitted",
+      "ok": true
+    },
+    {
+      "name": "home now shows the orientation, request and reporting tiles",
+      "ok": true
+    },
+    {
+      "name": "the orientation page shows the warning",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on orientation",
+      "ok": true
+    },
+    {
+      "name": "Submit without the box is refused",
+      "ok": true
+    },
+    {
+      "name": "the orientation tile reads Completed",
+      "ok": true
+    },
+    {
+      "name": "the orientation page shows the completed certification",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on requests",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on request type",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on excuse form",
+      "ok": true
+    },
+    {
+      "name": "the reason shows what it needs",
+      "ok": true
+    },
+    {
+      "name": "the notes counter counts down",
+      "ok": true
+    },
+    {
+      "name": "submitting without the document shows missing_documents",
+      "ok": true
+    },
+    {
+      "name": "nothing was stored",
+      "ok": true
+    },
+    {
+      "name": "Remove takes the document off",
+      "ok": true
+    },
+    {
+      "name": "reload keeps the request being written",
+      "ok": true
+    },
+    {
+      "name": "the excuse is submitted and its page opens",
+      "ok": true
+    },
+    {
+      "name": "MCP reads the excuse with its document",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on request detail",
+      "ok": true
+    },
+    {
+      "name": "a second request while one is open shows request_pending",
+      "ok": true
+    },
+    {
+      "name": "Cancel returns to the request list",
+      "ok": true
+    },
+    {
+      "name": "the page shows the court asking for more information",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on request needing documents",
+      "ok": true
+    },
+    {
+      "name": "sending documents puts the request back to Submitted",
+      "ok": true
+    },
+    {
+      "name": "MCP reads both documents",
+      "ok": true
+    },
+    {
+      "name": "Withdraw withdraws it",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on deferral form",
+      "ok": true
+    },
+    {
+      "name": "deferral months are listed",
+      "ok": true
+    },
+    {
+      "name": "Next shows the review with the new date",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on deferral review",
+      "ok": true
+    },
+    {
+      "name": "reload keeps the review",
+      "ok": true
+    },
+    {
+      "name": "the filled date is refused as date_full",
+      "ok": true
+    },
+    {
+      "name": "no deferral was stored",
+      "ok": true
+    },
+    {
+      "name": "the full date is no longer offered",
+      "ok": true
+    },
+    {
+      "name": "another date is submitted",
+      "ok": true
+    },
+    {
+      "name": "the page shows the court granting it after reload",
+      "ok": true
+    },
+    {
+      "name": "home shows the new service date",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on history",
+      "ok": true
+    },
+    {
+      "name": "history shows four paid days and 55.00",
+      "ok": true
+    },
+    {
+      "name": "Refresh reloads it",
+      "ok": true
+    },
+    {
+      "name": "Attendance Letter downloads the court letter",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on profile",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on profile edit",
+      "ok": true
+    },
+    {
+      "name": "the name cannot be edited",
+      "ok": true
+    },
+    {
+      "name": "an address outside the county is refused",
+      "ok": true
+    },
+    {
+      "name": "Cancel returns to the profile",
+      "ok": true
+    },
+    {
+      "name": "a save over a change made elsewhere is refused as stale and nothing is overwritten",
+      "ok": true
+    },
+    {
+      "name": "the form now shows the change made over MCP",
+      "ok": true
+    },
+    {
+      "name": "the page save is what MCP reads, keeping the MCP change",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on notices",
+      "ok": true
+    },
+    {
+      "name": "every notice MCP lists is on the page",
+      "ok": true
+    },
+    {
+      "name": "the newest notice is first",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on resources",
+      "ok": true
+    },
+    {
+      "name": "resources list every excuse reason and its documents",
+      "ok": true
+    },
+    {
+      "name": "a write whose answer was lost is retried with the same request and applies once",
+      "ok": true
+    },
+    {
+      "name": "Sign out returns to the landing page",
+      "ok": true
+    },
+    {
+      "name": "a portal route without a session asks to log in",
+      "ok": true
+    },
+    {
+      "name": "an unknown route says so",
+      "ok": true
+    },
+    {
+      "name": "a questionnaire submitted over MCP shows on the page",
+      "ok": true
+    },
+    {
+      "name": "a request after requests close shows deadline_passed",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on reporting",
+      "ok": true
+    },
+    {
+      "name": "before posting the page says when to check",
+      "ok": true
+    },
+    {
+      "name": "after the court posts, the page shows the instruction",
+      "ok": true
+    },
+    {
+      "name": "Add to calendar downloads the summons export",
+      "ok": true
+    },
+    {
+      "name": "home says the questionnaire is locked",
+      "ok": true
+    },
+    {
+      "name": "the questionnaire page is read-only and explains why",
+      "ok": true
+    },
+    {
+      "name": "no dead controls on locked questionnaire",
+      "ok": true
+    },
+    {
+      "name": "over MCP the same questionnaire is questionnaire_locked",
+      "ok": true
+    },
+    {
+      "name": "link / opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /jurors/reporting opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /jurors/excusal-requests opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /jurors/rescheduling-requests opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /jurors/contact opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/orientation opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/resources opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/questionnaire opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/requests opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/reporting opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/history opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/profile opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/notices opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/questionnaire/required opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/questionnaire/part-1 opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/questionnaire/part-2 opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/questionnaire/review opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/requests/new opens a page",
+      "ok": true
+    },
+    {
+      "name": "link /portal/profile/edit opens a page",
+      "ok": true
+    },
+    {
+      "name": "the browser console stayed clean",
+      "ok": true
+    }
+  ],
+  "sequences": {
+    "01-sign-in": [
+      {
+        "phase": "start",
+        "label": "landing",
+        "file": "01-start-landing.jpg",
+        "url": "/"
+      },
+      {
+        "phase": "action",
+        "label": "wrong-zip",
+        "file": "02-action-wrong-zip.jpg",
+        "url": "/"
+      },
+      {
+        "phase": "result",
+        "label": "portal-home",
+        "file": "03-result-portal-home.jpg",
+        "url": "/portal"
+      },
+      {
+        "phase": "action",
+        "label": "resources-menu",
+        "file": "04-action-resources-menu.jpg",
+        "url": "/portal"
+      }
+    ],
+    "02-questionnaire": [
+      {
+        "phase": "start",
+        "label": "home",
+        "file": "01-start-home.jpg",
+        "url": "/portal"
+      },
+      {
+        "phase": "action",
+        "label": "required-information",
+        "file": "02-action-required-information.jpg",
+        "url": "/portal/questionnaire"
+      },
+      {
+        "phase": "action",
+        "label": "part-1",
+        "file": "03-action-part-1.jpg",
+        "url": "/portal/questionnaire/part-1"
+      },
+      {
+        "phase": "action",
+        "label": "part-2",
+        "file": "04-action-part-2.jpg",
+        "url": "/portal/questionnaire/part-2"
+      },
+      {
+        "phase": "action",
+        "label": "not-certified",
+        "file": "05-action-not-certified.jpg",
+        "url": "/portal/questionnaire/review"
+      },
+      {
+        "phase": "result",
+        "label": "submitted",
+        "file": "06-result-submitted.jpg",
+        "url": "/portal"
+      }
+    ],
+    "03-orientation": [
+      {
+        "phase": "start",
+        "label": "home",
+        "file": "01-start-home.jpg",
+        "url": "/portal"
+      },
+      {
+        "phase": "action",
+        "label": "certify",
+        "file": "02-action-certify.jpg",
+        "url": "/portal/orientation"
+      },
+      {
+        "phase": "result",
+        "label": "completed",
+        "file": "03-result-completed.jpg",
+        "url": "/portal"
+      }
+    ],
+    "04-missing-documents": [
+      {
+        "phase": "start",
+        "label": "requests",
+        "file": "01-start-requests.jpg",
+        "url": "/portal/requests"
+      },
+      {
+        "phase": "action",
+        "label": "excuse-without-document",
+        "file": "02-action-excuse-without-document.jpg",
+        "url": "/portal/requests/new"
+      },
+      {
+        "phase": "result",
+        "label": "missing-documents",
+        "file": "03-result-missing-documents.jpg",
+        "url": "/portal/requests/new"
+      },
+      {
+        "phase": "action",
+        "label": "document-attached",
+        "file": "04-action-document-attached.jpg",
+        "url": "/portal/requests/new"
+      },
+      {
+        "phase": "result",
+        "label": "submitted",
+        "file": "05-result-submitted.jpg",
+        "url": "/portal/requests/sr-000001"
+      }
+    ],
+    "05-request-pending": [
+      {
+        "phase": "start",
+        "label": "requests",
+        "file": "01-start-requests.jpg",
+        "url": "/portal/requests"
+      },
+      {
+        "phase": "action",
+        "label": "second-request",
+        "file": "02-action-second-request.jpg",
+        "url": "/portal/requests/new"
+      },
+      {
+        "phase": "result",
+        "label": "request-pending",
+        "file": "03-result-request-pending.jpg",
+        "url": "/portal/requests/new"
+      }
+    ],
+    "06-more-information": [
+      {
+        "phase": "start",
+        "label": "more-info-needed",
+        "file": "01-start-more-info-needed.jpg",
+        "url": "/portal/requests/sr-000001"
+      },
+      {
+        "phase": "action",
+        "label": "send-documents",
+        "file": "02-action-send-documents.jpg",
+        "url": "/portal/requests/sr-000001"
+      },
+      {
+        "phase": "result",
+        "label": "documents-sent",
+        "file": "03-result-documents-sent.jpg",
+        "url": "/portal/requests/sr-000001"
+      }
+    ],
+    "07-date-full": [
+      {
+        "phase": "start",
+        "label": "requests",
+        "file": "01-start-requests.jpg",
+        "url": "/portal/requests"
+      },
+      {
+        "phase": "action",
+        "label": "choose-date",
+        "file": "02-action-choose-date.jpg",
+        "url": "/portal/requests/new"
+      },
+      {
+        "phase": "action",
+        "label": "review",
+        "file": "03-action-review.jpg",
+        "url": "/portal/requests/new/review"
+      },
+      {
+        "phase": "result",
+        "label": "date-full",
+        "file": "04-result-date-full.jpg",
+        "url": "/portal/requests/new/review"
+      },
+      {
+        "phase": "result",
+        "label": "deferral-submitted",
+        "file": "05-result-deferral-submitted.jpg",
+        "url": "/portal/requests/sr-000002"
+      },
+      {
+        "phase": "result",
+        "label": "new-date-on-home",
+        "file": "06-result-new-date-on-home.jpg",
+        "url": "/portal"
+      }
+    ],
+    "08-history": [
+      {
+        "phase": "start",
+        "label": "home",
+        "file": "01-start-home.jpg",
+        "url": "/portal"
+      },
+      {
+        "phase": "action",
+        "label": "history",
+        "file": "02-action-history.jpg",
+        "url": "/portal/history"
+      },
+      {
+        "phase": "result",
+        "label": "letter-downloaded",
+        "file": "03-result-letter-downloaded.jpg",
+        "url": "/portal/history"
+      }
+    ],
+    "09-profile": [
+      {
+        "phase": "start",
+        "label": "profile",
+        "file": "01-start-profile.jpg",
+        "url": "/portal/profile"
+      },
+      {
+        "phase": "action",
+        "label": "outside-county",
+        "file": "02-action-outside-county.jpg",
+        "url": "/portal/profile/edit"
+      },
+      {
+        "phase": "action",
+        "label": "stale-refused",
+        "file": "03-action-stale-refused.jpg",
+        "url": "/portal/profile/edit"
+      },
+      {
+        "phase": "result",
+        "label": "saved",
+        "file": "04-result-saved.jpg",
+        "url": "/portal/profile"
+      }
+    ],
+    "10-notices": [
+      {
+        "phase": "start",
+        "label": "profile-closed",
+        "file": "01-start-profile-closed.jpg",
+        "url": "/portal"
+      },
+      {
+        "phase": "result",
+        "label": "notices",
+        "file": "02-result-notices.jpg",
+        "url": "/portal/notices"
+      }
+    ],
+    "11-deadline-passed": [
+      {
+        "phase": "start",
+        "label": "requests-closed",
+        "file": "01-start-requests-closed.jpg",
+        "url": "/portal/requests"
+      },
+      {
+        "phase": "action",
+        "label": "late-excuse",
+        "file": "02-action-late-excuse.jpg",
+        "url": "/portal/requests/new"
+      },
+      {
+        "phase": "result",
+        "label": "deadline-passed",
+        "file": "03-result-deadline-passed.jpg",
+        "url": "/portal/requests/new"
+      }
+    ],
+    "12-reporting": [
+      {
+        "phase": "start",
+        "label": "not-posted",
+        "file": "01-start-not-posted.jpg",
+        "url": "/portal/reporting"
+      },
+      {
+        "phase": "result",
+        "label": "posted",
+        "file": "02-result-posted.jpg",
+        "url": "/portal/reporting"
+      }
+    ],
+    "13-questionnaire-locked": [
+      {
+        "phase": "start",
+        "label": "home",
+        "file": "01-start-home.jpg",
+        "url": "/portal"
+      },
+      {
+        "phase": "result",
+        "label": "questionnaire-locked",
+        "file": "02-result-questionnaire-locked.jpg",
+        "url": "/portal/questionnaire"
+      }
+    ]
+  }
+}

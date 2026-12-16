@@ -1,0 +1,113 @@
+{
+ "landing": {
+  "facts_version": 9,
+  "url": "file:///Users/raunakmondal/pale-captures/venire/landing.mhtml",
+  "viewport": 1280,
+  "scroll_h": 3577,
+  "top": {
+   "h": 246,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 2,
+   "w": 886
+  },
+  "content": {
+   "x": 102,
+   "w": 996
+  },
+  "cards": null,
+  "rows": {
+   "w": 804,
+   "h": 24,
+   "cells": 4
+  },
+  "pictures": 0.38,
+  "type": {
+   "body_px": 14,
+   "heading_px": 22
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(68, 68, 68)"
+  },
+  "shot": "shots-ref/landing-d6709cd49ed879665227b65df1241d46d318b5f29e2ed08835652c9b407ca30b.jpg"
+ },
+ "reporting": {
+  "facts_version": 9,
+  "url": "file:///Users/raunakmondal/pale-captures/venire/reporting.mhtml",
+  "viewport": 1280,
+  "scroll_h": 5152,
+  "top": {
+   "h": 246,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 2,
+   "w": 886
+  },
+  "content": {
+   "x": 102,
+   "w": 1053
+  },
+  "cards": null,
+  "rows": {
+   "w": 802,
+   "h": 48,
+   "cells": 1
+  },
+  "pictures": 0.05,
+  "type": {
+   "body_px": 14,
+   "heading_px": 22
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(68, 68, 68)"
+  },
+  "shot": "shots-ref/reporting-637d7becb9983937d58f53af972dc87373f3b7a2010cfb6805880f1463fcef8d.jpg"
+ },
+ "excusal": {
+  "facts_version": 9,
+  "url": "file:///Users/raunakmondal/pale-captures/venire/excusal.mhtml",
+  "viewport": 1280,
+  "scroll_h": 3363,
+  "top": {
+   "h": 246,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 2,
+   "w": 886
+  },
+  "content": {
+   "x": 102,
+   "w": 1045
+  },
+  "cards": null,
+  "rows": {
+   "w": 836,
+   "h": 24,
+   "cells": 1
+  },
+  "pictures": 0.05,
+  "type": {
+   "body_px": 14,
+   "heading_px": 22
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(68, 68, 68)"
+  },
+  "shot": "shots-ref/excusal-5e6df8b97a3f8823e1bb603c3f0f68847a05d5609c18ddfec550e8c70b1b624c.jpg"
+ }
+}
