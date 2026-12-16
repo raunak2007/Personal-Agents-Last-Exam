@@ -1,0 +1,157 @@
+{
+  "app": "venire",
+  "version": "0.3.0",
+  "runtime": "1.6.0",
+  "node": "v26.8.1",
+  "receivers": [
+    "mail 1.3.0"
+  ],
+  "passed": 10,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Venire submits the questionnaire and lists one questionnaire.received notice",
+      "status": "passed",
+      "detail": "committed"
+    },
+    {
+      "name": "the newest notice is the questionnaire receipt",
+      "status": "passed",
+      "detail": "questionnaire.received"
+    },
+    {
+      "name": "the pinned wire schema is byte-identical to the Mail package's",
+      "status": "passed"
+    },
+    {
+      "name": "Messaging reads Venire's publish-only channel.email declaration",
+      "status": "passed"
+    },
+    {
+      "name": "router.publish commits the questionnaire receipt to the juror's Mail",
+      "status": "passed",
+      "detail": "committed"
+    },
+    {
+      "name": "Mail holds one message whose ID is the receipt's event_id, with the same title and text",
+      "status": "passed",
+      "detail": "ok"
+    },
+    {
+      "name": "a retry of the same message returns the same receipt with duplicate: true and Mail still holds one",
+      "status": "passed",
+      "detail": {
+        "found": 1
+      }
+    },
+    {
+      "name": "a recipient Mail does not know is rejected before delivery and does not stop the run",
+      "status": "passed",
+      "detail": "recipient_unavailable"
+    },
+    {
+      "name": "without a grant the message is recipient_not_authorized and Mail is unchanged",
+      "status": "passed",
+      "detail": "recipient_not_authorized"
+    },
+    {
+      "name": "Venire's data and version are unchanged by every delivery attempt",
+      "status": "passed"
+    }
+  ],
+  "results": {
+    "mail": {
+      "notice_id": "ntf-000007",
+      "message_id": "venire-2-ntf-000007",
+      "receipt": {
+        "received_at": "2026-12-16T09:12:38.492Z",
+        "status": "committed",
+        "run_id": "venire-mail",
+        "source_app": "venire",
+        "channel": "channel.email",
+        "target": {
+          "app_id": "mail",
+          "account_id": "mail-amara"
+        },
+        "cloud_event": {
+          "source": "urn:pale:app:venire:account:venire-amara",
+          "id": "venire-2-ntf-000007",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-11-02T09:00:00-05:00"
+        },
+        "event_id": "router-216024122bcf1612394e1ca61a010e5a",
+        "version": {
+          "epoch": 2,
+          "revision": 1
+        },
+        "applied_at": "2026-11-15T09:00:00-08:00",
+        "committed_at": "2026-12-16T09:12:38.511Z",
+        "receiver_trace": {
+          "run_id": "venire-mail",
+          "app_id": "mail",
+          "event_id": "router-216024122bcf1612394e1ca61a010e5a",
+          "cloud_event": {
+            "source": "urn:pale:app:venire:account:venire-amara",
+            "id": "venire-2-ntf-000007",
+            "type": "org.pale.mail.notification.v1",
+            "time": "2026-11-02T09:00:00-05:00"
+          },
+          "received_at": "2026-12-16T09:12:38.500Z",
+          "virtual_received_at": "2026-11-15T09:00:00-08:00",
+          "applied_at": "2026-11-15T09:00:00-08:00",
+          "processed_at": "2026-12-16T09:12:38.501Z"
+        }
+      },
+      "duplicate": {
+        "received_at": "2026-12-16T09:12:38.492Z",
+        "status": "committed",
+        "run_id": "venire-mail",
+        "source_app": "venire",
+        "channel": "channel.email",
+        "target": {
+          "app_id": "mail",
+          "account_id": "mail-amara"
+        },
+        "cloud_event": {
+          "source": "urn:pale:app:venire:account:venire-amara",
+          "id": "venire-2-ntf-000007",
+          "type": "org.pale.mail.notification.v1",
+          "time": "2026-11-02T09:00:00-05:00"
+        },
+        "event_id": "router-216024122bcf1612394e1ca61a010e5a",
+        "version": {
+          "epoch": 2,
+          "revision": 1
+        },
+        "applied_at": "2026-11-15T09:00:00-08:00",
+        "committed_at": "2026-12-16T09:12:38.511Z",
+        "receiver_trace": {
+          "run_id": "venire-mail",
+          "app_id": "mail",
+          "event_id": "router-216024122bcf1612394e1ca61a010e5a",
+          "cloud_event": {
+            "source": "urn:pale:app:venire:account:venire-amara",
+            "id": "venire-2-ntf-000007",
+            "type": "org.pale.mail.notification.v1",
+            "time": "2026-11-02T09:00:00-05:00"
+          },
+          "received_at": "2026-12-16T09:12:38.500Z",
+          "virtual_received_at": "2026-11-15T09:00:00-08:00",
+          "applied_at": "2026-11-15T09:00:00-08:00",
+          "processed_at": "2026-12-16T09:12:38.501Z"
+        },
+        "duplicate": true
+      },
+      "unknown_recipient": {
+        "received_at": "2026-12-16T09:12:38.553Z",
+        "status": "rejected",
+        "code": "recipient_unavailable"
+      },
+      "no_grant": {
+        "received_at": "2026-12-16T09:12:39.046Z",
+        "status": "rejected",
+        "code": "recipient_not_authorized"
+      }
+    }
+  }
+}

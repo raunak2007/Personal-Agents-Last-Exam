@@ -240,7 +240,9 @@
     ]
   },
   "gui_ref": null,
-  "notification_channels": [],
+  "notification_channels": [
+    "channel.email"
+  ],
   "subscriptions": {
     "business_owner": "source_app",
     "routing_owner": "infra",
@@ -274,7 +276,16 @@
     "max_bundle_bytes": 1048576
   },
   "messaging": {
-    "publishes": [],
+    "publishes": [
+      {
+        "channel": "channel.email",
+        "schema_id": "urn:pale:email-message:2",
+        "schema_ref": "schemas/router-message.schema.json",
+        "status": "implemented",
+        "event_type": "org.pale.mail.notification.v1",
+        "payload_schema_id": "urn:pale:email-payload:1"
+      }
+    ],
     "receives": [],
     "envelope": "cloudevents/1.0"
   }

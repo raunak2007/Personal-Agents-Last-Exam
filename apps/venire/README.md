@@ -2,7 +2,7 @@
 
 Venire is an online juror portal for the invented Calder County court, modelled on the workflows of the New Jersey Courts' *My Jury Service* portal. A juror uses it to answer the qualification questionnaire, certify the orientation video, ask for an excuse or the one deferral, read the reporting instruction the night before service, look up past service and pay, print an attendance letter, keep a profile current and put the service date in a calendar. The court's side (issuing summonses, filling deferral dates, deciding requests, posting instructions, recording attendance, running the Friday payroll) arrives as Task-scripted events.
 
-This implements the plan in PR #606 (`proposals/environment/juror-portal.md`) through milestone M3, MCP only. The court, juror, county, addresses, phone numbers and participant IDs are all invented. Nothing reproduces a real court's name, seal or contact details.
+This implements the plan in PR #606 (`proposals/environment/juror-portal.md`) through milestone M3, MCP only, plus the Mail publisher for its notices. The court, juror, county, addresses, phone numbers and participant IDs are all invented. Nothing reproduces a real court's name, seal or contact details.
 
 ## Run it
 
@@ -12,6 +12,7 @@ From `apps/venire`:
 npm test                 # business tests against the App, no Core
 npm run check            # tools.json, schemas and fixture are up to date
 npm run check:runtime    # real MCP sessions through the public runtime
+npm run check:integrations  # notices delivered to Mail 1.3.0 through Infra Messaging
 npm run example          # a short scripted walk through the workflows
 ```
 
@@ -38,6 +39,15 @@ Twenty-four tools (16 reads, 8 writes) and six events:
 | 6. Service and payment history | `venire.history.get`, `venire.attendance.letter` | `venire.attendance.record`, `venire.payment.issue` |
 | 7. Profile | `venire.profile.get`, `venire.profile.update` | |
 | 8. Notices and calendar | `venire.notifications.list`, `venire.summons.export_ics` | |
+
+### Mail
+
+Venire is a send-only publisher on Mail 1.3.0's `channel.email` receive contract (`urn:pale:email-message:2`, operation `mail.receive_notification`). `contribution/contribution.json` declares one `messaging.publishes` entry, `schemas/router-message.schema.json` is a byte-identical copy of Mail's wire schema, and `src/publisher.cjs` turns a notice record into the wire message. A trusted runner passes it to `router.publish`; Venire never calls Mail and stores no delivery status.
+
+- The message ID is `venire-<epoch>-<notice id>`. Notice IDs start again after a reset, so the epoch of the Venire version the notice was read at keeps two messages apart, the form Mail's own publisher uses.
+- The message carries the notice's title and text as stored. Notices never repeat a request's reason, notes or document names, so Mail holds no more than the portal shows.
+- A rejected message (`recipient_not_authorized`, `recipient_unavailable`) leaves Mail unchanged and the run goes on. A result the router marks `stop_run` (an unknown acknowledgement, `receiver_rejected`) stops publishing at that notice: inspect Mail before retrying the same message.
+- Mail is a run-assembly App, not a dependency. `tests/integration.check.cjs` loads Mail with an empty mailbox owned by the juror in Venire's binding and checks the committed, duplicate, unknown-recipient and no-grant cases.
 
 ### Rules worth knowing
 
@@ -87,10 +97,12 @@ See [`evidence/README.md`](evidence/README.md).
 - The proposal names STATUS:CANCELLED for an excused summons only. Venire also cancels disqualified and released (`not_needed`) summonses, and raises `sequence` on those status changes and on a moved report time. Without that, Calendar would see the same SEQUENCE with different content and refuse it as `sequence_conflict`.
 - `venire.attendance.record` also needs a posted `report` instruction and refuses days at or before the last recorded day, so that the day numbering behind the pay rule never changes after the fact. `venire.history.get` takes an optional `summons_id` and returns a `service_history` list derived from the stored records.
 - `venire.profile.update` takes `{patch}`, like the questionnaire save, and its schema accepts `name` only so the App can answer `name_change_by_office` rather than a generic schema error.
+- The proposal's message ID is `venire-` plus the notice ID. It is `venire-<epoch>-<notice id>` here, the form Mail's publisher took in #288, because notice IDs start again after a reset.
+- The `stop_run` cases (an unknown acknowledgement, `receiver_rejected`) are checked against a stand-in router in the business tests, not against real Mail, which cannot be made to return them in an ordinary run.
 
 ## Not in this version
 
-Mail delivery (a `messaging.publishes` declaration and outbound adapter for notices), the App-owned pages and the evaluation dataset. Venire sends Calendar nothing itself; the runtime check imports its exports into Calendar 1.3.0 to show they are accepted.
+The App-owned pages and the evaluation dataset. Venire sends Calendar nothing itself; the runtime check imports its exports into Calendar 1.3.0 to show they are accepted.
 
 ## License and provenance
 

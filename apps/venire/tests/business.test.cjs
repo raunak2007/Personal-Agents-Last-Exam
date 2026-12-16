@@ -58,7 +58,9 @@ test('generated contracts, fixture, declarations and handlers agree', () => {
   assert.deepEqual(contribution.events.accepts.map(e => e.type).sort(), [...manifest.event_types].sort());
   const agent = contribution.interfaces.find(i => i.audience[0] === 'agent');
   assert.deepEqual(agent.operations, tools.map(t => ({ name: t.name, effect: t.read_only ? 'read' : 'write', caller: 'agent' })));
-  assert.deepEqual(contribution.messaging.publishes, [], 'no Mail publisher is claimed');
+  assert.deepEqual(contribution.messaging.publishes, [{ channel: 'channel.email', schema_id: 'urn:pale:email-message:2', schema_ref: 'schemas/router-message.schema.json',
+    status: 'implemented', event_type: 'org.pale.mail.notification.v1', payload_schema_id: 'urn:pale:email-payload:1' }], 'one publish-only Mail channel');
+  assert.deepEqual([contribution.messaging.receives, contribution.notification_channels], [[], ['channel.email']]);
   const seed = read('fixtures/minimal.json');
   assert.equal(plugin.records(seed).length, read('contribution/dataset.json').expected_counts.records);
   assert.equal(plugin.records(seed).length, new Set(plugin.objects(seed)).size, 'one object ID per record');
@@ -589,4 +591,67 @@ test('random walks over every tool and event keep every invariant', () => {
       assert.ok(typeof result.status === 'string', 'every step returns a status');
     }
   }
+});
+
+// ---- Mail: the outbound adapter ------------------------------------------------------------
+const publisher = require('../src/publisher.cjs');
+const wireValid = require('./schema-validator.cjs').compile(read('schemas/router-message.schema.json'), path.join(root, 'schemas'));
+const NOTES = 'Cardiology follow-up for an arrhythmia on 30 November';
+const DOCUMENT = 'Dr. Okafor physician certification';
+
+test('publisher: every notice kind becomes a Mail wire message that matches the pinned schema and discloses no request detail', () => {
+  const f = ready();
+  assert.equal(f.call('venire.excuse.submit', { id: SMN, reason: 'medical', notes: NOTES, documents: [{ name: DOCUMENT }] }).status, 'committed');
+  const request = f.data.service_requests.at(-1);
+  assert.equal(decide(f, at('2026-11-20', '11:00'), request.id, 'denied').status, 'committed');
+  assert.equal(report(f).status, 'committed');
+  const days = ['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03'];
+  assert.equal(attend(f, at('2026-12-03', '17:00'), days).status, 'committed');
+  assert.equal(pay(f, at('2026-12-04', '10:00'), days, 5500).status, 'committed');
+  assert.equal(f.call('venire.profile.update', { patch: { text_opt_out: true } }).status, 'committed');
+  const all = f.data.notifications;
+  assert.deepEqual([...new Set(all.map(n => n.kind))].sort(), ['orientation.completed', 'payment.issued', 'profile.updated', 'questionnaire.received',
+    'reporting.posted', 'request.decided', 'request.received', 'summons.issued']);
+  for (const n of all) {
+    const wire = publisher.message(n, { accountId: 'venire-amara', ownerPersonId: 'person-amara', epoch: 1 });
+    assert.ok(wireValid(wire), 'wire message for ' + n.id + ' (' + n.kind + ') matches router-message.schema.json');
+    assert.equal(wire.id, 'venire-1-' + n.id);
+    assert.equal(wire.source, 'urn:pale:app:venire:account:venire-amara');
+    assert.equal(wire.subject, n.source_object.object_id);
+    assert.equal(wire.time, n.created_at);
+    assert.deepEqual(wire.data.recipient, { kind: 'person_ref', id: 'person-amara' });
+    assert.deepEqual(wire.data.source_object, { app_id: 'venire', account_id: 'venire-amara', ...n.source_object });
+    assert.deepEqual([wire.data.content.title, wire.data.content.body.text, wire.data.content.asset_ids], [n.title, n.text, []]);
+    const shown = wire.data.content.title + ' ' + wire.data.content.body.text;
+    assert.ok(!shown.includes(NOTES) && !shown.includes(DOCUMENT) && !/arrhythmia|Okafor/i.test(shown), n.kind + ' repeats no notes or document names');
+    assert.ok(wire.data.content.body.text.endsWith(WARNING), n.kind + ' ends with the court\'s warning');
+  }
+  // Record IDs start again after a reset; the epoch keeps the two messages apart.
+  const first = all[0];
+  assert.notEqual(publisher.message(first, { accountId: 'venire-amara', ownerPersonId: 'person-amara', epoch: 2 }).id,
+    publisher.message(first, { accountId: 'venire-amara', ownerPersonId: 'person-amara', epoch: 1 }).id);
+  assert.throws(() => publisher.message(first, { accountId: 'venire-amara', ownerPersonId: 'person-amara' }), /epoch/);
+  assert.throws(() => publisher.message(first, { accountId: 'venire-amara', epoch: 1 }), /binding/);
+});
+
+test('publisher: a rejected message lets the run go on; an unknown or receiver-rejected result stops it', async () => {
+  const f = ready();
+  const list = f.data.notifications.slice(-3);
+  const replies = [
+    { status: 'rejected', code: 'recipient_not_authorized' },
+    { status: 'unknown', code: 'receiver_unconfirmed', stop_run: true, event_id: 'router-abc' },
+    { status: 'committed', event_id: 'never-sent' },
+  ];
+  const calls = [];
+  const router = { call: async (name, input) => { calls.push({ name, input }); return replies[calls.length - 1]; } };
+  const run = await publisher.publish({ router, notices: list, accountId: 'venire-amara', ownerPersonId: 'person-amara', epoch: 3 });
+  assert.equal(run.stopped, true);
+  assert.equal(run.at, list[1].id);
+  assert.equal(calls.length, 2, 'nothing is published after a stop');
+  assert.deepEqual(calls.map(c => c.name), ['router.publish', 'router.publish']);
+  assert.equal(calls[0].input.request_id, 'venire-3-' + list[0].id);
+  calls.length = 0;
+  replies.splice(0, 3, { status: 'rejected', code: 'receiver_rejected', stop_run: true, event_id: 'router-def' });
+  const halted = await publisher.publish({ router, notices: list.slice(0, 2), accountId: 'venire-amara', ownerPersonId: 'person-amara', epoch: 3 });
+  assert.deepEqual([halted.stopped, calls.length], [true, 1]);
 });
