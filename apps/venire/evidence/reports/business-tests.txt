@@ -1,40 +1,41 @@
 
-> @pale/app-venire@0.4.0 test
+> @pale/app-venire@0.5.0 test
 > node --test tests/business.test.cjs
 
-✔ generated contracts, fixture, declarations and handlers agree (37.622666ms)
-✔ the proposal's event examples match the events schema (0.891458ms)
-✔ history a Task loads is checked for references, court days, deadlines and counts (8.083333ms)
-✔ the fixture carries history from January 2025, replayed through Venire's own handlers (1.234375ms)
-✔ home: summonses, deadlines and rules read from the clock and change nothing (7.910917ms)
-✔ questionnaire: save, then certify and submit once; the summons is qualified and a notice is added (10.806ms)
-✔ questionnaire: a part 1 "no" disqualifies; after the due time it is locked (10.552208ms)
-✔ orientation: only after the questionnaire, certified once (6.924791ms)
-✔ excuse: documents the reason needs, one open request, the court decides by event (17.817209ms)
-✔ excuse: prior service in this court within three years is granted at once from records (10.194375ms)
-✔ excuse: age 75 or older on the service date, from the questionnaire (6.387667ms)
-✔ requests close on the fifth day before service; documents not sent in time deny the request (20.0335ms)
-✔ deferral: options, quote, confirm holds a seat and uses the one deferral; granted moves the summons (12.328083ms)
-✔ deferral: a date can fill or change between quote and confirm (14.814125ms)
-✔ deferral: denied or withdrawn releases the seat but still uses the deferral (16.269208ms)
-✔ reporting: not posted, withheld without orientation, posted with a notice, or not needed (18.769584ms)
-✔ events: a new summons is issued with a notice; events that do not fit are rejected and change nothing (7.851875ms)
-✔ every notice ends with the court's warning and every write adds at most the notices it names (7.535ms)
-✔ the scenario policy limits questionnaire saves to the current summons and part 2 (0.241375ms)
-✔ history: the 2025 service shows four paid days, 55.00, and the service history in order (3.022208ms)
-✔ attendance letter: the days attended at the courthouse; none for a summons with no attendance (1.846875ms)
-✔ attendance and payroll: days in order after a report instruction, paid on a Friday for exactly the pay due (17.370792ms)
-✔ profile: update email, address in the county and text opt-out; the name and other counties are refused (4.275875ms)
-✔ export: one UTC VEVENT whose SEQUENCE follows the deferral, matching the proposal's example (10.030375ms)
-✔ export: an excused, disqualified or released summons exports as cancelled with a higher SEQUENCE (19.649ms)
-✔ random walks over every tool and event keep every invariant (734.068208ms)
-✔ publisher: every notice kind becomes a Mail wire message that matches the pinned schema and discloses no request detail (9.72825ms)
-✔ publisher: a rejected message lets the run go on; an unknown or receiver-rejected result stops it (4.551125ms)
-ℹ tests 28
+✔ generated contracts, fixture, declarations and handlers agree (64.606209ms)
+✔ the evaluation dataset is current, valid and carries the court catalogue exactly (5694.66675ms)
+✔ the proposal's event examples match the events schema (1.430875ms)
+✔ history a Task loads is checked for references, court days, deadlines and counts (7.034791ms)
+✔ the fixture carries history from January 2025, replayed through Venire's own handlers (1.058291ms)
+✔ home: summonses, deadlines and rules read from the clock and change nothing (6.163458ms)
+✔ questionnaire: save, then certify and submit once; the summons is qualified and a notice is added (9.398583ms)
+✔ questionnaire: a part 1 "no" disqualifies; after the due time it is locked (9.214042ms)
+✔ orientation: only after the questionnaire, certified once (6.288667ms)
+✔ excuse: documents the reason needs, one open request, the court decides by event (16.002292ms)
+✔ excuse: prior service in this court within three years is granted at once from records (8.931375ms)
+✔ excuse: age 75 or older on the service date, from the questionnaire (6.122458ms)
+✔ requests close on the fifth day before service; documents not sent in time deny the request (18.493583ms)
+✔ deferral: options, quote, confirm holds a seat and uses the one deferral; granted moves the summons (11.742417ms)
+✔ deferral: a date can fill or change between quote and confirm (14.007ms)
+✔ deferral: denied or withdrawn releases the seat but still uses the deferral (15.658667ms)
+✔ reporting: not posted, withheld without orientation, posted with a notice, or not needed (17.906166ms)
+✔ events: a new summons is issued with a notice; events that do not fit are rejected and change nothing (7.85625ms)
+✔ every notice ends with the court's warning and every write adds at most the notices it names (7.568458ms)
+✔ the scenario policy limits questionnaire saves to the current summons and part 2 (0.274917ms)
+✔ history: the 2025 service shows four paid days, 55.00, and the service history in order (2.90775ms)
+✔ attendance letter: the days attended at the courthouse; none for a summons with no attendance (1.843333ms)
+✔ attendance and payroll: days in order after a report instruction, paid on a Friday for exactly the pay due (16.096459ms)
+✔ profile: update email, address in the county and text opt-out; the name and other counties are refused (3.992334ms)
+✔ export: one UTC VEVENT whose SEQUENCE follows the deferral, matching the proposal's example (10.168459ms)
+✔ export: an excused, disqualified or released summons exports as cancelled with a higher SEQUENCE (18.692875ms)
+✔ random walks over every tool and event keep every invariant (732.193875ms)
+✔ publisher: every notice kind becomes a Mail wire message that matches the pinned schema and discloses no request detail (9.367459ms)
+✔ publisher: a rejected message lets the run go on; an unknown or receiver-rejected result stops it (3.853042ms)
+ℹ tests 29
 ℹ suites 0
-ℹ pass 28
+ℹ pass 29
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 1123.907416
+ℹ duration_ms 6826.977833

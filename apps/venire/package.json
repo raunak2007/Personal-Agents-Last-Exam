@@ -1,6 +1,6 @@
 {
   "name": "@pale/app-venire",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "license": "MIT",
   "engines": {
@@ -10,7 +10,9 @@
     "test": "node --test tests/business.test.cjs",
     "example": "node examples/run.cjs",
     "build": "node scripts/build-contracts.cjs && node scripts/build-fixture.cjs",
-    "check": "node scripts/build-contracts.cjs --check && node scripts/build-fixture.cjs --check",
+    "dataset": "node scripts/generate-dataset.cjs && node scripts/label-dataset.cjs",
+    "check": "node scripts/build-contracts.cjs --check && node scripts/build-fixture.cjs --check && node scripts/generate-dataset.cjs --check && node scripts/label-dataset.cjs --check",
+    "check:coverage": "node scripts/coverage.cjs",
     "check:runtime": "node tests/runtime.check.cjs",
     "check:integrations": "node tests/integration.check.cjs",
     "check:browser": "node tests/browser.check.cjs"

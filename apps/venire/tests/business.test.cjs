@@ -69,9 +69,63 @@ test('generated contracts, fixture, declarations and handlers agree', () => {
   assert.equal(read('schemas/state.schema.json').properties.package_version.const, manifest.version);
   assert.equal(read('package.json').version, manifest.version);
   const named = fs.readdirSync(root, { recursive: true })
-    .filter(p => /\.(cjs|json|md)$/.test(p) && !p.startsWith('evidence') && p !== path.join('tests', 'business.test.cjs'))
+    // The declared data sources (and the script that names their domain for the leak scan) say
+    // where the facts came from; nothing else in the package names the real court.
+    .filter(p => /\.(cjs|json|md)$/.test(p) && !p.startsWith('evidence') && p !== path.join('tests', 'business.test.cjs')
+      && p !== path.join('contribution', 'dataset.json') && p !== path.join('scripts', 'label-dataset.cjs'))
     .filter(p => /njcourts|New Jersey Judiciary|Superior Court of New Jersey|lintel/i.test(fs.readFileSync(path.join(root, p), 'utf8')));
   assert.deepEqual(named, [], 'no real court identity and no leftover names');
+});
+
+test('the evaluation dataset is current, valid and carries the court catalogue exactly', () => {
+  const files = require('../scripts/generate-dataset.cjs').generate();
+  for (const [file, text] of Object.entries(files)) assert.equal(fs.readFileSync(path.join(root, 'fixtures/evaluation', file), 'utf8'), text, file + ' is out of date: run `npm run dataset`');
+  assert.deepEqual(fs.readdirSync(path.join(root, 'fixtures/evaluation')).sort(), Object.keys(files).sort());
+  const labels = require('../scripts/label-dataset.cjs').build();
+  assert.equal(fs.readFileSync(path.join(root, 'evidence/data/labels.json'), 'utf8'), labels.labels, 'labels are out of date: run `npm run dataset`');
+  const index = read('fixtures/evaluation/index.json'), binding = read('fixtures/evaluation/binding.json'), catalog = read('fixtures/evaluation/court-catalog.json');
+  const seedSchema = require('./schema-validator.cjs').compile(read('schemas/seed.schema.json'), path.join(root, 'schemas'));
+  const courts = new Map(catalog.courthouses.map(c => [c.id, c]));
+  const counties = read('data/counties.json').counties;
+  assert.equal(index.accounts.length, 40);
+  assert.equal(courts.size, 21);
+  assert.deepEqual(catalog.holidays.map(h => h.date), read('data/court-calendar.json').days.map(d => d.date));
+  const used = new Set(), participants = new Set();
+  for (const entry of index.accounts) {
+    const data = read(entry.seed);
+    const ctx = Object.freeze({ app_id: 'venire', run_id: 'test', role: 'infra', binding, virtual_now: entry.clock });
+    assert.doesNotThrow(() => plugin.validateSeed(ctx, data), entry.seed);
+    assert.ok(seedSchema(data), entry.seed + ' matches the seed schema');
+    assert.ok(Buffer.byteLength(JSON.stringify({ data })) < 2 * 1024 * 1024, entry.seed + ' fits one env.load_seed request');
+    assert.equal(plugin.records(data).length, entry.records);
+    // The public records are the catalogue's, unchanged: one court and the whole calendar.
+    assert.equal(data.courthouses.length, 1);
+    assert.deepEqual(data.courthouses[0], courts.get(data.courthouses[0].id), entry.seed);
+    assert.deepEqual(data.holidays, catalog.holidays, entry.seed);
+    used.add(data.courthouses[0].id);
+    // Nothing happens after the clock, and every payroll date is a Friday that is not a court holiday.
+    const clock = Date.parse(entry.clock);
+    for (const n of data.notifications) assert.ok(Date.parse(n.created_at) <= clock, n.id);
+    for (const p of data.payments) assert.ok(Date.parse(p.issued_at) <= clock, p.id);
+    for (const s of data.summonses) {
+      assert.ok(!participants.has(s.participant_id), 'participant IDs are unique');
+      participants.add(s.participant_id);
+      assert.match(s.participant_id, /^\d{3}55501\d{2}$/, 'invented participant IDs stay in the fictional 555-01xx digits');
+    }
+    // A dangling reference is refused.
+    const broken = structuredClone(data);
+    if (broken.questionnaires.length) {
+      broken.questionnaires[0].summons_id = 'smn-999999';
+      assert.throws(() => plugin.validateSeed(ctx, broken), /refers to missing summons smn-999999/);
+    }
+  }
+  assert.equal(used.size, 21, 'every county court serves an account');
+  // The fictional courts keep their facts and drop every real identifier.
+  for (const c of counties) {
+    assert.match(c.phone, /^\d{3}-555-01\d\d$/);
+    assert.match(c.email, /@venire\.example$/);
+    assert.equal(courts.get(c.id).reporting_message, require('../scripts/generate-dataset.cjs').reportingMessage(c));
+  }
 });
 
 test('the proposal\'s event examples match the events schema', () => {

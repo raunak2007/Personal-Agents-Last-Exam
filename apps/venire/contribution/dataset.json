@@ -1,10 +1,13 @@
 {
   "schema_version": "pale.dataset.v1",
   "dataset_id": "venire-minimal",
-  "version": "0.4.0",
-  "description": "Invented court catalog and one juror account for the fictional Calder County, with history from January 2025 to the fixture clock on 2 November 2026: one courthouse, 42 court holidays, 23 deferral dates with seats, a 2025 summons that was answered, attended for four days and paid, and the current summons for 30 November 2026 with its questionnaire not started, and 6 notices. No real court, people, addresses or participant IDs.",
+  "version": "0.5.0",
+  "description": "Two datasets with one set of sources. fixtures/minimal.json is the smoke fixture: the invented Calder County court and one juror account, 81 records, history from January 2025 to its clock on 2 November 2026 (the counts below are this fixture's). fixtures/evaluation/ is the evaluation dataset: 40 juror accounts over 21 fictional county courts, 26,994 records, each a loadable seed with its clock between March 2025 and December 2026. The county courts carry facts from the New Jersey Judiciary's public county reporting pages, rewritten with every name, place and contact invented; the court holidays and recess days are the Supreme Court's published court-year orders; everything inside a juror account is generated. Raw pages stay on the collector's machine.",
   "record_source_ids": [
-    "scripted"
+    "scripted",
+    "court-reporting-pages",
+    "court-calendar-orders",
+    "generated"
   ],
   "sources": [
     {
@@ -18,7 +21,7 @@
       "generation": {
         "method": "deterministic template script with scripted replay through the App handlers",
         "tool": "apps/venire/scripts/build-fixture.cjs",
-        "tool_version": "0.4.0",
+        "tool_version": "0.5.0",
         "seed": null,
         "parameters": {
           "courthouses": 1,
@@ -29,10 +32,62 @@
           "time_zone": "America/New_York"
         }
       }
+    },
+    {
+      "source_id": "court-reporting-pages",
+      "kind": "collected",
+      "description": "The New Jersey Judiciary's jury reporting messages, one public page per county (21 counties plus the State Grand Jury page), read in a normal browser session on 16 December 2026 because the site's bot check refuses scripted requests. Facts only (office hours, when and how reporting instructions are released, questionnaire lead time, orientation, parking, screening, video selection) are kept, rewritten in Venire's words in data/counties.json; county, town, street, building, room, phone, email and judge names are replaced.",
+      "uri": "https://www.njcourts.gov/jury-reporting-messages/",
+      "license": "Public court information; facts only, text rewritten, nothing copied",
+      "usage": "permitted",
+      "collection": {
+        "method": "Page text saved from the contributor's own browser, one file per county page; parsed to facts and anonymised by a local script",
+        "collected_at": "2026-12-16T01:44:30-08:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "court-calendar-orders",
+      "kind": "collected",
+      "description": "The Supreme Court of New Jersey's orders setting legal holidays and court recesses for the court years 2024-2025, 2025-2026 and 2026-2027, and its two orders making the day after Thanksgiving 2025 and 2026 a court recess. Dates and the kind of day are kept as facts in data/court-calendar.json; holiday names are added from the date.",
+      "uri": "https://www.njcourts.gov/notices/order-schedule-of-2026-2027-legal-holidays-and-court-recesses",
+      "license": "Public court orders; dates only",
+      "usage": "permitted",
+      "collection": {
+        "method": "Page text saved from the contributor's own browser, five pages",
+        "collected_at": "2026-12-16T01:57:46-08:00"
+      },
+      "generation": null
+    },
+    {
+      "source_id": "generated",
+      "kind": "synthetic",
+      "description": "Everything inside the 40 evaluation accounts: profiles, summonses, questionnaire answers and revisions, orientation, excuse and deferral requests and decisions, reporting instructions, attendance, payroll and notices, plus each court's deferral dates and seats. Templated text from a seeded script, replayed through Venire's own handlers; no model output, no real person.",
+      "uri": null,
+      "license": "MIT",
+      "usage": "permitted",
+      "collection": null,
+      "generation": {
+        "method": "seeded generator replaying scripted juror histories through the App handlers",
+        "tool": "apps/venire/scripts/generate-dataset.cjs",
+        "tool_version": "0.5.0",
+        "seed": 20261216,
+        "parameters": {
+          "accounts": 40,
+          "county_courts": 21,
+          "window_from": "2025-01-01",
+          "window_to": "2026-12-31",
+          "deferral_dates_to": "2027-06-30",
+          "time_zone": "America/New_York"
+        }
+      }
     }
   ],
   "transformations": [
-    "None. The script output is the fixture."
+    "fixtures/minimal.json: none; the script output is the fixture.",
+    "County pages: facts read into a local parsed file, rewritten into data/counties.json with every identifying name and contact invented; the reporting message of each court is composed from those facts by scripts/generate-dataset.cjs.",
+    "Court orders: each holiday, Judicial College and recess day becomes one dated record in data/court-calendar.json.",
+    "fixtures/evaluation/: generated from data/counties.json and data/court-calendar.json by scripts/generate-dataset.cjs; validateSeed runs after every replayed step."
   ],
   "expected_counts": {
     "records": 81,

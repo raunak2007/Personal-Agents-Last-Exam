@@ -1,0 +1,437 @@
+{
+  "note": "The court's legal holidays, Statewide Judicial College days and recess days, from the Supreme Court's published court-year orders.",
+  "days": [
+    {
+      "date": "2025-01-01",
+      "name": "New Year's Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+        "collected_at": "2026-12-16T01:57:46-08:00"
+      }
+    },
+    {
+      "date": "2025-01-20",
+      "name": "Martin Luther King Jr. Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+        "collected_at": "2026-12-16T01:57:46-08:00"
+      }
+    },
+    {
+      "date": "2025-02-17",
+      "name": "Presidents' Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+        "collected_at": "2026-12-16T01:57:46-08:00"
+      }
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Good Friday",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+        "collected_at": "2026-12-16T01:57:46-08:00"
+      }
+    },
+    {
+      "date": "2025-05-26",
+      "name": "Memorial Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+        "collected_at": "2026-12-16T01:57:46-08:00"
+      }
+    },
+    {
+      "date": "2025-06-20",
+      "name": "Juneteenth",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+        "collected_at": "2026-12-16T01:57:46-08:00"
+      }
+    },
+    {
+      "date": "2025-07-04",
+      "name": "Independence Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-09-01",
+      "name": "Labor Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-10-13",
+      "name": "Columbus Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-11-04",
+      "name": "General Election Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-11-11",
+      "name": "Veterans Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-11-24",
+      "name": "Statewide Judicial College",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-11-25",
+      "name": "Statewide Judicial College",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-11-26",
+      "name": "Statewide Judicial College",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-11-27",
+      "name": "Thanksgiving Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-11-28",
+      "name": "Court recess (day after Thanksgiving)",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "ba733bbe6f141dc2aad90d7abf256278b792290ccb456ad40998d87df8bfd672",
+        "collected_at": "2026-12-16T01:57:48-08:00"
+      }
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Christmas Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Court recess",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-12-29",
+      "name": "Court recess",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-12-30",
+      "name": "Court recess",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2025-12-31",
+      "name": "Court recess",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-01-01",
+      "name": "New Year's Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-01-19",
+      "name": "Martin Luther King Jr. Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-02-16",
+      "name": "Presidents' Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Good Friday",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Memorial Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "name": "Juneteenth",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-07-03",
+      "name": "Independence Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "name": "Labor Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-10-12",
+      "name": "Columbus Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "name": "General Election Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "name": "Veterans Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "name": "Statewide Judicial College",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "name": "Statewide Judicial College",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "name": "Statewide Judicial College",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "name": "Thanksgiving Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "name": "Court recess (day after Thanksgiving)",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "004dea8206641a3fb1bb785d6b7e116ed5b3700ebd3212ac21f550123d815abd",
+        "collected_at": "2026-12-16T01:57:48-08:00"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Court recess",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Court recess",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Court recess",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Court recess",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2027-01-18",
+      "name": "Martin Luther King Jr. Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2027-02-15",
+      "name": "Presidents' Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2027-05-31",
+      "name": "Memorial Day",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Juneteenth",
+      "source": {
+        "source_id": "court-calendar-orders",
+        "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+        "collected_at": "2026-12-16T01:57:47-08:00"
+      }
+    }
+  ]
+}

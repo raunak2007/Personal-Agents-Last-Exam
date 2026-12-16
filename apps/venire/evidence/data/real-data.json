@@ -1,0 +1,137 @@
+{
+  "schema": "pale.real-data.v1",
+  "app": "venire",
+  "timezone": "America/New_York",
+  "product": "New Jersey Judiciary My Jury Service",
+  "labels": "evidence/data/labels.json",
+  "seed_files": [
+    "fixtures/evaluation/court-catalog.json"
+  ],
+  "kinds": [
+    {
+      "kind": "courthouses",
+      "path": "courthouses",
+      "id_field": "id",
+      "date_field": null,
+      "public": true,
+      "time_sensitive": true,
+      "catalogue": false,
+      "text_fields": [
+        "reporting_message"
+      ],
+      "text_policy": "rewritten",
+      "identifying_fields": [
+        "name",
+        "phone",
+        "email",
+        "url",
+        "address",
+        "people",
+        "place"
+      ]
+    },
+    {
+      "kind": "holidays",
+      "path": "holidays",
+      "id_field": "id",
+      "date_field": "date",
+      "public": true,
+      "time_sensitive": false
+    }
+  ],
+  "local_collection": [
+    {
+      "kind": "courthouses",
+      "records": 22,
+      "pages": 22,
+      "raw_files": 22,
+      "raw_bytes": 153821,
+      "raw_list_sha256": "35f8c4b5f668b2fada8e90966641bf64d9fd9c0cd2f0d687e7f5619a8a51aaee",
+      "by_source": {
+        "court-reporting-pages": 22
+      },
+      "by_month": {
+        "2026-12": 22
+      },
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    {
+      "kind": "holidays",
+      "records": 62,
+      "pages": 5,
+      "raw_files": 5,
+      "raw_bytes": 5112,
+      "raw_list_sha256": "6e9077e4147365fa237d33eccc0adcc2aecc4f08831716ed37f7fc3c2d94e66e",
+      "by_source": {
+        "court-calendar-orders": 62
+      },
+      "by_month": {
+        "2024-07": 1,
+        "2024-09": 1,
+        "2024-10": 1,
+        "2024-11": 6,
+        "2024-12": 5,
+        "2025-01": 2,
+        "2025-02": 1,
+        "2025-04": 1,
+        "2025-05": 1,
+        "2025-06": 1,
+        "2025-07": 1,
+        "2025-09": 1,
+        "2025-10": 1,
+        "2025-11": 7,
+        "2025-12": 5,
+        "2026-01": 2,
+        "2026-02": 1,
+        "2026-04": 1,
+        "2026-05": 1,
+        "2026-06": 1,
+        "2026-07": 1,
+        "2026-09": 1,
+        "2026-10": 1,
+        "2026-11": 7,
+        "2026-12": 5,
+        "2027-01": 2,
+        "2027-02": 1,
+        "2027-03": 1,
+        "2027-05": 1,
+        "2027-06": 1
+      },
+      "dates": [
+        "2026-12-16"
+      ]
+    }
+  ],
+  "selection": "Courts: every one of the 21 county reporting pages, one fictional court each, in page order (the State Grand Jury page was collected but is a statewide panel, not a county court, so it is not used). Account i belongs to court i mod 21, so every court serves one or two accounts. Holidays: every legal holiday, Judicial College day and recess day in the orders from 1 January 2025 to 30 June 2027; the 2024 dates are not used. Every account seed carries its court and the full calendar, exactly as in fixtures/evaluation/court-catalog.json.",
+  "product_counts": [
+    {
+      "kind": "courthouses",
+      "query": "county pages under njcourts.gov/jury-reporting-messages/, 16 December 2026",
+      "count": 21,
+      "captured": "2026-12-16"
+    }
+  ],
+  "leak_scan": {
+    "run_at": "2026-12-16",
+    "terms": 228,
+    "hits": 0,
+    "covers": [
+      "address",
+      "email",
+      "name",
+      "people",
+      "phone",
+      "place",
+      "url"
+    ]
+  },
+  "note": "Sources are declared once, in contribution/dataset.json. local_collection and leak_scan are written by skills/env/skills/env-real-data/scripts/collect_stats.py from the raw pages, which stay on the collector's machine; its leak scan covers the catalogue and all 40 account seeds. fixtures/evaluation/court-catalog.json is not a loadable seed, so its clock is the collection day. The private kinds are in real-data-accounts.json.",
+  "clocks": {
+    "fixtures/evaluation/court-catalog.json": "2026-12-16T09:00:00-05:00"
+  },
+  "product_domains": [
+    "njcourts.gov"
+  ]
+}

@@ -1,0 +1,3251 @@
+{
+ "ch-ashby": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "d3c75e925d18ba664b20bcc1a466745d91f87853427f04a2e7672d0e4965d478",
+  "collected_at": "2026-12-16T01:44:30-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words."
+ },
+ "ch-calder": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "25c5c41a586d54ef7150064560d12d321e9789e6c2ecaf2df812bf1094858727",
+  "collected_at": "2026-12-16T01:45:00-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words."
+ },
+ "ch-brantley": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "5b10a05366355a2aefddc75eb40d2f1fb09482b778d95f967d203ddebe498189",
+  "collected_at": "2026-12-16T01:45:34-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words."
+ },
+ "ch-dorrance": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "0d0292c299652c84a14978db74ac3c5d5e101dab03b314ead17948e469e739f1",
+  "collected_at": "2026-12-16T01:45:52-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-eldridge": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "00d0c93d744f806dbada5dc07e68259d1abdd44d9311be6091b2bbd20036371b",
+  "collected_at": "2026-12-16T01:46:11-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words."
+ },
+ "ch-garnet": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "497750e43c83e1d2781a8fce60ba1e377c40e926ba66af1bb54dcf52f59cdc02",
+  "collected_at": "2026-12-16T01:46:32-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-hollins": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "27ddaff85d9e0798ead9816757b4e84736cac221706c89f38daec7048f08bb62",
+  "collected_at": "2026-12-16T01:46:53-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words."
+ },
+ "ch-iverton": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "9900cd3924c401fbfc02986158a4adc98f9189f0bf7372e5f34d0e2cab2ef321",
+  "collected_at": "2026-12-16T01:47:13-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-jessup": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "5a6b054dfce9fc114b9e4efbc56b9b59adf667193833dc0c91da6a7476a89c06",
+  "collected_at": "2026-12-16T01:47:34-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words."
+ },
+ "ch-kinsale": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "e36381d0f14b5c14767c9197e58f781f35757e0b2eac6fa97e782b175a8edba8",
+  "collected_at": "2026-12-16T01:48:04-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-lorimer": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "dd22d9ad425943aeb03a89165965cbdabe9bd13642b30dbea8463f442181d07d",
+  "collected_at": "2026-12-16T01:48:27-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-merriam": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "ec4010d4bf70d4110335d14f5a261c2fd233704a49f09939553b182620ff7fbe",
+  "collected_at": "2026-12-16T01:48:49-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-norland": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "8bf03e159bfb7c717904b0f4ad864c5213bd17ed5baf99ad4e91829c8add0f6a",
+  "collected_at": "2026-12-16T01:49:14-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-orwell": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "45d63f3c91b9cfd39de629145a4c7f8c4b5a8dd04234a45c179295988b43e0ce",
+  "collected_at": "2026-12-16T01:49:39-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words."
+ },
+ "ch-quillan": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "530251bc29a3105831901cc2127dbd23cd2dc150194d0f0e5de02e1aa0653105",
+  "collected_at": "2026-12-16T01:50:02-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-rowan": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "deeb5bb7c7790fec0a79914f2222febeb3c2c3a807119ec68cfa93251a62c3ad",
+  "collected_at": "2026-12-16T01:50:21-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words."
+ },
+ "ch-stellan": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "835d38a5d4d7c64db04c22bc5ca5daab3c93379664889861cd1bd73dd34f54c6",
+  "collected_at": "2026-12-16T01:51:01-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-tamsin": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "f9e549cf619f180b0e368e905ed4e867fc4c0583b79267013b772612ac216207",
+  "collected_at": "2026-12-16T01:51:19-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-vardon": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "774c4f44a82bad76dbde70d23fff882ed8faa0d7fadd516c5fb8d3e8e2abb6b9",
+  "collected_at": "2026-12-16T01:51:38-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-wexley": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "fea528f89f593f30e453527d4c933a656f3225e109f2ac3ea616bdf06726279e",
+  "collected_at": "2026-12-16T01:51:57-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "ch-yarrow": {
+  "label": "mixed",
+  "source_id": "court-reporting-pages",
+  "page_sha256": "82b94cfae4ad8ae6777bebb5367204b7ecb94304e59d0bba94176c6d53617dff",
+  "collected_at": "2026-12-16T01:52:17-08:00",
+  "fields": [
+   "name",
+   "county",
+   "address",
+   "jury_office.phone",
+   "jury_office.email",
+   "assembly_room",
+   "reporting_message",
+   "jury_office.hours"
+  ],
+  "reason": "Anonymised: county, town, street, building and room are invented and the phone and email are fictional; the reporting message keeps the county page's facts in Venire's words. The page gives no office hours, so the statewide 8:30 to 16:30 is used."
+ },
+ "hol-2025-01-01": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+  "collected_at": "2026-12-16T01:57:46-08:00"
+ },
+ "hol-2025-01-20": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+  "collected_at": "2026-12-16T01:57:46-08:00"
+ },
+ "hol-2025-02-17": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+  "collected_at": "2026-12-16T01:57:46-08:00"
+ },
+ "hol-2025-04-18": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+  "collected_at": "2026-12-16T01:57:46-08:00"
+ },
+ "hol-2025-05-26": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+  "collected_at": "2026-12-16T01:57:46-08:00"
+ },
+ "hol-2025-06-20": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "4b353396daf8de23b61eac9b327cd5ad7f1413b01d769392cd5a3275779ad7e0",
+  "collected_at": "2026-12-16T01:57:46-08:00"
+ },
+ "hol-2025-07-04": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-09-01": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-10-13": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-11-04": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-11-11": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-11-24": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-11-25": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-11-26": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-11-27": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-11-28": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "ba733bbe6f141dc2aad90d7abf256278b792290ccb456ad40998d87df8bfd672",
+  "collected_at": "2026-12-16T01:57:48-08:00"
+ },
+ "hol-2025-12-25": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-12-26": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-12-29": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-12-30": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2025-12-31": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-01-01": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-01-19": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-02-16": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-04-03": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-05-25": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-06-19": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "9ab4794887e71da476e5136c696c985b5db6b68ec154b2d2b18e01d97182f980",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-07-03": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-09-07": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-10-12": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-11-03": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-11-11": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-11-23": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-11-24": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-11-25": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-11-26": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-11-27": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "004dea8206641a3fb1bb785d6b7e116ed5b3700ebd3212ac21f550123d815abd",
+  "collected_at": "2026-12-16T01:57:48-08:00"
+ },
+ "hol-2026-12-25": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-12-28": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-12-29": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-12-30": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2026-12-31": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2027-01-01": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2027-01-18": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2027-02-15": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2027-03-26": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2027-05-31": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "hol-2027-06-18": {
+  "label": "real",
+  "source_id": "court-calendar-orders",
+  "page_sha256": "5630f698cf22ba4a468fb4d6481bd6edc190764620332efbc5c5af654efa09dd",
+  "collected_at": "2026-12-16T01:57:47-08:00"
+ },
+ "dt-2025-01-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-01-31": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-02-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-03-31": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-04-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-05-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-06-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-07-31": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-08-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-09-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-10-31": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-11-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2025-12-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-01-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-02-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-03-31": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-04-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-05-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-06-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-07-31": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-08-31": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-09-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-10-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-11-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2026-12-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-01-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-02-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-03-31": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-04-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-05": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-06": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-12": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-13": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-18": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-19": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-20": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-26": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-27": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-05-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-01": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-02": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-03": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-04": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-07": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-08": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-09": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-10": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-11": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-14": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-15": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-16": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-17": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-21": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-22": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-23": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-24": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-25": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-28": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-29": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "dt-2027-06-30": {
+  "label": "synthetic",
+  "reason": "deferral_dates: the court day and seats a signed-in juror is offered when deferring; the portal shows them only inside an account"
+ },
+ "smn-000001": {
+  "label": "synthetic",
+  "reason": "summonses: a juror's own summons; it exists only inside the signed-in juror portal"
+ },
+ "smn-000002": {
+  "label": "synthetic",
+  "reason": "summonses: a juror's own summons; it exists only inside the signed-in juror portal"
+ },
+ "smn-000003": {
+  "label": "synthetic",
+  "reason": "summonses: a juror's own summons; it exists only inside the signed-in juror portal"
+ },
+ "qn-000001": {
+  "label": "synthetic",
+  "reason": "questionnaires: a juror's own qualification answers; private to the account"
+ },
+ "qn-000002": {
+  "label": "synthetic",
+  "reason": "questionnaires: a juror's own qualification answers; private to the account"
+ },
+ "qn-000003": {
+  "label": "synthetic",
+  "reason": "questionnaires: a juror's own qualification answers; private to the account"
+ },
+ "sr-000001": {
+  "label": "synthetic",
+  "reason": "service_requests: a juror's own excuse and deferral requests and the court's decisions; private to the account"
+ },
+ "sr-000002": {
+  "label": "synthetic",
+  "reason": "service_requests: a juror's own excuse and deferral requests and the court's decisions; private to the account"
+ },
+ "sr-000003": {
+  "label": "synthetic",
+  "reason": "service_requests: a juror's own excuse and deferral requests and the court's decisions; private to the account"
+ },
+ "ri-000001": {
+  "label": "synthetic",
+  "reason": "instructions: reporting instructions sent to one juror; private to the account"
+ },
+ "ri-000002": {
+  "label": "synthetic",
+  "reason": "instructions: reporting instructions sent to one juror; private to the account"
+ },
+ "ri-000003": {
+  "label": "synthetic",
+  "reason": "instructions: reporting instructions sent to one juror; private to the account"
+ },
+ "att-000001": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000002": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000003": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000004": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000005": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000006": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000007": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000008": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000009": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000010": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000011": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000012": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000013": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "att-000014": {
+  "label": "synthetic",
+  "reason": "attendance: a juror's own attended days; private to the account"
+ },
+ "pay-000001": {
+  "label": "synthetic",
+  "reason": "payments: a juror's own pay; private to the account"
+ },
+ "pay-000002": {
+  "label": "synthetic",
+  "reason": "payments: a juror's own pay; private to the account"
+ },
+ "pay-000003": {
+  "label": "synthetic",
+  "reason": "payments: a juror's own pay; private to the account"
+ },
+ "pay-000004": {
+  "label": "synthetic",
+  "reason": "payments: a juror's own pay; private to the account"
+ },
+ "ntf-000001": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000002": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000003": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000004": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000005": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000006": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000007": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000008": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000009": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000010": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000011": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000012": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000013": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000014": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000015": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000016": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000017": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000018": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000019": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ },
+ "ntf-000020": {
+  "label": "synthetic",
+  "reason": "notifications: notices to one juror; private to the account"
+ }
+}

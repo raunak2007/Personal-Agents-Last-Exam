@@ -1,0 +1,602 @@
+{
+  "counting_time_zone": "America/New_York",
+  "window": [
+    "2025-01-01",
+    "2026-12-31"
+  ],
+  "loaded_through": "env.load_seed on the public runtime, read back with env.snapshot",
+  "dataset_sha256": "79173de6b659de109a1514ca1a96e4ccc7277b24347caceaa1d5ff7c99f93fab",
+  "accounts": 40,
+  "records": 26994,
+  "clocks": {
+    "earliest": "2025-03-03T09:00:00-05:00",
+    "latest": "2026-12-30T09:00:00-05:00"
+  },
+  "types": {
+    "courthouses": {
+      "date_field": null,
+      "records": 40,
+      "note": "Not dated: one court per account."
+    },
+    "holidays": {
+      "date_field": "date",
+      "records": 1920,
+      "earliest": "2025-01-01",
+      "latest": "2027-06-18",
+      "distinct_dates": 48,
+      "in_window": 1680,
+      "before_window": 0,
+      "after_window": 240,
+      "months_without_records": [
+        "2025-03",
+        "2025-08",
+        "2026-03",
+        "2026-08"
+      ],
+      "by_month": {
+        "2025-01": 80,
+        "2025-02": 40,
+        "2025-03": 0,
+        "2025-04": 40,
+        "2025-05": 40,
+        "2025-06": 40,
+        "2025-07": 40,
+        "2025-08": 0,
+        "2025-09": 40,
+        "2025-10": 40,
+        "2025-11": 280,
+        "2025-12": 200,
+        "2026-01": 80,
+        "2026-02": 40,
+        "2026-03": 0,
+        "2026-04": 40,
+        "2026-05": 40,
+        "2026-06": 40,
+        "2026-07": 40,
+        "2026-08": 0,
+        "2026-09": 40,
+        "2026-10": 40,
+        "2026-11": 280,
+        "2026-12": 200
+      }
+    },
+    "deferral_dates": {
+      "date_field": "date",
+      "records": 24120,
+      "earliest": "2025-01-02",
+      "latest": "2027-06-30",
+      "distinct_dates": 603,
+      "in_window": 19200,
+      "before_window": 0,
+      "after_window": 4920,
+      "months_without_records": [],
+      "by_month": {
+        "2025-01": 840,
+        "2025-02": 760,
+        "2025-03": 840,
+        "2025-04": 840,
+        "2025-05": 840,
+        "2025-06": 800,
+        "2025-07": 880,
+        "2025-08": 840,
+        "2025-09": 840,
+        "2025-10": 880,
+        "2025-11": 520,
+        "2025-12": 720,
+        "2026-01": 800,
+        "2026-02": 760,
+        "2026-03": 880,
+        "2026-04": 840,
+        "2026-05": 800,
+        "2026-06": 840,
+        "2026-07": 880,
+        "2026-08": 840,
+        "2026-09": 840,
+        "2026-10": 840,
+        "2026-11": 560,
+        "2026-12": 720
+      }
+    },
+    "summonses": {
+      "date_field": "service_date",
+      "records": 97,
+      "earliest": "2025-02-26",
+      "latest": "2027-01-13",
+      "distinct_dates": 80,
+      "in_window": 94,
+      "before_window": 0,
+      "after_window": 3,
+      "months_without_records": [
+        "2025-01",
+        "2026-01"
+      ],
+      "by_month": {
+        "2025-01": 0,
+        "2025-02": 1,
+        "2025-03": 11,
+        "2025-04": 12,
+        "2025-05": 11,
+        "2025-06": 2,
+        "2025-07": 2,
+        "2025-08": 2,
+        "2025-09": 4,
+        "2025-10": 5,
+        "2025-11": 6,
+        "2025-12": 5,
+        "2026-01": 0,
+        "2026-02": 2,
+        "2026-03": 6,
+        "2026-04": 4,
+        "2026-05": 3,
+        "2026-06": 1,
+        "2026-07": 2,
+        "2026-08": 3,
+        "2026-09": 2,
+        "2026-10": 5,
+        "2026-11": 3,
+        "2026-12": 2
+      }
+    },
+    "questionnaires": {
+      "date_field": "created_at",
+      "records": 89,
+      "earliest": "2025-01-29",
+      "latest": "2026-12-17",
+      "distinct_dates": 86,
+      "in_window": 89,
+      "before_window": 0,
+      "after_window": 0,
+      "months_without_records": [
+        "2025-12",
+        "2026-06"
+      ],
+      "by_month": {
+        "2025-01": 3,
+        "2025-02": 10,
+        "2025-03": 8,
+        "2025-04": 12,
+        "2025-05": 2,
+        "2025-06": 2,
+        "2025-07": 2,
+        "2025-08": 3,
+        "2025-09": 6,
+        "2025-10": 6,
+        "2025-11": 4,
+        "2025-12": 0,
+        "2026-01": 3,
+        "2026-02": 7,
+        "2026-03": 2,
+        "2026-04": 3,
+        "2026-05": 1,
+        "2026-06": 0,
+        "2026-07": 2,
+        "2026-08": 1,
+        "2026-09": 5,
+        "2026-10": 3,
+        "2026-11": 2,
+        "2026-12": 2
+      }
+    },
+    "service_requests": {
+      "date_field": "submitted_at",
+      "records": 48,
+      "earliest": "2025-02-05",
+      "latest": "2026-11-09",
+      "distinct_dates": 46,
+      "in_window": 48,
+      "before_window": 0,
+      "after_window": 0,
+      "months_without_records": [
+        "2025-01",
+        "2026-05",
+        "2026-06",
+        "2026-12"
+      ],
+      "by_month": {
+        "2025-01": 0,
+        "2025-02": 7,
+        "2025-03": 2,
+        "2025-04": 3,
+        "2025-05": 1,
+        "2025-06": 1,
+        "2025-07": 1,
+        "2025-08": 3,
+        "2025-09": 4,
+        "2025-10": 3,
+        "2025-11": 2,
+        "2025-12": 2,
+        "2026-01": 2,
+        "2026-02": 5,
+        "2026-03": 2,
+        "2026-04": 2,
+        "2026-05": 0,
+        "2026-06": 0,
+        "2026-07": 1,
+        "2026-08": 1,
+        "2026-09": 3,
+        "2026-10": 1,
+        "2026-11": 2,
+        "2026-12": 0
+      }
+    },
+    "instructions": {
+      "date_field": "posted_at",
+      "records": 53,
+      "earliest": "2025-02-25",
+      "latest": "2026-11-30",
+      "distinct_dates": 45,
+      "in_window": 53,
+      "before_window": 0,
+      "after_window": 0,
+      "months_without_records": [
+        "2025-01",
+        "2025-06",
+        "2025-07",
+        "2026-01",
+        "2026-02",
+        "2026-07",
+        "2026-09",
+        "2026-12"
+      ],
+      "by_month": {
+        "2025-01": 0,
+        "2025-02": 1,
+        "2025-03": 9,
+        "2025-04": 11,
+        "2025-05": 8,
+        "2025-06": 0,
+        "2025-07": 0,
+        "2025-08": 1,
+        "2025-09": 1,
+        "2025-10": 2,
+        "2025-11": 3,
+        "2025-12": 3,
+        "2026-01": 0,
+        "2026-02": 0,
+        "2026-03": 4,
+        "2026-04": 2,
+        "2026-05": 1,
+        "2026-06": 1,
+        "2026-07": 0,
+        "2026-08": 1,
+        "2026-09": 0,
+        "2026-10": 4,
+        "2026-11": 1,
+        "2026-12": 0
+      }
+    },
+    "attendance": {
+      "date_field": "date",
+      "records": 124,
+      "earliest": "2025-02-26",
+      "latest": "2026-11-06",
+      "distinct_dates": 98,
+      "in_window": 124,
+      "before_window": 0,
+      "after_window": 0,
+      "months_without_records": [
+        "2025-01",
+        "2025-06",
+        "2025-07",
+        "2026-01",
+        "2026-02",
+        "2026-06",
+        "2026-07",
+        "2026-09",
+        "2026-12"
+      ],
+      "by_month": {
+        "2025-01": 0,
+        "2025-02": 1,
+        "2025-03": 24,
+        "2025-04": 14,
+        "2025-05": 26,
+        "2025-06": 0,
+        "2025-07": 0,
+        "2025-08": 2,
+        "2025-09": 7,
+        "2025-10": 3,
+        "2025-11": 11,
+        "2025-12": 6,
+        "2026-01": 0,
+        "2026-02": 0,
+        "2026-03": 10,
+        "2026-04": 6,
+        "2026-05": 5,
+        "2026-06": 0,
+        "2026-07": 0,
+        "2026-08": 1,
+        "2026-09": 0,
+        "2026-10": 4,
+        "2026-11": 4,
+        "2026-12": 0
+      }
+    },
+    "payments": {
+      "date_field": "issued_at",
+      "records": 49,
+      "earliest": "2025-02-28",
+      "latest": "2026-11-13",
+      "distinct_dates": 26,
+      "in_window": 49,
+      "before_window": 0,
+      "after_window": 0,
+      "months_without_records": [
+        "2025-01",
+        "2025-06",
+        "2025-07",
+        "2025-10",
+        "2026-02",
+        "2026-06",
+        "2026-07",
+        "2026-09",
+        "2026-12"
+      ],
+      "by_month": {
+        "2025-01": 0,
+        "2025-02": 1,
+        "2025-03": 8,
+        "2025-04": 5,
+        "2025-05": 12,
+        "2025-06": 0,
+        "2025-07": 0,
+        "2025-08": 1,
+        "2025-09": 2,
+        "2025-10": 0,
+        "2025-11": 5,
+        "2025-12": 2,
+        "2026-01": 1,
+        "2026-02": 0,
+        "2026-03": 3,
+        "2026-04": 3,
+        "2026-05": 2,
+        "2026-06": 0,
+        "2026-07": 0,
+        "2026-08": 1,
+        "2026-09": 0,
+        "2026-10": 1,
+        "2026-11": 2,
+        "2026-12": 0
+      }
+    },
+    "notifications": {
+      "date_field": "created_at",
+      "records": 454,
+      "earliest": "2025-01-06",
+      "latest": "2026-12-18",
+      "distinct_dates": 300,
+      "in_window": 454,
+      "before_window": 0,
+      "after_window": 0,
+      "months_without_records": [],
+      "by_month": {
+        "2025-01": 15,
+        "2025-02": 43,
+        "2025-03": 44,
+        "2025-04": 48,
+        "2025-05": 29,
+        "2025-06": 13,
+        "2025-07": 8,
+        "2025-08": 15,
+        "2025-09": 29,
+        "2025-10": 28,
+        "2025-11": 23,
+        "2025-12": 15,
+        "2026-01": 17,
+        "2026-02": 22,
+        "2026-03": 19,
+        "2026-04": 16,
+        "2026-05": 7,
+        "2026-06": 3,
+        "2026-07": 8,
+        "2026-08": 10,
+        "2026-09": 16,
+        "2026-10": 11,
+        "2026-11": 12,
+        "2026-12": 3
+      }
+    }
+  },
+  "per_account": [
+    {
+      "seed": "fixtures/evaluation/noor-abernathy.json",
+      "clock": "2025-03-03T09:00:00-05:00",
+      "records": 654
+    },
+    {
+      "seed": "fixtures/evaluation/tobias-holloway.json",
+      "clock": "2025-03-25T09:00:00-04:00",
+      "records": 660
+    },
+    {
+      "seed": "fixtures/evaluation/ines-okonkwo.json",
+      "clock": "2025-04-17T09:00:00-04:00",
+      "records": 654
+    },
+    {
+      "seed": "fixtures/evaluation/rafael-valdivia.json",
+      "clock": "2025-05-09T09:00:00-04:00",
+      "records": 657
+    },
+    {
+      "seed": "fixtures/evaluation/priya-dunleavy.json",
+      "clock": "2025-06-01T09:00:00-04:00",
+      "records": 655
+    },
+    {
+      "seed": "fixtures/evaluation/declan-kristoffersen.json",
+      "clock": "2025-06-23T09:00:00-04:00",
+      "records": 657
+    },
+    {
+      "seed": "fixtures/evaluation/yusuf-castellano.json",
+      "clock": "2025-07-16T09:00:00-04:00",
+      "records": 659
+    },
+    {
+      "seed": "fixtures/evaluation/mireille-jablonski.json",
+      "clock": "2025-08-07T09:00:00-04:00",
+      "records": 661
+    },
+    {
+      "seed": "fixtures/evaluation/kenji-quarles.json",
+      "clock": "2025-08-30T09:00:00-04:00",
+      "records": 665
+    },
+    {
+      "seed": "fixtures/evaluation/odessa-xiong.json",
+      "clock": "2025-09-21T09:00:00-04:00",
+      "records": 665
+    },
+    {
+      "seed": "fixtures/evaluation/lucas-fontaine.json",
+      "clock": "2025-10-14T09:00:00-04:00",
+      "records": 666
+    },
+    {
+      "seed": "fixtures/evaluation/farah-moreau.json",
+      "clock": "2025-11-05T09:00:00-05:00",
+      "records": 673
+    },
+    {
+      "seed": "fixtures/evaluation/bram-engstrom.json",
+      "clock": "2025-11-28T09:00:00-05:00",
+      "records": 681
+    },
+    {
+      "seed": "fixtures/evaluation/selin-achterberg.json",
+      "clock": "2025-12-20T09:00:00-05:00",
+      "records": 664
+    },
+    {
+      "seed": "fixtures/evaluation/mateo-szabo.json",
+      "clock": "2026-01-12T09:00:00-05:00",
+      "records": 674
+    },
+    {
+      "seed": "fixtures/evaluation/ingrid-zamora.json",
+      "clock": "2026-02-03T09:00:00-05:00",
+      "records": 672
+    },
+    {
+      "seed": "fixtures/evaluation/kwame-haverford.json",
+      "clock": "2026-02-26T09:00:00-05:00",
+      "records": 686
+    },
+    {
+      "seed": "fixtures/evaluation/thea-ostrander.json",
+      "clock": "2026-03-20T09:00:00-04:00",
+      "records": 686
+    },
+    {
+      "seed": "fixtures/evaluation/anton-galloway.json",
+      "clock": "2026-04-12T09:00:00-04:00",
+      "records": 698
+    },
+    {
+      "seed": "fixtures/evaluation/leilani-nakamura.json",
+      "clock": "2026-05-04T09:00:00-04:00",
+      "records": 680
+    },
+    {
+      "seed": "fixtures/evaluation/casimir-urquhart.json",
+      "clock": "2026-05-27T09:00:00-04:00",
+      "records": 671
+    },
+    {
+      "seed": "fixtures/evaluation/wren-corrigan.json",
+      "clock": "2026-06-18T09:00:00-04:00",
+      "records": 677
+    },
+    {
+      "seed": "fixtures/evaluation/dario-jorgensen.json",
+      "clock": "2026-07-11T09:00:00-04:00",
+      "records": 675
+    },
+    {
+      "seed": "fixtures/evaluation/esme-baptiste.json",
+      "clock": "2026-08-02T09:00:00-04:00",
+      "records": 679
+    },
+    {
+      "seed": "fixtures/evaluation/hamid-ibarra.json",
+      "clock": "2026-08-25T09:00:00-04:00",
+      "records": 681
+    },
+    {
+      "seed": "fixtures/evaluation/juno-pemberton.json",
+      "clock": "2026-09-16T09:00:00-04:00",
+      "records": 694
+    },
+    {
+      "seed": "fixtures/evaluation/pavel-whitcombe.json",
+      "clock": "2026-10-09T09:00:00-04:00",
+      "records": 683
+    },
+    {
+      "seed": "fixtures/evaluation/rosalind-eskildsen.json",
+      "clock": "2026-10-31T09:00:00-04:00",
+      "records": 680
+    },
+    {
+      "seed": "fixtures/evaluation/soren-lachance.json",
+      "clock": "2026-11-02T09:00:00-05:00",
+      "records": 688
+    },
+    {
+      "seed": "fixtures/evaluation/talia-delacroix.json",
+      "clock": "2026-11-07T09:00:00-05:00",
+      "records": 694
+    },
+    {
+      "seed": "fixtures/evaluation/idris-kowalczyk.json",
+      "clock": "2026-11-13T09:00:00-05:00",
+      "records": 690
+    },
+    {
+      "seed": "fixtures/evaluation/maren-rasmussen.json",
+      "clock": "2026-11-18T09:00:00-05:00",
+      "records": 682
+    },
+    {
+      "seed": "fixtures/evaluation/nikolai-yilmaz.json",
+      "clock": "2026-11-23T09:00:00-05:00",
+      "records": 688
+    },
+    {
+      "seed": "fixtures/evaluation/opal-grimaldi.json",
+      "clock": "2026-11-28T09:00:00-05:00",
+      "records": 684
+    },
+    {
+      "seed": "fixtures/evaluation/quentin-novak.json",
+      "clock": "2026-12-04T09:00:00-05:00",
+      "records": 681
+    },
+    {
+      "seed": "fixtures/evaluation/rhea-fairweather.json",
+      "clock": "2026-12-09T09:00:00-05:00",
+      "records": 678
+    },
+    {
+      "seed": "fixtures/evaluation/silas-marchetti.json",
+      "clock": "2026-12-14T09:00:00-05:00",
+      "records": 672
+    },
+    {
+      "seed": "fixtures/evaluation/ulla-thorne.json",
+      "clock": "2026-12-19T09:00:00-05:00",
+      "records": 668
+    },
+    {
+      "seed": "fixtures/evaluation/viktor-bellweather.json",
+      "clock": "2026-12-25T09:00:00-05:00",
+      "records": 681
+    },
+    {
+      "seed": "fixtures/evaluation/zora-iqbal.json",
+      "clock": "2026-12-30T09:00:00-05:00",
+      "records": 681
+    }
+  ]
+}

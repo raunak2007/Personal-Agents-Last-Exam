@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "app_id": "venire",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "core_api_version": "1.2.0",
   "maintainer": {
     "contact": "Repository issue / PR tagged app:venire (@raunak2007)"
@@ -38,9 +38,9 @@
     "real_delivery": false
   },
   "limitations": [
-    "Version 0.4.0: milestones M1 to M4 of the approved plan plus the Mail publisher. Workflows 1 to 8 over MCP: summons, questionnaire, orientation, excuse and deferral requests, reporting status, service and payment history with the attendance letter, the profile, notices and the summons iCalendar export (24 tools, 6 events). The App-owned pages (gui/, served by the public Web Host through the Agent connection) cover all of them.",
+    "Version 0.5.0: milestones M1 to M4 of the approved plan, the Mail publisher and the M5 evaluation dataset. Workflows 1 to 8 over MCP: summons, questionnaire, orientation, excuse and deferral requests, reporting status, service and payment history with the attendance letter, the profile, notices and the summons iCalendar export (24 tools, 6 events). The App-owned pages (gui/, served by the public Web Host through the Agent connection) cover all of them.",
     "Mail and Calendar are run-assembly Apps, not dependencies: a trusted runner publishes Venire's notice records through Infra Messaging with the outbound adapter src/publisher.cjs, and the agent imports summons exports with Calendar's own calendar.import_ics. Venire stores no delivery status and never writes to Calendar.",
-    "No media assets and no evaluation dataset in this version. The court, juror and county are invented; nothing reproduces a real court's name, seal or contact details."
+    "No media assets. The evaluation dataset (fixtures/evaluation/, 40 accounts over 21 fictional county courts) keeps facts from the state court's public county pages and its holiday orders; every court, county, place, contact and juror is invented, and nothing reproduces a real court's name, seal or contact details. The smoke fixture fixtures/minimal.json stays the default seed."
   ],
   "dataset": "contribution/dataset.json",
   "contribution": "contribution/contribution.json"

@@ -1,0 +1,468 @@
+{
+  "generator": "scripts/generate-dataset.cjs",
+  "seed": 20261216,
+  "time_zone": "America/New_York",
+  "window": [
+    "2025-01-01",
+    "2026-12-31"
+  ],
+  "accounts": [
+    {
+      "seed": "fixtures/evaluation/noor-abernathy.json",
+      "account_id": "venire-noor-abernathy",
+      "county": "Ashby",
+      "clock": "2025-03-03T09:00:00-05:00",
+      "summonses": [
+        "excuse_denied_served"
+      ],
+      "records": 654
+    },
+    {
+      "seed": "fixtures/evaluation/tobias-holloway.json",
+      "account_id": "venire-tobias-holloway",
+      "county": "Calder",
+      "clock": "2025-03-25T09:00:00-04:00",
+      "summonses": [
+        "excuse_granted"
+      ],
+      "records": 660
+    },
+    {
+      "seed": "fixtures/evaluation/ines-okonkwo.json",
+      "account_id": "venire-ines-okonkwo",
+      "county": "Brantley",
+      "clock": "2025-04-17T09:00:00-04:00",
+      "summonses": [
+        "deferred_served"
+      ],
+      "records": 654
+    },
+    {
+      "seed": "fixtures/evaluation/rafael-valdivia.json",
+      "account_id": "venire-rafael-valdivia",
+      "county": "Dorrance",
+      "clock": "2025-05-09T09:00:00-04:00",
+      "summonses": [
+        "withheld"
+      ],
+      "records": 657
+    },
+    {
+      "seed": "fixtures/evaluation/priya-dunleavy.json",
+      "account_id": "venire-priya-dunleavy",
+      "county": "Eldridge",
+      "clock": "2025-06-01T09:00:00-04:00",
+      "summonses": [
+        "draft_only"
+      ],
+      "records": 655
+    },
+    {
+      "seed": "fixtures/evaluation/declan-kristoffersen.json",
+      "account_id": "venire-declan-kristoffersen",
+      "county": "Garnet",
+      "clock": "2025-06-23T09:00:00-04:00",
+      "summonses": [
+        "deferral_lapsed"
+      ],
+      "records": 657
+    },
+    {
+      "seed": "fixtures/evaluation/yusuf-castellano.json",
+      "account_id": "venire-yusuf-castellano",
+      "county": "Hollins",
+      "clock": "2025-07-16T09:00:00-04:00",
+      "summonses": [
+        "withdrawn_served"
+      ],
+      "records": 659
+    },
+    {
+      "seed": "fixtures/evaluation/mireille-jablonski.json",
+      "account_id": "venire-mireille-jablonski",
+      "county": "Iverton",
+      "clock": "2025-08-07T09:00:00-04:00",
+      "summonses": [
+        "excuse_docs"
+      ],
+      "records": 661
+    },
+    {
+      "seed": "fixtures/evaluation/kenji-quarles.json",
+      "account_id": "venire-kenji-quarles",
+      "county": "Jessup",
+      "clock": "2025-08-30T09:00:00-04:00",
+      "summonses": [
+        "excuse_docs",
+        "disqualified"
+      ],
+      "records": 665
+    },
+    {
+      "seed": "fixtures/evaluation/odessa-xiong.json",
+      "account_id": "venire-odessa-xiong",
+      "county": "Kinsale",
+      "clock": "2025-09-21T09:00:00-04:00",
+      "summonses": [
+        "released",
+        "served"
+      ],
+      "records": 665
+    },
+    {
+      "seed": "fixtures/evaluation/lucas-fontaine.json",
+      "account_id": "venire-lucas-fontaine",
+      "county": "Lorimer",
+      "clock": "2025-10-14T09:00:00-04:00",
+      "summonses": [
+        "served",
+        "released"
+      ],
+      "records": 666
+    },
+    {
+      "seed": "fixtures/evaluation/farah-moreau.json",
+      "account_id": "venire-farah-moreau",
+      "county": "Merriam",
+      "clock": "2025-11-05T09:00:00-05:00",
+      "summonses": [
+        "withdrawn_served",
+        "prior_service"
+      ],
+      "records": 673
+    },
+    {
+      "seed": "fixtures/evaluation/bram-engstrom.json",
+      "account_id": "venire-bram-engstrom",
+      "county": "Norland",
+      "clock": "2025-11-28T09:00:00-05:00",
+      "summonses": [
+        "excuse_docs",
+        "excuse_denied_served"
+      ],
+      "records": 681
+    },
+    {
+      "seed": "fixtures/evaluation/selin-achterberg.json",
+      "account_id": "venire-selin-achterberg",
+      "county": "Orwell",
+      "clock": "2025-12-20T09:00:00-05:00",
+      "summonses": [
+        "disqualified",
+        "excuse_granted"
+      ],
+      "records": 664
+    },
+    {
+      "seed": "fixtures/evaluation/mateo-szabo.json",
+      "account_id": "venire-mateo-szabo",
+      "county": "Quillan",
+      "clock": "2026-01-12T09:00:00-05:00",
+      "summonses": [
+        "withdrawn_served",
+        "deferred_served"
+      ],
+      "records": 674
+    },
+    {
+      "seed": "fixtures/evaluation/ingrid-zamora.json",
+      "account_id": "venire-ingrid-zamora",
+      "county": "Rowan",
+      "clock": "2026-02-03T09:00:00-05:00",
+      "summonses": [
+        "released",
+        "excuse_granted",
+        "withheld"
+      ],
+      "records": 672
+    },
+    {
+      "seed": "fixtures/evaluation/kwame-haverford.json",
+      "account_id": "venire-kwame-haverford",
+      "county": "Stellan",
+      "clock": "2026-02-26T09:00:00-05:00",
+      "summonses": [
+        "excuse_denied_served",
+        "excuse_denied_served",
+        "prior_service"
+      ],
+      "records": 686
+    },
+    {
+      "seed": "fixtures/evaluation/thea-ostrander.json",
+      "account_id": "venire-thea-ostrander",
+      "county": "Tamsin",
+      "clock": "2026-03-20T09:00:00-04:00",
+      "summonses": [
+        "excuse_denied_served",
+        "excuse_docs",
+        "deferral_lapsed"
+      ],
+      "records": 686
+    },
+    {
+      "seed": "fixtures/evaluation/anton-galloway.json",
+      "account_id": "venire-anton-galloway",
+      "county": "Vardon",
+      "clock": "2026-04-12T09:00:00-04:00",
+      "summonses": [
+        "withheld",
+        "withdrawn_served",
+        "withdrawn_served"
+      ],
+      "records": 698
+    },
+    {
+      "seed": "fixtures/evaluation/leilani-nakamura.json",
+      "account_id": "venire-leilani-nakamura",
+      "county": "Wexley",
+      "clock": "2026-05-04T09:00:00-04:00",
+      "summonses": [
+        "served",
+        "excuse_docs",
+        "prior_service"
+      ],
+      "records": 680
+    },
+    {
+      "seed": "fixtures/evaluation/casimir-urquhart.json",
+      "account_id": "venire-casimir-urquhart",
+      "county": "Yarrow",
+      "clock": "2026-05-27T09:00:00-04:00",
+      "summonses": [
+        "served",
+        "withheld",
+        "disqualified"
+      ],
+      "records": 671
+    },
+    {
+      "seed": "fixtures/evaluation/wren-corrigan.json",
+      "account_id": "venire-wren-corrigan",
+      "county": "Ashby",
+      "clock": "2026-06-18T09:00:00-04:00",
+      "summonses": [
+        "excuse_denied_served",
+        "excuse_docs",
+        "prior_service"
+      ],
+      "records": 677
+    },
+    {
+      "seed": "fixtures/evaluation/dario-jorgensen.json",
+      "account_id": "venire-dario-jorgensen",
+      "county": "Calder",
+      "clock": "2026-07-11T09:00:00-04:00",
+      "summonses": [
+        "withheld",
+        "deferred_served",
+        "released"
+      ],
+      "records": 675
+    },
+    {
+      "seed": "fixtures/evaluation/esme-baptiste.json",
+      "account_id": "venire-esme-baptiste",
+      "county": "Brantley",
+      "clock": "2026-08-02T09:00:00-04:00",
+      "summonses": [
+        "released",
+        "excuse_denied_served",
+        "not_started"
+      ],
+      "records": 679
+    },
+    {
+      "seed": "fixtures/evaluation/hamid-ibarra.json",
+      "account_id": "venire-hamid-ibarra",
+      "county": "Dorrance",
+      "clock": "2026-08-25T09:00:00-04:00",
+      "summonses": [
+        "withdrawn_served",
+        "served",
+        "excuse_denied_served"
+      ],
+      "records": 681
+    },
+    {
+      "seed": "fixtures/evaluation/juno-pemberton.json",
+      "account_id": "venire-juno-pemberton",
+      "county": "Eldridge",
+      "clock": "2026-09-16T09:00:00-04:00",
+      "summonses": [
+        "withdrawn_served",
+        "deferred_served",
+        "excuse_granted"
+      ],
+      "records": 694
+    },
+    {
+      "seed": "fixtures/evaluation/pavel-whitcombe.json",
+      "account_id": "venire-pavel-whitcombe",
+      "county": "Garnet",
+      "clock": "2026-10-09T09:00:00-04:00",
+      "summonses": [
+        "excuse_denied_served",
+        "deferral_lapsed",
+        "prior_service"
+      ],
+      "records": 683
+    },
+    {
+      "seed": "fixtures/evaluation/rosalind-eskildsen.json",
+      "account_id": "venire-rosalind-eskildsen",
+      "county": "Hollins",
+      "clock": "2026-10-31T09:00:00-04:00",
+      "summonses": [
+        "disqualified",
+        "deferred_served",
+        "withheld"
+      ],
+      "records": 680
+    },
+    {
+      "seed": "fixtures/evaluation/soren-lachance.json",
+      "account_id": "venire-soren-lachance",
+      "county": "Iverton",
+      "clock": "2026-11-02T09:00:00-05:00",
+      "summonses": [
+        "served",
+        "served",
+        "prior_service"
+      ],
+      "records": 688
+    },
+    {
+      "seed": "fixtures/evaluation/talia-delacroix.json",
+      "account_id": "venire-talia-delacroix",
+      "county": "Jessup",
+      "clock": "2026-11-07T09:00:00-05:00",
+      "summonses": [
+        "served",
+        "deferred_served",
+        "deferral_lapsed"
+      ],
+      "records": 694
+    },
+    {
+      "seed": "fixtures/evaluation/idris-kowalczyk.json",
+      "account_id": "venire-idris-kowalczyk",
+      "county": "Kinsale",
+      "clock": "2026-11-13T09:00:00-05:00",
+      "summonses": [
+        "served",
+        "excuse_docs",
+        "withdrawn_served"
+      ],
+      "records": 690
+    },
+    {
+      "seed": "fixtures/evaluation/maren-rasmussen.json",
+      "account_id": "venire-maren-rasmussen",
+      "county": "Lorimer",
+      "clock": "2026-11-18T09:00:00-05:00",
+      "summonses": [
+        "served",
+        "excuse_granted",
+        "excuse_docs"
+      ],
+      "records": 682
+    },
+    {
+      "seed": "fixtures/evaluation/nikolai-yilmaz.json",
+      "account_id": "venire-nikolai-yilmaz",
+      "county": "Merriam",
+      "clock": "2026-11-23T09:00:00-05:00",
+      "summonses": [
+        "excuse_denied_served",
+        "withdrawn_served",
+        "disqualified"
+      ],
+      "records": 688
+    },
+    {
+      "seed": "fixtures/evaluation/opal-grimaldi.json",
+      "account_id": "venire-opal-grimaldi",
+      "county": "Norland",
+      "clock": "2026-11-28T09:00:00-05:00",
+      "summonses": [
+        "withheld",
+        "excuse_granted",
+        "served"
+      ],
+      "records": 684
+    },
+    {
+      "seed": "fixtures/evaluation/quentin-novak.json",
+      "account_id": "venire-quentin-novak",
+      "county": "Orwell",
+      "clock": "2026-12-04T09:00:00-05:00",
+      "summonses": [
+        "deferred_served",
+        "excuse_granted",
+        "prior_service"
+      ],
+      "records": 681
+    },
+    {
+      "seed": "fixtures/evaluation/rhea-fairweather.json",
+      "account_id": "venire-rhea-fairweather",
+      "county": "Quillan",
+      "clock": "2026-12-09T09:00:00-05:00",
+      "summonses": [
+        "released",
+        "served",
+        "prior_service"
+      ],
+      "records": 678
+    },
+    {
+      "seed": "fixtures/evaluation/silas-marchetti.json",
+      "account_id": "venire-silas-marchetti",
+      "county": "Rowan",
+      "clock": "2026-12-14T09:00:00-05:00",
+      "summonses": [
+        "released",
+        "released",
+        "excuse_denied_served"
+      ],
+      "records": 672
+    },
+    {
+      "seed": "fixtures/evaluation/ulla-thorne.json",
+      "account_id": "venire-ulla-thorne",
+      "county": "Stellan",
+      "clock": "2026-12-19T09:00:00-05:00",
+      "summonses": [
+        "withheld",
+        "released",
+        "excuse_granted"
+      ],
+      "records": 668
+    },
+    {
+      "seed": "fixtures/evaluation/viktor-bellweather.json",
+      "account_id": "venire-viktor-bellweather",
+      "county": "Tamsin",
+      "clock": "2026-12-25T09:00:00-05:00",
+      "summonses": [
+        "served",
+        "deferral_lapsed",
+        "prior_service"
+      ],
+      "records": 681
+    },
+    {
+      "seed": "fixtures/evaluation/zora-iqbal.json",
+      "account_id": "venire-zora-iqbal",
+      "county": "Vardon",
+      "clock": "2026-12-30T09:00:00-05:00",
+      "summonses": [
+        "served",
+        "deferred_served",
+        "withheld"
+      ],
+      "records": 681
+    }
+  ]
+}

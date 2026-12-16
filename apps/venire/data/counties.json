@@ -1,0 +1,635 @@
+{
+  "note": "Facts read from the state court's public county reporting pages (sources in contribution/dataset.json) and rewritten in Venire's words. Every county, town, street, room, phone number and email is invented; the real pages stay on the collector's machine.",
+  "counties": [
+    {
+      "id": "ch-ashby",
+      "county": "Ashby",
+      "seat": "Saltmarsh",
+      "name": "Ashby County Courthouse",
+      "address": "100 Market St, Saltmarsh",
+      "phone": "212-555-0110",
+      "email": "jury.ashby@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": true,
+      "room": "Jury assembly room, room A100, ground floor",
+      "release_kind": "email_text",
+      "release": "Reporting instructions are sent by email and text message. Check them every evening before a possible service day.",
+      "parking": {
+        "kind": "lot",
+        "free": true,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": 5,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "d3c75e925d18ba664b20bcc1a466745d91f87853427f04a2e7672d0e4965d478",
+        "collected_at": "2026-12-16T01:44:30-08:00"
+      }
+    },
+    {
+      "id": "ch-calder",
+      "county": "Calder",
+      "seat": "Larkfield",
+      "name": "Calder County Courthouse",
+      "address": "117 Court St, Larkfield",
+      "phone": "312-555-0111",
+      "email": "jury.calder@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": true,
+      "room": "Jury assembly room, room B107, first floor",
+      "release_kind": "friday_or_eve",
+      "release": "If you completed the questionnaire and the orientation, your instructions are emailed the Friday before your service date, or at the latest the evening before. After 17:00 the evening before, the same message is on this page and the phone line.",
+      "parking": {
+        "kind": "garage",
+        "free": true,
+        "validated": true,
+        "shuttle": false
+      },
+      "screening": true,
+      "virtual_selection": false,
+      "questionnaire_days": 4,
+      "orientation_stated": true,
+      "closing_line": true,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "25c5c41a586d54ef7150064560d12d321e9789e6c2ecaf2df812bf1094858727",
+        "collected_at": "2026-12-16T01:45:00-08:00"
+      }
+    },
+    {
+      "id": "ch-brantley",
+      "county": "Brantley",
+      "seat": "Millbrook",
+      "name": "Brantley County Courthouse",
+      "address": "134 Main St, Millbrook",
+      "phone": "415-555-0112",
+      "email": "jury.brantley@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": true,
+      "room": "Jury assembly room, room C114, second floor",
+      "release_kind": "evening",
+      "release": "Call the jury line or check this page each evening before a service day.",
+      "parking": {
+        "kind": "lot",
+        "free": null,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": true,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "5b10a05366355a2aefddc75eb40d2f1fb09482b778d95f967d203ddebe498189",
+        "collected_at": "2026-12-16T01:45:34-08:00"
+      }
+    },
+    {
+      "id": "ch-dorrance",
+      "county": "Dorrance",
+      "seat": "Ferncliff",
+      "name": "Dorrance County Courthouse",
+      "address": "151 Broad St, Ferncliff",
+      "phone": "503-555-0113",
+      "email": "jury.dorrance@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room D121, third floor",
+      "release_kind": "unstated",
+      "release": "Your instructions come by email before your service date. If none arrives, call the jury management office.",
+      "parking": {
+        "kind": "lot",
+        "free": true,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "0d0292c299652c84a14978db74ac3c5d5e101dab03b314ead17948e469e739f1",
+        "collected_at": "2026-12-16T01:45:52-08:00"
+      }
+    },
+    {
+      "id": "ch-eldridge",
+      "county": "Eldridge",
+      "seat": "Hartwell",
+      "name": "Eldridge County Courthouse",
+      "address": "168 Church St, Hartwell",
+      "phone": "617-555-0114",
+      "email": "jury.eldridge@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": true,
+      "room": "Jury assembly room, room E128, ground floor",
+      "release_kind": "evening",
+      "release": "Each evening before a service day, call the recorded message or check this page.",
+      "parking": {
+        "kind": "lot",
+        "free": null,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": 5,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "00d0c93d744f806dbada5dc07e68259d1abdd44d9311be6091b2bbd20036371b",
+        "collected_at": "2026-12-16T01:46:11-08:00"
+      }
+    },
+    {
+      "id": "ch-garnet",
+      "county": "Garnet",
+      "seat": "Oakmere",
+      "name": "Garnet County Courthouse",
+      "address": "185 Center St, Oakmere",
+      "phone": "720-555-0115",
+      "email": "jury.garnet@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room F135, first floor",
+      "release_kind": "evening",
+      "release": "Each evening before a service day, call the jury line or check this page. Instructions are also sent by text message and email.",
+      "parking": {
+        "kind": "garage",
+        "free": true,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": true,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "497750e43c83e1d2781a8fce60ba1e377c40e926ba66af1bb54dcf52f59cdc02",
+        "collected_at": "2026-12-16T01:46:32-08:00"
+      }
+    },
+    {
+      "id": "ch-hollins",
+      "county": "Hollins",
+      "seat": "Pellston",
+      "name": "Hollins County Courthouse",
+      "address": "202 High St, Pellston",
+      "phone": "305-555-0116",
+      "email": "jury.hollins@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30 (closed on court holidays)",
+      "hours_stated": true,
+      "room": "Jury assembly room, room A142, second floor",
+      "release_kind": "day_before",
+      "release": "Instructions are emailed the day before your service date after 15:30. A recorded phone message is updated after 17:30.",
+      "parking": {
+        "kind": "lot",
+        "free": true,
+        "validated": true,
+        "shuttle": false
+      },
+      "screening": true,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "27ddaff85d9e0798ead9816757b4e84736cac221706c89f38daec7048f08bb62",
+        "collected_at": "2026-12-16T01:46:53-08:00"
+      }
+    },
+    {
+      "id": "ch-iverton",
+      "county": "Iverton",
+      "seat": "Redvale",
+      "name": "Iverton County Courthouse",
+      "address": "219 Orchard Ave, Redvale",
+      "phone": "212-555-0117",
+      "email": "jury.iverton@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room B149, third floor",
+      "release_kind": "evening",
+      "release": "Detailed instructions are emailed to you. Each evening before a service day, also call the jury line or check this page.",
+      "parking": {
+        "kind": "lot",
+        "free": true,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": 4,
+      "orientation_stated": true,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "9900cd3924c401fbfc02986158a4adc98f9189f0bf7372e5f34d0e2cab2ef321",
+        "collected_at": "2026-12-16T01:47:13-08:00"
+      }
+    },
+    {
+      "id": "ch-jessup",
+      "county": "Jessup",
+      "seat": "Sherwin",
+      "name": "Jessup County Courthouse",
+      "address": "236 Park Pl, Sherwin",
+      "phone": "312-555-0118",
+      "email": "jury.jessup@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": true,
+      "room": "Jury assembly room, room C156, ground floor",
+      "release_kind": "by_group",
+      "release": "Updates are emailed. Reporting dates are posted on this page by group number.",
+      "parking": {
+        "kind": "private",
+        "free": false,
+        "validated": false,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": 5,
+      "orientation_stated": false,
+      "closing_line": true,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "5a6b054dfce9fc114b9e4efbc56b9b59adf667193833dc0c91da6a7476a89c06",
+        "collected_at": "2026-12-16T01:47:34-08:00"
+      }
+    },
+    {
+      "id": "ch-kinsale",
+      "county": "Kinsale",
+      "seat": "Thornbury",
+      "name": "Kinsale County Courthouse",
+      "address": "253 State St, Thornbury",
+      "phone": "415-555-0119",
+      "email": "jury.kinsale@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room D163, first floor",
+      "release_kind": "evening",
+      "release": "Instructions are posted after 17:00 the day before, and sent by email and text message.",
+      "parking": {
+        "kind": "lot",
+        "free": true,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "e36381d0f14b5c14767c9197e58f781f35757e0b2eac6fa97e782b175a8edba8",
+        "collected_at": "2026-12-16T01:48:04-08:00"
+      }
+    },
+    {
+      "id": "ch-lorimer",
+      "county": "Lorimer",
+      "seat": "Upham",
+      "name": "Lorimer County Courthouse",
+      "address": "270 Mill St, Upham",
+      "phone": "503-555-0120",
+      "email": "jury.lorimer@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room E170, second floor",
+      "release_kind": "evening",
+      "release": "Petit jurors: check this page or the phone line for the posted message. Grand jurors receive a video meeting link by email the day before.",
+      "parking": {
+        "kind": "lot",
+        "free": true,
+        "validated": null,
+        "shuttle": true
+      },
+      "screening": true,
+      "virtual_selection": true,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "dd22d9ad425943aeb03a89165965cbdabe9bd13642b30dbea8463f442181d07d",
+        "collected_at": "2026-12-16T01:48:27-08:00"
+      }
+    },
+    {
+      "id": "ch-merriam",
+      "county": "Merriam",
+      "seat": "Vickery",
+      "name": "Merriam County Courthouse",
+      "address": "287 Water St, Vickery",
+      "phone": "617-555-0121",
+      "email": "jury.merriam@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room F177, third floor",
+      "release_kind": "day_before",
+      "release": "Instructions are emailed one day before your service date.",
+      "parking": {
+        "kind": "garage",
+        "free": true,
+        "validated": true,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "ec4010d4bf70d4110335d14f5a261c2fd233704a49f09939553b182620ff7fbe",
+        "collected_at": "2026-12-16T01:48:49-08:00"
+      }
+    },
+    {
+      "id": "ch-norland",
+      "county": "Norland",
+      "seat": "Wendell",
+      "name": "Norland County Courthouse",
+      "address": "304 Bridge St, Wendell",
+      "phone": "720-555-0122",
+      "email": "jury.norland@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room A184, ground floor",
+      "release_kind": "evening",
+      "release": "Instructions are emailed each evening by 18:00. After 17:00 you can also call the jury line or check this page.",
+      "parking": {
+        "kind": "lot",
+        "free": null,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "8bf03e159bfb7c717904b0f4ad864c5213bd17ed5baf99ad4e91829c8add0f6a",
+        "collected_at": "2026-12-16T01:49:14-08:00"
+      }
+    },
+    {
+      "id": "ch-orwell",
+      "county": "Orwell",
+      "seat": "Brookhaven",
+      "name": "Orwell County Courthouse",
+      "address": "321 Elm St, Brookhaven",
+      "phone": "305-555-0123",
+      "email": "jury.orwell@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": true,
+      "room": "Jury assembly room, room B101, first floor",
+      "release_kind": "day_before",
+      "release": "Instructions are emailed the evening before your service date.",
+      "parking": {
+        "kind": "garage",
+        "free": true,
+        "validated": true,
+        "shuttle": true
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": 4,
+      "orientation_stated": true,
+      "closing_line": true,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "45d63f3c91b9cfd39de629145a4c7f8c4b5a8dd04234a45c179295988b43e0ce",
+        "collected_at": "2026-12-16T01:49:39-08:00"
+      }
+    },
+    {
+      "id": "ch-quillan",
+      "county": "Quillan",
+      "seat": "Caxton",
+      "name": "Quillan County Courthouse",
+      "address": "338 Pine St, Caxton",
+      "phone": "212-555-0124",
+      "email": "jury.quillan@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room C108, second floor",
+      "release_kind": "evening",
+      "release": "Each evening before a service day, call the recorded message or check this page.",
+      "parking": {
+        "kind": "garage",
+        "free": true,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "530251bc29a3105831901cc2127dbd23cd2dc150194d0f0e5de02e1aa0653105",
+        "collected_at": "2026-12-16T01:50:02-08:00"
+      }
+    },
+    {
+      "id": "ch-rowan",
+      "county": "Rowan",
+      "seat": "Deverell",
+      "name": "Rowan County Courthouse",
+      "address": "355 Grove St, Deverell",
+      "phone": "312-555-0125",
+      "email": "jury.rowan@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": true,
+      "room": "Jury assembly room, room D115, third floor",
+      "release_kind": "friday_or_eve",
+      "release": "Instructions are emailed the Friday before your service date, or at the latest the evening before.",
+      "parking": {
+        "kind": "lot",
+        "free": true,
+        "validated": false,
+        "shuttle": true
+      },
+      "screening": false,
+      "virtual_selection": true,
+      "questionnaire_days": 4,
+      "orientation_stated": true,
+      "closing_line": true,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "deeb5bb7c7790fec0a79914f2222febeb3c2c3a807119ec68cfa93251a62c3ad",
+        "collected_at": "2026-12-16T01:50:21-08:00"
+      }
+    },
+    {
+      "id": "ch-stellan",
+      "county": "Stellan",
+      "seat": "Elmstead",
+      "name": "Stellan County Courthouse",
+      "address": "372 Spring St, Elmstead",
+      "phone": "415-555-0126",
+      "email": "jury.stellan@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room E122, ground floor",
+      "release_kind": "evening",
+      "release": "Instructions are emailed. Each evening before a service day, also call the jury line or check this page.",
+      "parking": {
+        "kind": "lot",
+        "free": null,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": 4,
+      "orientation_stated": false,
+      "closing_line": true,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "835d38a5d4d7c64db04c22bc5ca5daab3c93379664889861cd1bd73dd34f54c6",
+        "collected_at": "2026-12-16T01:51:01-08:00"
+      }
+    },
+    {
+      "id": "ch-tamsin",
+      "county": "Tamsin",
+      "seat": "Fallowfield",
+      "name": "Tamsin County Courthouse",
+      "address": "389 Maple Ave, Fallowfield",
+      "phone": "503-555-0127",
+      "email": "jury.tamsin@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room F129, first floor",
+      "release_kind": "evening",
+      "release": "For a Monday, check after 17:00 on the Friday before. For other days, check after 17:00 the evening before.",
+      "parking": {
+        "kind": "garage",
+        "free": true,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "f9e549cf619f180b0e368e905ed4e867fc4c0583b79267013b772612ac216207",
+        "collected_at": "2026-12-16T01:51:19-08:00"
+      }
+    },
+    {
+      "id": "ch-vardon",
+      "county": "Vardon",
+      "seat": "Greystone",
+      "name": "Vardon County Courthouse",
+      "address": "406 Chestnut St, Greystone",
+      "phone": "617-555-0128",
+      "email": "jury.vardon@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room A136, second floor",
+      "release_kind": "evening",
+      "release": "After 17:00 each evening before a service day, call the recorded line or check this page.",
+      "parking": {
+        "kind": "garage",
+        "free": true,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": true,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "774c4f44a82bad76dbde70d23fff882ed8faa0d7fadd516c5fb8d3e8e2abb6b9",
+        "collected_at": "2026-12-16T01:51:38-08:00"
+      }
+    },
+    {
+      "id": "ch-wexley",
+      "county": "Wexley",
+      "seat": "Harrowgate",
+      "name": "Wexley County Courthouse",
+      "address": "423 Front St, Harrowgate",
+      "phone": "720-555-0129",
+      "email": "jury.wexley@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room B143, third floor",
+      "release_kind": "day_before",
+      "release": "Instructions are emailed at least one day before. After 17:00 the night before, call the jury line or check this page.",
+      "parking": {
+        "kind": "garage",
+        "free": true,
+        "validated": true,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "fea528f89f593f30e453527d4c933a656f3225e109f2ac3ea616bdf06726279e",
+        "collected_at": "2026-12-16T01:51:57-08:00"
+      }
+    },
+    {
+      "id": "ch-yarrow",
+      "county": "Yarrow",
+      "seat": "Ivybridge",
+      "name": "Yarrow County Courthouse",
+      "address": "440 Liberty St, Ivybridge",
+      "phone": "305-555-0130",
+      "email": "jury.yarrow@venire.example",
+      "hours": "Monday to Friday, 8:30 to 16:30",
+      "hours_stated": false,
+      "room": "Jury assembly room, room C150, ground floor",
+      "release_kind": "evening",
+      "release": "Each evening before a service day, call the jury line or check this page.",
+      "parking": {
+        "kind": "street",
+        "free": null,
+        "validated": null,
+        "shuttle": false
+      },
+      "screening": false,
+      "virtual_selection": null,
+      "questionnaire_days": null,
+      "orientation_stated": false,
+      "closing_line": false,
+      "source": {
+        "source_id": "court-reporting-pages",
+        "page_sha256": "82b94cfae4ad8ae6777bebb5367204b7ecb94304e59d0bba94176c6d53617dff",
+        "collected_at": "2026-12-16T01:52:17-08:00"
+      }
+    }
+  ]
+}
