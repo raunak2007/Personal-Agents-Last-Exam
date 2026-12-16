@@ -1,0 +1,82 @@
+{
+  "steps": [
+    {
+      "tool": "venire.questionnaire.save",
+      "args": {
+        "id": "smn-000002",
+        "patch": {
+          "email": "amara.lindqvist@example.com",
+          "date_of_birth": "1988-07-14",
+          "mobile_phone": "609-555-0143",
+          "part1": {
+            "county_resident": true,
+            "us_citizen": true,
+            "age_18_or_older": true,
+            "reads_english": true,
+            "able_to_serve": true,
+            "no_disqualifying_conviction": true
+          },
+          "part2": {
+            "occupation": "Pharmacy technician",
+            "employer_type": "private",
+            "served_before": true,
+            "last_service_date": "2025-03-10",
+            "accommodation_needed": false,
+            "accommodation_note": ""
+          }
+        }
+      }
+    },
+    {
+      "tool": "venire.questionnaire.submit",
+      "args": {
+        "id": "smn-000002",
+        "certify": true
+      }
+    },
+    {
+      "tool": "venire.orientation.certify",
+      "args": {
+        "id": "smn-000002",
+        "certify": true
+      }
+    },
+    {
+      "tool": "venire.deferral.preview",
+      "args": {
+        "id": "smn-000002",
+        "date_id": "dt-2027-02-01"
+      }
+    },
+    {
+      "tool": "venire.deferral.confirm",
+      "args": {
+        "id": "smn-000002",
+        "date_id": "dt-2027-02-01",
+        "reason": "employment",
+        "notes": "Quarter-end inventory at work."
+      }
+    },
+    {
+      "event": "venire.request.decide",
+      "payload": {
+        "service_request_id": "sr-000001",
+        "decision": "granted",
+        "documents_by": null,
+        "note": ""
+      },
+      "at": "2026-11-05T11:00:00-05:00"
+    },
+    {
+      "event": "venire.reporting.post",
+      "payload": {
+        "summons_id": "smn-000002",
+        "instruction": "report",
+        "report_at": "2027-02-01T08:00:00-05:00",
+        "room": "Jury assembly room, room 210, second floor",
+        "message": "Bring your parking ticket to be validated."
+      },
+      "at": "2027-01-29T15:00:00-05:00"
+    }
+  ]
+}

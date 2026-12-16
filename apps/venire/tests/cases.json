@@ -1,0 +1,8 @@
+{
+  "read": {
+    "name": "venire.summons.get",
+    "args": {
+      "id": "smn-000002"
+    }
+  }
+}
