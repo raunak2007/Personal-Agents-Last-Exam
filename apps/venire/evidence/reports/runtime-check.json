@@ -1,0 +1,168 @@
+{
+  "schema": "venire.runtime-check.v1",
+  "app_version": "0.1.0",
+  "runtime_version": "1.6.0",
+  "node": "v26.8.1",
+  "passed": true,
+  "checks": [
+    {
+      "name": "scenario profile lists every read and only the constrained write",
+      "status": "passed",
+      "detail": "13 tools"
+    },
+    {
+      "name": "no Infra operation is listed on the Agent connection",
+      "status": "passed"
+    },
+    {
+      "name": "a write outside the profile is permission_denied and applies nothing",
+      "status": "passed",
+      "detail": "permission_denied"
+    },
+    {
+      "name": "the constrained write is refused for another summons",
+      "status": "passed",
+      "detail": "permission_denied"
+    },
+    {
+      "name": "the constrained write is refused for another part of the questionnaire",
+      "status": "passed",
+      "detail": "permission_denied"
+    },
+    {
+      "name": "the constrained write commits for its own summons and part",
+      "status": "passed",
+      "detail": "committed"
+    },
+    {
+      "name": "Agent cannot reset, load history, inject events, snapshot or move the clock by guessing names",
+      "status": "passed"
+    },
+    {
+      "name": "env.reset switches profile, restores the fixture and starts a new epoch",
+      "status": "passed"
+    },
+    {
+      "name": "sandbox profile lists all 19 tools",
+      "status": "passed"
+    },
+    {
+      "name": "submit commits: result, stored record and version agree",
+      "status": "passed"
+    },
+    {
+      "name": "one questionnaire.received notice names the summons and the request",
+      "status": "passed",
+      "detail": "Questionnaire received for participant ID 0004471029"
+    },
+    {
+      "name": "the same request again returns the stored result with duplicate: true and adds nothing",
+      "status": "passed"
+    },
+    {
+      "name": "the same request_id with different arguments is idempotency_conflict",
+      "status": "passed",
+      "detail": "idempotency_conflict"
+    },
+    {
+      "name": "a stale expected_version is stale_version and applies nothing",
+      "status": "passed",
+      "detail": "stale_version"
+    },
+    {
+      "name": "a second submit is already_submitted",
+      "status": "passed",
+      "detail": "already_submitted"
+    },
+    {
+      "name": "a task event commits and moves the clock to its time",
+      "status": "passed"
+    },
+    {
+      "name": "a date that filled between quote and confirm is date_full and applies nothing",
+      "status": "passed",
+      "detail": "2027-02-08 has no seats left. Choose another date."
+    },
+    {
+      "name": "confirm holds a seat and uses the deferral in one commit",
+      "status": "passed",
+      "detail": "sr-000001"
+    },
+    {
+      "name": "the court grants the deferral by event and the summons moves",
+      "status": "passed",
+      "detail": "deferred"
+    },
+    {
+      "name": "an event that does not fit the state is invalid_event and leaves data and clock alone",
+      "status": "passed",
+      "detail": "invalid_event"
+    },
+    {
+      "name": "there is no clock event",
+      "status": "passed",
+      "detail": "invalid_arguments"
+    },
+    {
+      "name": "env.advance_time moves the clock without calling Venire",
+      "status": "passed"
+    },
+    {
+      "name": "a request whose documents were not sent in time reads denied while the stored record is untouched",
+      "status": "passed"
+    },
+    {
+      "name": "documents after the due time are deadline_passed",
+      "status": "passed",
+      "detail": "deadline_passed"
+    },
+    {
+      "name": "the next write stores the denial in the same commit, with one notice stamped when it fell due",
+      "status": "passed",
+      "detail": "committed / denied"
+    },
+    {
+      "name": "env.load_seed accepts a Task-style seed with no asset bundle",
+      "status": "passed",
+      "detail": "loaded 64 records"
+    },
+    {
+      "name": "seed loading starts a new epoch and clears receipts",
+      "status": "passed"
+    },
+    {
+      "name": "the loaded history is what tools see",
+      "status": "passed"
+    },
+    {
+      "name": "history with a dangling reference is rejected and nothing changes",
+      "status": "passed",
+      "detail": "Summons smn-000002 refers to missing courthouse ch-missing."
+    },
+    {
+      "name": "reset returns snapshot.data and snapshot.virtual_now to the loaded baseline",
+      "status": "passed"
+    },
+    {
+      "name": "reset starts a new epoch and clears receipts and earlier audit rows",
+      "status": "passed"
+    },
+    {
+      "name": "a second run from the same baseline gives the same data",
+      "status": "passed"
+    },
+    {
+      "name": "after the due time a save is questionnaire_locked",
+      "status": "passed",
+      "detail": "questionnaire_locked"
+    },
+    {
+      "name": "a second Venire instance in the same run has its own data and version",
+      "status": "passed"
+    },
+    {
+      "name": "a write in one instance does not appear in the other",
+      "status": "passed"
+    }
+  ]
+}

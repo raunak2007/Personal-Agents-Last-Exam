@@ -1,0 +1,222 @@
+{
+  "schema": "pale.app-verification.v1",
+  "runtime_version": "1.6.0",
+  "core_api_version": "1.2.0",
+  "app_id": "venire",
+  "app_version": "0.1.0",
+  "package_sha256": "5c77e3c0edf7317caa5d1aa7227d7e0371acd91e5e11a90786472d6660228f89",
+  "node": "v26.8.1",
+  "verified_at": "2026-12-16T09:00:53.932Z",
+  "checks": [
+    {
+      "name": "Manifest, schemas, seed, references, media and declarations load",
+      "status": "passed"
+    },
+    {
+      "name": "business standalone command succeeds",
+      "status": "passed"
+    },
+    {
+      "name": "event-example standalone command succeeds",
+      "status": "passed"
+    },
+    {
+      "name": "Agent discovery excludes administrative tools",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.summons.list",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.summons.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.policies.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.questionnaire.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.questionnaire.save",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.orientation.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.service_requests.list",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.service_requests.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.deferral.options",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.deferral.preview",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.reporting.message",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.status.get",
+      "status": "passed"
+    },
+    {
+      "name": "Published input/output for venire.notifications.list",
+      "status": "passed"
+    },
+    {
+      "name": "Infra exposes the lifecycle interface and host clock operation",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.advance_time",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.apply_event",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.event_status",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.load_seed",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.reset",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "Agent cannot call env.validate_bundle",
+      "status": "passed"
+    },
+    {
+      "name": "Real MCP business read succeeds",
+      "status": "passed"
+    },
+    {
+      "name": "MCP content and structured result agree",
+      "status": "passed"
+    },
+    {
+      "name": "MCP envelope remains unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "Read does not change business data",
+      "status": "passed"
+    },
+    {
+      "name": "Caller cannot override run or role",
+      "status": "passed"
+    },
+    {
+      "name": "Infra loads history, relationships and assets",
+      "status": "passed"
+    },
+    {
+      "name": "Loaded historical records match input",
+      "status": "passed"
+    },
+    {
+      "name": "Invalid history is rejected",
+      "status": "passed"
+    },
+    {
+      "name": "Rejected history leaves business state unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "Declared incoming event commits",
+      "status": "passed"
+    },
+    {
+      "name": "Event changes business data",
+      "status": "passed"
+    },
+    {
+      "name": "Committed event is queryable",
+      "status": "passed"
+    },
+    {
+      "name": "Identical event retry is deduplicated",
+      "status": "passed"
+    },
+    {
+      "name": "Duplicate has no additional state change",
+      "status": "passed"
+    },
+    {
+      "name": "Same event ID with changed content is rejected",
+      "status": "passed"
+    },
+    {
+      "name": "Old version cannot reset a changed App",
+      "status": "passed"
+    },
+    {
+      "name": "A separate run retains its own initial data",
+      "status": "passed"
+    },
+    {
+      "name": "Reset returns ready",
+      "status": "passed"
+    },
+    {
+      "name": "Reset restores the loaded business baseline",
+      "status": "passed"
+    },
+    {
+      "name": "Reset advances epoch",
+      "status": "passed"
+    },
+    {
+      "name": "New MCP process reads persisted App state",
+      "status": "passed"
+    },
+    {
+      "name": "Submitted package remains unchanged",
+      "status": "passed"
+    }
+  ],
+  "stages": [
+    {
+      "name": "business",
+      "status": "passed",
+      "exit_code": 0,
+      "output": "✔ generated contracts, fixture, declarations and handlers agree (50.734166ms)\n✔ the proposal's event examples match the events schema (1.273458ms)\n✔ history a Task loads is checked for references, court days, deadlines and counts (10.734125ms)\n✔ the fixture carries history from January 2025, replayed through Venire's own handlers (1.746458ms)\n✔ home: summonses, deadlines and rules read from the clock and change nothing (10.178ms)\n✔ questionnaire: save, then certify and submit once; the summons is qualified and a notice is added (15.146ms)\n✔ questionnaire: a part 1 \"no\" disqualifies; after the due time it is locked (19.00175ms)\n✔ orientation: only after the questionnaire, certified once (10.071625ms)\n✔ excuse: documents the reason needs, one open request, the court decides by event (28.88575ms)\n✔ excuse: prior service in this court within three years is granted at once from records (19.367166ms)\n✔ excuse: age 75 or older on the service date, from the questionnaire (11.634666ms)\n✔ requests close on the fifth day before service; documents not sent in time deny the request (30.539458ms)\n✔ deferral: options, quote, confirm holds a seat and uses the one deferral; granted moves the summons (26.923709ms)\n✔ deferral: a date can fill or change between quote and confirm (29.757333ms)\n✔ deferral: denied or withdrawn releases the seat but still uses the deferral (45.23925ms)\n✔ reporting: not posted, withheld without orientation, posted with a notice, or not needed (70.180167ms)\n✔ events: a new summons is issued with a notice; events that do not fit are rejected and change nothing (20.058334ms)\n✔ every notice ends with the court's warning and every write adds at most the notices it names (30.351459ms)\n✔ the scenario policy limits questionnaire saves to the current summons and part 2 (0.6785ms)\nℹ tests 19\nℹ suites 0\nℹ pass 19\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 568.40275\n",
+      "errors": ""
+    },
+    {
+      "name": "event-example",
+      "status": "passed",
+      "exit_code": 0,
+      "output": "venire.summons.issue                 committed\nvenire.questionnaire.save            committed\nvenire.questionnaire.submit          committed\nvenire.orientation.certify           committed\nvenire.deferral.preview              ok\nvenire.deferral.confirm              committed\nvenire.request.decide                committed\nvenire.reporting.post                committed\n\nReport 2027-02-01T08:00:00-05:00 to Jury assembly room, room 210, second floor.\n12 notices in the account.\n",
+      "errors": ""
+    }
+  ],
+  "passed": true,
+  "remaining": [
+    "App-specific approved workflow coverage",
+    "Human data/media/provenance review",
+    "Production remote authentication and deployment checks when applicable"
+  ]
+}

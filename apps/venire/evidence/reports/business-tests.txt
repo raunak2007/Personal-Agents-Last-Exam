@@ -1,0 +1,31 @@
+
+> @pale/app-venire@0.1.0 test
+> node --test tests/business.test.cjs
+
+✔ generated contracts, fixture, declarations and handlers agree (83.557583ms)
+✔ the proposal's event examples match the events schema (3.117208ms)
+✔ history a Task loads is checked for references, court days, deadlines and counts (17.905959ms)
+✔ the fixture carries history from January 2025, replayed through Venire's own handlers (2.166917ms)
+✔ home: summonses, deadlines and rules read from the clock and change nothing (29.810833ms)
+✔ questionnaire: save, then certify and submit once; the summons is qualified and a notice is added (68.379458ms)
+✔ questionnaire: a part 1 "no" disqualifies; after the due time it is locked (31.750916ms)
+✔ orientation: only after the questionnaire, certified once (12.68325ms)
+✔ excuse: documents the reason needs, one open request, the court decides by event (46.072625ms)
+✔ excuse: prior service in this court within three years is granted at once from records (30.53475ms)
+✔ excuse: age 75 or older on the service date, from the questionnaire (14.080542ms)
+✔ requests close on the fifth day before service; documents not sent in time deny the request (85.459208ms)
+✔ deferral: options, quote, confirm holds a seat and uses the one deferral; granted moves the summons (39.518ms)
+✔ deferral: a date can fill or change between quote and confirm (67.836583ms)
+✔ deferral: denied or withdrawn releases the seat but still uses the deferral (34.543416ms)
+✔ reporting: not posted, withheld without orientation, posted with a notice, or not needed (42.472542ms)
+✔ events: a new summons is issued with a notice; events that do not fit are rejected and change nothing (17.000917ms)
+✔ every notice ends with the court's warning and every write adds at most the notices it names (22.601708ms)
+✔ the scenario policy limits questionnaire saves to the current summons and part 2 (0.378625ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1179.256042
