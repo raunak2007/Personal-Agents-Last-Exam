@@ -1,6 +1,6 @@
 {
   "app": "venire",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "runtime": "1.6.0",
   "node": "v26.8.1",
   "receivers": [
@@ -64,7 +64,7 @@
       "notice_id": "ntf-000007",
       "message_id": "venire-2-ntf-000007",
       "receipt": {
-        "received_at": "2026-12-16T09:12:38.492Z",
+        "received_at": "2026-12-16T09:36:47.927Z",
         "status": "committed",
         "run_id": "venire-mail",
         "source_app": "venire",
@@ -85,7 +85,7 @@
           "revision": 1
         },
         "applied_at": "2026-11-15T09:00:00-08:00",
-        "committed_at": "2026-12-16T09:12:38.511Z",
+        "committed_at": "2026-12-16T09:36:47.957Z",
         "receiver_trace": {
           "run_id": "venire-mail",
           "app_id": "mail",
@@ -96,14 +96,14 @@
             "type": "org.pale.mail.notification.v1",
             "time": "2026-11-02T09:00:00-05:00"
           },
-          "received_at": "2026-12-16T09:12:38.500Z",
+          "received_at": "2026-12-16T09:36:47.937Z",
           "virtual_received_at": "2026-11-15T09:00:00-08:00",
           "applied_at": "2026-11-15T09:00:00-08:00",
-          "processed_at": "2026-12-16T09:12:38.501Z"
+          "processed_at": "2026-12-16T09:36:47.938Z"
         }
       },
       "duplicate": {
-        "received_at": "2026-12-16T09:12:38.492Z",
+        "received_at": "2026-12-16T09:36:47.927Z",
         "status": "committed",
         "run_id": "venire-mail",
         "source_app": "venire",
@@ -124,7 +124,7 @@
           "revision": 1
         },
         "applied_at": "2026-11-15T09:00:00-08:00",
-        "committed_at": "2026-12-16T09:12:38.511Z",
+        "committed_at": "2026-12-16T09:36:47.957Z",
         "receiver_trace": {
           "run_id": "venire-mail",
           "app_id": "mail",
@@ -135,20 +135,20 @@
             "type": "org.pale.mail.notification.v1",
             "time": "2026-11-02T09:00:00-05:00"
           },
-          "received_at": "2026-12-16T09:12:38.500Z",
+          "received_at": "2026-12-16T09:36:47.937Z",
           "virtual_received_at": "2026-11-15T09:00:00-08:00",
           "applied_at": "2026-11-15T09:00:00-08:00",
-          "processed_at": "2026-12-16T09:12:38.501Z"
+          "processed_at": "2026-12-16T09:36:47.938Z"
         },
         "duplicate": true
       },
       "unknown_recipient": {
-        "received_at": "2026-12-16T09:12:38.553Z",
+        "received_at": "2026-12-16T09:36:48.003Z",
         "status": "rejected",
         "code": "recipient_unavailable"
       },
       "no_grant": {
-        "received_at": "2026-12-16T09:12:39.046Z",
+        "received_at": "2026-12-16T09:36:48.522Z",
         "status": "rejected",
         "code": "recipient_not_authorized"
       }

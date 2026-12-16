@@ -1,0 +1,109 @@
+{
+ "landing": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1:4317/",
+  "viewport": 1280,
+  "scroll_h": 1894,
+  "top": {
+   "h": 138,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 2,
+   "w": 808
+  },
+  "content": {
+   "x": 107,
+   "w": 971
+  },
+  "cards": null,
+  "rows": null,
+  "pictures": 0,
+  "type": {
+   "body_px": 15,
+   "heading_px": 26
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(31, 41, 51)"
+  },
+  "shot": "shots-app/landing-d6709cd49ed879665227b65df1241d46d318b5f29e2ed08835652c9b407ca30b.jpg"
+ },
+ "reporting": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1:4317/jurors/reporting",
+  "viewport": 1280,
+  "scroll_h": 1088,
+  "top": {
+   "h": 138,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 2,
+   "w": 808
+  },
+  "content": {
+   "x": 104,
+   "w": 1037
+  },
+  "cards": null,
+  "rows": {
+   "w": 758,
+   "h": 45,
+   "cells": 1
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 15,
+   "heading_px": 26
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(31, 41, 51)"
+  },
+  "shot": "shots-app/reporting-637d7becb9983937d58f53af972dc87373f3b7a2010cfb6805880f1463fcef8d.jpg"
+ },
+ "excusal": {
+  "facts_version": 9,
+  "url": "http://127.0.0.1:4317/jurors/excusal-requests",
+  "viewport": 1280,
+  "scroll_h": 2427,
+  "top": {
+   "h": 138,
+   "bg": "rgb(255, 255, 255)"
+  },
+  "side": {
+   "w": 0
+  },
+  "columns": {
+   "n": 2,
+   "w": 808
+  },
+  "content": {
+   "x": 122,
+   "w": 971
+  },
+  "cards": null,
+  "rows": {
+   "w": 808,
+   "h": 126,
+   "cells": 3
+  },
+  "pictures": 0,
+  "type": {
+   "body_px": 15,
+   "heading_px": 26
+  },
+  "palette": {
+   "page_bg": "rgb(255, 255, 255)",
+   "text": "rgb(31, 41, 51)"
+  },
+  "shot": "shots-app/excusal-5e6df8b97a3f8823e1bb603c3f0f68847a05d5609c18ddfec550e8c70b1b624c.jpg"
+ }
+}

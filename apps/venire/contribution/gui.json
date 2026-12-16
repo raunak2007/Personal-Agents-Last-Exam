@@ -1,0 +1,130 @@
+{
+  "schema_version": "pale.gui.v1",
+  "status": "implemented",
+  "surface_id": "venire-web",
+  "audience": [
+    "reviewer"
+  ],
+  "state_connection": {
+    "app_ids": [
+      "venire"
+    ],
+    "adapter": "pale.mcp_bridge",
+    "authoritative_state": "app_runtime"
+  },
+  "routes": [
+    {
+      "route_id": "landing",
+      "path": "/",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "reporting-message",
+      "path": "/jurors/reporting",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "excusal-requests",
+      "path": "/jurors/excusal-requests",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "rescheduling-requests",
+      "path": "/jurors/rescheduling-requests",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "contact",
+      "path": "/jurors/contact",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "home",
+      "path": "/portal",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "questionnaire",
+      "path": "/portal/questionnaire",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "orientation",
+      "path": "/portal/orientation",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "requests",
+      "path": "/portal/requests",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "request-new",
+      "path": "/portal/requests/new",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "reporting",
+      "path": "/portal/reporting",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "history",
+      "path": "/portal/history",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "profile",
+      "path": "/portal/profile",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "resources",
+      "path": "/portal/resources",
+      "asset_bindings": []
+    },
+    {
+      "route_id": "notices",
+      "path": "/portal/notices",
+      "asset_bindings": []
+    }
+  ],
+  "content_policy": {
+    "untrusted_html": "text_only",
+    "svg": "disabled",
+    "remote_fetch": "disabled",
+    "remote_allowlist": [],
+    "missing_asset_behavior": "placeholder"
+  },
+  "observation": {
+    "mechanism": "screen_observation",
+    "payload_policy": "visible_surface_only"
+  },
+  "extensions": [
+    {
+      "namespace": "pale.web",
+      "version": "1",
+      "required": false,
+      "data": {
+        "page": "gui/index.html",
+        "controller": "gui/app.js",
+        "style": "gui/style.css",
+        "icon": "gui/favicon.svg",
+        "root": "gui",
+        "spa": true,
+        "audience": [
+          "agent",
+          "user"
+        ],
+        "host": "runtime/web/server.cjs",
+        "transport": "agent-mcp-bridge",
+        "status": "implemented"
+      }
+    }
+  ],
+  "entrypoint": {
+    "kind": "local_web",
+    "location": "#example"
+  },
+  "renderer_ref": "gui/app.js"
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "pale.dataset.v1",
   "dataset_id": "venire-minimal",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Invented court catalog and one juror account for the fictional Calder County, with history from January 2025 to the fixture clock on 2 November 2026: one courthouse, 42 court holidays, 23 deferral dates with seats, a 2025 summons that was answered, attended for four days and paid, and the current summons for 30 November 2026 with its questionnaire not started, and 6 notices. No real court, people, addresses or participant IDs.",
   "record_source_ids": [
     "scripted"
@@ -18,7 +18,7 @@
       "generation": {
         "method": "deterministic template script with scripted replay through the App handlers",
         "tool": "apps/venire/scripts/build-fixture.cjs",
-        "tool_version": "0.3.0",
+        "tool_version": "0.4.0",
         "seed": null,
         "parameters": {
           "courthouses": 1,

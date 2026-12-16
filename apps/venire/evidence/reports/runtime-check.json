@@ -1,6 +1,6 @@
 {
   "schema": "venire.runtime-check.v1",
-  "app_version": "0.3.0",
+  "app_version": "0.4.0",
   "runtime_version": "1.6.0",
   "node": "v26.8.1",
   "passed": true,

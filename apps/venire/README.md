@@ -2,7 +2,7 @@
 
 Venire is an online juror portal for the invented Calder County court, modelled on the workflows of the New Jersey Courts' *My Jury Service* portal. A juror uses it to answer the qualification questionnaire, certify the orientation video, ask for an excuse or the one deferral, read the reporting instruction the night before service, look up past service and pay, print an attendance letter, keep a profile current and put the service date in a calendar. The court's side (issuing summonses, filling deferral dates, deciding requests, posting instructions, recording attendance, running the Friday payroll) arrives as Task-scripted events.
 
-This implements the plan in PR #606 (`proposals/environment/juror-portal.md`) through milestone M3, MCP only, plus the Mail publisher for its notices. The court, juror, county, addresses, phone numbers and participant IDs are all invented. Nothing reproduces a real court's name, seal or contact details.
+This implements the plan in PR #606 (`proposals/environment/juror-portal.md`) through milestone M4: the 24 tools over MCP, the App-owned pages, and the Mail publisher for its notices. The court, juror, county, addresses, phone numbers and participant IDs are all invented. Nothing reproduces a real court's name, seal or contact details.
 
 ## Run it
 
@@ -13,6 +13,7 @@ npm test                 # business tests against the App, no Core
 npm run check            # tools.json, schemas and fixture are up to date
 npm run check:runtime    # real MCP sessions through the public runtime
 npm run check:integrations  # notices delivered to Mail 1.3.0 through Infra Messaging
+npm run check:browser    # the pages in Chromium (needs `npm ci` at the repository root)
 npm run example          # a short scripted walk through the workflows
 ```
 
@@ -67,6 +68,40 @@ Venire is a send-only publisher on Mail 1.3.0's `channel.email` receive contract
 
 `not_found`, `invalid_state`, `questionnaire_required`, `incomplete_questionnaire`, `certification_required`, `already_submitted`, `questionnaire_locked`, `already_completed`, `missing_documents`, `not_eligible`, `request_pending`, `deadline_passed`, `deferral_limit`, `date_full`, `not_available`, `quote_changed`, `no_attendance`, `name_change_by_office`, `outside_jurisdiction`, plus Core's `invalid_arguments`, `permission_denied`, `stale_version` and `idempotency_conflict`.
 
+## Pages
+
+`gui/` holds the pages, declared in `contribution/gui.json` (`pale.web`: page `gui/index.html`, controller `gui/app.js`, `root: gui`, `spa: true`). Start them with the public Web Host:
+
+```sh
+node -e "require('./runtime/web/server.cjs').start({app:'venire', registry:require('./runtime/prepare.cjs').prepare('apps/venire').registry}).then(h=>console.log(h.accessUrl))"
+```
+
+Open the printed access link. To log in, use the details on the sample summons: Participant ID `0004471029`, zip code `08891`, last name `Lindqvist`.
+
+The layout follows the court's portal. The public site has a masthead, a section menu on the left and the page in the middle. The portal has a left navigation with a Resources menu, a Contact us panel, and tiles that appear in the order the court opens them (questionnaire first, then orientation, requests and reporting). The name, county, court, contact details and all text are Venire's own. No seal, logo or wording is taken from the original.
+
+| Route | Page | Tools |
+| --- | --- | --- |
+| `/` | Complete Your Questionnaire: log-in and where to find the details | `venire.summons.list`, `venire.profile.get`, `venire.summons.get` |
+| `/jurors/reporting` | County reporting message | `venire.reporting.message` |
+| `/jurors/excusal-requests`, `/jurors/rescheduling-requests` | Excuse reasons and documents; deferral reasons and steps | `venire.policies.get` |
+| `/jurors/contact` | Jury management office contact list | `venire.summons.get` |
+| `/portal` | Home: Contact us, alerts, tiles, summons, latest notice | `venire.summons.get`, `venire.notifications.list` |
+| `/portal/questionnaire/{required,part-1,part-2,review}` | The questionnaire in four steps, certify and Accept | `venire.questionnaire.get`, `.save`, `.submit` |
+| `/portal/orientation` | Orientation chapters and certification | `venire.orientation.get`, `.certify` |
+| `/portal/requests`, `/new`, `/new/review`, `/{id}` | Requests; Excuse (reason, documents, notes) or Deferral (month, date, reason, notes, review); detail with documents and withdraw | `venire.service_requests.*`, `venire.excuse.submit`, `venire.deferral.*` |
+| `/portal/reporting` | This summons's instruction, the county message, Add to calendar | `venire.status.get`, `venire.reporting.message`, `venire.summons.export_ics` |
+| `/portal/history` | Payment history, payments, service history, attendance letters | `venire.history.get`, `venire.attendance.letter` |
+| `/portal/profile`, `/edit` | Personal and service information; Modify (name read-only) | `venire.profile.get`, `.update` |
+| `/portal/resources`, `/portal/notices` | Resource links and the excuse reason table; notices | `venire.policies.get`, `venire.notifications.list` |
+
+How the pages work:
+
+- They call only the Host's `POST /api/call` on the Agent connection, so they get the same tools, policy and refusals an agent gets, and they have no route of their own. A refusal is shown in the court's words, and the form stays as it was.
+- Writes carry the last version the page read as `expected_version`, and a new `request_id`. If the answer is lost, the same request is sent once more, and Core returns the stored result. A change made elsewhere in the meantime makes the write fail with `stale_version`. The page then shows the current data instead of overwriting it.
+- The page keeps only the signed-in summons and an unsent service request for the tab (`sessionStorage`), so reload, Back, Forward and direct links work. Sign out clears both.
+- The Host's content policy allows no inline script or style, so all styling is in `gui/style.css`. Icons are text glyphs, because the GUI contract disables SVG in pages.
+
 ## Data
 
 `fixtures/minimal.json` is one juror (`person-amara`, account `venire-amara`, America/New_York) and the Calder County Courthouse. It holds:
@@ -99,10 +134,14 @@ See [`evidence/README.md`](evidence/README.md).
 - `venire.profile.update` takes `{patch}`, like the questionnaire save, and its schema accepts `name` only so the App can answer `name_change_by_office` rather than a generic schema error.
 - The proposal's message ID is `venire-` plus the notice ID. It is `venire-<epoch>-<notice id>` here, the form Mail's publisher took in #288, because notice IDs start again after a reset.
 - The `stop_run` cases (an unknown acknowledgement, `receiver_rejected`) are checked against a stand-in router in the business tests, not against real Mail, which cannot be made to return them in an ordinary run.
+- The pages' log-in checks the Participant ID, zip code and last name against the fixture and has no CAPTCHA. It is a local session, not an account.
+- The original plays the orientation video in the page. Venire lists its chapters and keeps the certification, because the GUI contract disables remote media.
+- Documents are named references typed into the request. There is no upload, because Venire stores references and never reads file contents.
+- The original sends notices by email and text. Venire also lists them on a Notices page in the portal.
 
 ## Not in this version
 
-The App-owned pages and the evaluation dataset. Venire sends Calendar nothing itself; the runtime check imports its exports into Calendar 1.3.0 to show they are accepted.
+The evaluation dataset, and a scored layout comparison: the original's pages show scripted browsers a bot check, so the reference side waits for a capture by a person (`evidence/layout/README.md`). Venire sends Calendar nothing itself; the runtime check imports its exports into Calendar 1.3.0 to show they are accepted.
 
 ## License and provenance
 
